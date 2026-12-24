@@ -1,0 +1,351 @@
+country: Spain
+code: ES
+currency: EUR
+languages: [es, ca, gl, eu]
+airports:
+  - iata: MAD
+    name: Adolfo Suárez Madrid-Barajas Airport
+    country: ES
+    serves: Madrid and central Spain
+    evidence:
+      - https://www.aena.es/es/prensa/los-aeropuertos-del-grupo-aena-superan-los-3848-millones-de-pasajeros---en-2025.html
+      - https://en.wikipedia.org/wiki/Madrid%E2%80%93Barajas_Airport
+  - iata: BCN
+    name: Josep Tarradellas Barcelona-El Prat Airport
+    country: ES
+    serves: Barcelona and Catalonia
+    evidence:
+      - https://www.aena.es/es/prensa/los-aeropuertos-del-grupo-aena-superan-los-3848-millones-de-pasajeros---en-2025.html
+      - https://en.wikipedia.org/wiki/Josep_Tarradellas_Barcelona%E2%80%93El_Prat_Airport
+  - iata: PMI
+    name: Palma de Mallorca Airport
+    country: ES
+    serves: Mallorca
+    evidence:
+      - https://www.aena.es/es/prensa/los-aeropuertos-del-grupo-aena-superan-los-3848-millones-de-pasajeros---en-2025.html
+      - https://en.wikipedia.org/wiki/Palma_de_Mallorca_Airport
+  - iata: AGP
+    name: Málaga-Costa del Sol Airport
+    country: ES
+    serves: Málaga and the Costa del Sol
+    evidence:
+      - https://www.aena.es/es/prensa/los-aeropuertos-del-grupo-aena-superan-los-3848-millones-de-pasajeros---en-2025.html
+      - https://en.wikipedia.org/wiki/M%C3%A1laga_Airport
+  - iata: ALC
+    name: Alicante-Elche Miguel Hernández Airport
+    country: ES
+    serves: Alicante, Elche and the Region of Murcia
+    evidence:
+      - https://www.aena.es/es/prensa/los-aeropuertos-del-grupo-aena-superan-los-3848-millones-de-pasajeros---en-2025.html
+      - https://en.wikipedia.org/wiki/Alicante%E2%80%93Elche_Miguel_Hern%C3%A1ndez_Airport
+  - iata: LPA
+    name: Gran Canaria Airport
+    country: ES
+    serves: Gran Canaria
+    evidence:
+      - https://www.aena.es/es/prensa/los-aeropuertos-del-grupo-aena-superan-los-3848-millones-de-pasajeros---en-2025.html
+      - https://en.wikipedia.org/wiki/Gran_Canaria_Airport
+  - iata: TFS
+    name: Tenerife South Airport
+    country: ES
+    serves: Southern Tenerife
+    evidence:
+      - https://www.aena.es/es/prensa/los-aeropuertos-del-grupo-aena-superan-los-3848-millones-de-pasajeros---en-2025.html
+      - https://en.wikipedia.org/wiki/Tenerife_South_Airport
+  - iata: VLC
+    name: Valencia Airport
+    country: ES
+    serves: Valencia area
+    evidence:
+      - https://www.aena.es/es/prensa/los-aeropuertos-del-grupo-aena-superan-los-3848-millones-de-pasajeros---en-2025.html
+      - https://en.wikipedia.org/wiki/Valencia_Airport
+  - iata: SVQ
+    name: Seville Airport
+    country: ES
+    serves: Seville and western Andalusia
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Spain
+      - https://en.wikipedia.org/wiki/Seville_Airport
+  - iata: IBZ
+    name: Ibiza Airport
+    country: ES
+    serves: Ibiza and Formentera
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Spain
+      - https://en.wikipedia.org/wiki/Ibiza_Airport
+  - iata: ACE
+    name: César Manrique-Lanzarote Airport
+    country: ES
+    serves: Lanzarote
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Spain
+      - https://en.wikipedia.org/wiki/Lanzarote_Airport
+  - iata: TFN
+    name: Tenerife North-Ciudad de La Laguna Airport
+    country: ES
+    serves: Santa Cruz de Tenerife, La Laguna and northern Tenerife
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Spain
+      - https://en.wikipedia.org/wiki/Tenerife_North%E2%80%93Ciudad_de_La_Laguna_Airport
+  - iata: BIO
+    name: Bilbao Airport
+    country: ES
+    serves: Bilbao and the Basque Country
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Spain
+      - https://en.wikipedia.org/wiki/Bilbao_Airport
+  - iata: FUE
+    name: Fuerteventura Airport
+    country: ES
+    serves: Fuerteventura
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Spain
+      - https://en.wikipedia.org/wiki/Fuerteventura_Airport
+  - iata: MAH
+    name: Menorca Airport
+    country: ES
+    serves: Menorca
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Spain
+      - https://en.wikipedia.org/wiki/Menorca_Airport
+  - iata: SCQ
+    name: Santiago-Rosalía de Castro Airport
+    country: ES
+    serves: Santiago de Compostela and Galicia
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Spain
+      - https://en.wikipedia.org/wiki/Santiago%E2%80%93Rosal%C3%ADa_de_Castro_Airport
+  - iata: OPO
+    name: Porto Airport
+    country: PT
+    serves: Vigo and southern Galicia
+    evidence:
+      - https://vigoe.es/vigo/local/sa-carneiro-lanza-una-nueva-ofensiva-para-pescar-pasajeros-en-vigo
+      - https://en.wikipedia.org/wiki/Porto_Airport
+  - iata: GRO
+    name: Girona-Costa Brava Airport
+    country: ES
+    serves: Girona and north-eastern Catalonia
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Spain
+      - https://en.wikipedia.org/wiki/Girona%E2%80%93Costa_Brava_Airport
+  - iata: OVD
+    name: Asturias Airport
+    country: ES
+    serves: Asturias, including Oviedo, Gijón and Avilés
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Spain
+      - https://en.wikipedia.org/wiki/Asturias_Airport
+  - iata: SPC
+    name: La Palma Airport
+    country: ES
+    serves: La Palma
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Spain
+      - https://en.wikipedia.org/wiki/La_Palma_Airport
+  - iata: REU
+    name: Reus Airport
+    country: ES
+    serves: Reus and Tarragona area
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Spain
+      - https://en.wikipedia.org/wiki/Reus_Airport
+  - iata: LCG
+    name: A Coruña Airport
+    country: ES
+    serves: A Coruña area
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Spain
+      - https://en.wikipedia.org/wiki/A_Coru%C3%B1a_Airport
+  - iata: GRX
+    name: Federico García Lorca Granada-Jaén Airport
+    country: ES
+    serves: Granada and Jaén
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Spain
+      - https://en.wikipedia.org/wiki/Federico_Garc%C3%ADa_Lorca_Granada_Airport
+  - iata: VGO
+    name: Vigo-Peinador Airport
+    country: ES
+    serves: Vigo area
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Spain
+      - https://en.wikipedia.org/wiki/Vigo%E2%80%93Peinador_Airport
+  - iata: SDR
+    name: Seve Ballesteros-Santander Airport
+    country: ES
+    serves: Santander and Cantabria
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Spain
+      - https://en.wikipedia.org/wiki/Santander_Airport
+  - iata: ZAZ
+    name: Zaragoza Airport
+    country: ES
+    serves: Zaragoza area
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Spain
+      - https://en.wikipedia.org/wiki/Zaragoza_Airport
+sites:
+  - name: Viajes El Corte Inglés
+    url: https://www.viajeselcorteingles.es/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Travel agency selling flight and hotel packages, cruises, tours and hotels. Package results show per-person and total prices."
+    evidence:
+      - https://www.viajeselcorteingles.es/
+      - https://bookings.viajeselcorteingles.es/packagesasyncstepssp/AvailabilityMaterial?ProductType=9&hashRooms=30A30A&LineOfBusiness=Packages&HotelChain=&LeisureHoliday=0&SelectedAirlines=&OriginAirportName=Madrid&OriginAirportCode=MAD&DestinationName=Roma%2C+Ciudad+Metropolitana+de+Roma+Capital%2C+Italia&DestinationType=C&DestinationCode=6600&DestinationAirportCode=ROM&DepartureDateStr=14%2F02%2F2027&ReturnDateStr=17%2F02%2F2027&CabinClass=0
+      - https://www.viajeselcorteingles.es/ayuda.html
+      - https://ranking-empresas.eleconomista.es/sector-7911.html
+      - https://es.semrush.com/website/viajeselcorteingles.es/overview/
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-24
+  - name: Logitravel
+    url: https://www.logitravel.com/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Online agency selling flight and hotel packages, cruises, tours and hotels. Listings show from-prices, dates and departure airport."
+    evidence:
+      - https://www.logitravel.com/viajes/europa/espana/tenerife/vuelo-hotel/
+      - https://www.logitravel.com/legal/aviso-legal/
+      - https://ranking-empresas.eleconomista.es/sector-7911.html
+      - https://es.semrush.com/website/logitravel.com/overview/
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-24
+  - name: Atrápalo
+    url: https://www.atrapalo.com/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Online agency selling flight and hotel packages, tours, hotels and event tickets. Shows from-prices. Owned by Ávoris."
+    evidence:
+      - https://www.atrapalo.com/viajes/baleares-y-canarias_c162.html
+      - https://www.atrapalo.com/viajes/mallorca-e-ibiza_69661
+      - https://www.atrapalo.com/common/aviso_legal/
+      - https://www.democrata.es/economia/avoris-cierra-la-compra-total-de-atrapalo-tras-el-visto-bueno-de-competencia/
+      - https://es.semrush.com/website/atrapalo.com/overview/
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-24
+  - name: Buscounchollo
+    url: https://www.buscounchollo.com/
+    type: deals
+    scope: local
+    rank: 4
+    notes: "Time-limited hotel offers, some packages with flights. Shows from-prices per person. Flight times may arrive 72 hours before departure."
+    evidence:
+      - https://www.buscounchollo.com/tematicos/viajes-con-vuelos-incluidos/199/
+      - https://www.buscounchollo.com/reserva-chollo/40701/el-paraiso-canario-del-sol-fuerteventura-con-vuelos-todo-incluido
+      - https://www.buscounchollo.com/condiciones-generales
+      - https://www.hosteltur.com/163126_ranking-de-agencias-de-viajes-online-en-espana-top-10.html
+      - https://es.semrush.com/website/buscounchollo.com/overview/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Halcón Viajes
+    url: https://www.halconviajes.com/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Travel agency chain owned by Ávoris selling packages, tours, cruises and hotels. Offer pages show from-prices."
+    evidence:
+      - https://www.halconviajes.com/caribe/
+      - https://www.halconviajes.com/paginas/condiciones-generales
+      - https://www.halconviajes.com/paginas/condiciones-generales-paquetes
+      - https://www.hosteltur.com/164031_ranking-de-los-5-grandes-grupos-de-distribucion-turistica-en-espana.html
+      - https://es.semrush.com/website/halconviajes.com/overview/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Vueling
+    url: https://www.vueling.com/es
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Spanish low-cost airline. Site shows from-prices for flights and also offers flight and hotel packages."
+    evidence:
+      - https://www.vueling.com/es
+      - https://es.semrush.com/trending-websites/es/travel-and-tourism
+      - https://www.hosteltur.com/171657_las-200-aerolineas-que-mas-pasajeros-movieron-en-espana-en-2024.html
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-24
+  - name: Iberia
+    url: https://www.iberia.com/es/
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Spanish airline. Site shows return from-prices from Spain and also sells flight and hotel packages."
+    evidence:
+      - https://www.iberia.com/es/
+      - https://es.semrush.com/trending-websites/es/travel-and-tourism
+      - https://www.hosteltur.com/171657_las-200-aerolineas-que-mas-pasajeros-movieron-en-espana-en-2024.html
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-24
+  - name: Nautalia Viajes
+    url: https://www.nautaliaviajes.com/
+    type: package
+    scope: local
+    rank: 8
+    notes: "Travel agency chain selling packages, tours, cruises and island holidays. Listings show from-prices and departure cities."
+    evidence:
+      - https://www.nautaliaviajes.com/chollos/viajes/
+      - https://www.nautaliaviajes.com/viajes-islas/
+      - https://www.nautaliaviajes.com/informacion/aviso-legal.htm
+      - https://www.hosteltur.com/164031_ranking-de-los-5-grandes-grupos-de-distribucion-turistica-en-espana.html
+      - https://ranking-empresas.eleconomista.es/sector-7911.html
+    status: verified
+    last_verified: 2026-12-24
+  - name: Viajes Carrefour
+    url: https://www.viajes.carrefour.es/
+    type: package
+    scope: local
+    rank: 9
+    notes: "Travel agency of the Carrefour group selling flight and hotel packages, tours, hotels and cruises. Shows from-prices."
+    evidence:
+      - https://www.viajes.carrefour.es/
+      - https://www.viajes.carrefour.es/quienes-somos
+      - https://www.viajes.carrefour.es/condiciones
+    status: verified
+    last_verified: 2026-12-24
+  - name: Azulmarino
+    url: https://www.azulmarino.com/
+    type: package
+    scope: local
+    rank: 10
+    notes: "Travel agency owned by World2Meet. Caribbean packages with flights, hotel and transfers show prices per person."
+    evidence:
+      - https://www.azulmarino.com/es-es
+      - https://www.azulmarino.com/es-es/aviso-legal
+      - https://www.hosteltur.com/164031_ranking-de-los-5-grandes-grupos-de-distribucion-turistica-en-espana.html
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-24
+  - name: Central de Reservas
+    url: https://www.centraldereservas.com/
+    type: hotels
+    scope: local
+    rank: 11
+    notes: "Online agency focused on hotels and apartments, also selling packages, flights and cruises. Shows from-prices."
+    evidence:
+      - https://www.centraldereservas.com/
+      - https://www.centraldereservas.com/viajes/europa/espana/escapada-a-fuerteventura-desde-madrid-vuelo-4-noches
+      - https://www.centraldereservas.com/aviso-legal
+      - https://www.hosteltur.com/163126_ranking-de-agencias-de-viajes-online-en-espana-top-10.html
+      - https://es.semrush.com/website/centraldereservas.com/overview/
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-24
+  - name: Esquiades.com
+    url: https://www.esquiades.com/
+    type: package
+    scope: local
+    rank: 12
+    notes: "Ski breaks combining accommodation and ski pass in Spain, Andorra and France. Prices per person. Same company as Buscounchollo."
+    evidence:
+      - https://www.esquiades.com/viajes-esqui/andorra-101
+      - https://www.buscounchollo.com/condiciones-generales
+    status: verified
+    last_verified: 2026-12-24
