@@ -169,6 +169,7 @@ sites:
       - https://www.esky.eu/regulations
       - https://www.esky.eu/about-us/start
     status: verified
+    bot_check: true
     last_verified: 2026-12-24
 
   - name: Skyscanner
@@ -224,11 +225,41 @@ sites:
     status: verified
     last_verified: 2026-12-24
 
+  - name: eDreams
+    url: https://www.edreams.com/
+    type: flights
+    scope: global
+    rank: 8
+    notes: "Flights, hotels and holiday packages. The lowest prices need a paid Prime membership; the price without it is higher."
+    countries_served: [DE, GB, FR, IT, ES, NL, CH, PT, CZ, RO, HU, GR, TR]
+    local_domains:
+      DE: https://www.edreams.de/
+      GB: https://www.edreams.co.uk/
+      FR: https://www.edreams.fr/
+      IT: https://www.edreams.it/
+      ES: https://www.edreams.es/
+      NL: https://nl.edreams.com/
+      CH: https://www.edreams.ch/
+      PT: https://www.edreams.pt/
+      CZ: https://www.edreams.cz/
+      RO: https://ro.edreams.com/
+      HU: https://www.edreams.hu/
+      GR: https://www.edreams.gr/
+      TR: https://www.edreams.com.tr/
+    evidence:
+      - https://www.edreams.com/
+      - https://www.edreams.com/flights/
+      - https://www.edreams.es/
+      - https://www.edreams.pt/
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-24
+
   - name: Trip.com
     url: https://www.trip.com/
     type: flights
     scope: global
-    rank: 8
+    rank: 9
     notes: "Flights, hotels, trains and flight and hotel packages. Operated by Trip.com Travel Singapore."
     countries_served: [SE, DK, FI, DE, GB, FR, IT, ES, NL, AT, PT, PL, GR, XK, TR, BY, RU]
     local_domains:
@@ -254,11 +285,26 @@ sites:
     status: verified
     last_verified: 2026-12-24
 
+  - name: Kiwi.com
+    url: https://www.kiwi.com/
+    type: flights
+    scope: global
+    rank: 10
+    notes: "Flights. Some trips combine separate tickets, so you change planes without help from the airlines."
+    countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, BE, CH, AT, IE, PT, PL, CZ, RO, HU, GR, IS, EE, LV, LT, SK, SI, HR, BG, RS]
+    unavailable_in: [RU, BY]
+    evidence:
+      - https://www.kiwi.com/en/
+      - https://www.kiwi.com/en/pages/content/legal/
+      - https://www.kiwi.com/en/search/results/prague-czechia/barcelona-spain/2027-06-05/2027-06-12/
+    status: verified
+    last_verified: 2026-12-24
+
   - name: Airbnb
     url: https://www.airbnb.com/
     type: hotels
     scope: global
-    rank: 9
+    rank: 11
     notes: "Homes and apartments from private and business hosts. Search results show the total price of the stay."
     countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, BE, CH, AT, IE, PT, PL, CZ, RO, HU, GR, IS, LU, EE, LV, LT, SI, RS, BA, ME, UA, MT, TR, AM, AZ]
     unavailable_in: [RU, BY]
@@ -308,7 +354,7 @@ sites:
     url: https://www.trivago.com/
     type: comparison
     scope: global
-    rank: 10
+    rank: 12
     notes: "Compares hotel prices per night across booking sites. Booking happens on partner sites."
     countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, BE, CH, AT, IE, PT, PL, CZ, RO, HU, GR, SK, SI, HR, BG, RS, TR]
     local_domains:
@@ -347,7 +393,7 @@ sites:
     url: https://www.momondo.com/
     type: comparison
     scope: global
-    rank: 11
+    rank: 13
     notes: "Compares flight prices across airlines and travel agencies. Booking happens on partner sites."
     countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, BE, CH, AT, IE, PT, PL, CZ, RO, EE, UA, TR]
     unavailable_in: [RU]
@@ -384,7 +430,7 @@ sites:
     url: https://www.tripadvisor.com/
     type: comparison
     scope: global
-    rank: 12
+    rank: 14
     notes: "Traveller reviews with hotel prices from booking partners, and bookable tours and activities."
     countries_served: [SE, NO, DK, DE, GB, FR, IT, ES, NL, BE, CH, AT, IE, PT, GR, TR]
     local_domains:
@@ -414,7 +460,7 @@ sites:
     url: https://www.holidaypirates.com/
     type: deals
     scope: global
-    rank: 13
+    rank: 15
     notes: "Dated travel deals with prices per person. Booking happens on partner sites."
     countries_served: [DE, GB, FR, IT, ES, NL, CH, AT, PL]
     local_domains:
@@ -430,32 +476,4 @@ sites:
       - https://www.holidaypirates.com/
       - https://www.urlaubspiraten.de/rechtliches/impressum
     status: verified
-    last_verified: 2026-12-24
-
-  - name: eDreams
-    url: https://www.edreams.com/
-    type: flights
-    scope: global
-    rank: 14
-    notes: "Flights, hotels and holiday packages. The lowest prices need a paid Prime membership; the price without it is higher."
-    countries_served: [DE, GB, FR, IT, ES, NL, CH, PT, CZ, RO, HU, GR, TR]
-    local_domains:
-      DE: https://www.edreams.de/
-      GB: https://www.edreams.co.uk/
-      FR: https://www.edreams.fr/
-      IT: https://www.edreams.it/
-      ES: https://www.edreams.es/
-      NL: https://nl.edreams.com/
-      CH: https://www.edreams.ch/
-      PT: https://www.edreams.pt/
-      CZ: https://www.edreams.cz/
-      RO: https://ro.edreams.com/
-      HU: https://www.edreams.hu/
-      GR: https://www.edreams.gr/
-      TR: https://www.edreams.com.tr/
-    evidence:
-      - https://www.edreams.com/
-      - https://www.edreams.com/flights/
-    status: verified
-    bot_check: true
     last_verified: 2026-12-24
