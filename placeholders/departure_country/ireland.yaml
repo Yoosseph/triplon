@@ -126,11 +126,23 @@ sites:
       - https://www.travelextra.ie/here-are-the-winners-of-the-irish-travel-industry-awards-2026/
     status: verified
     last_verified: 2026-12-24
+  - name: Ryanair
+    url: https://www.ryanair.com/ie/en
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Irish airline. Flight results show basic fares without login; card payment fee may apply. Also offers hotels and car hire."
+    evidence:
+      - https://www.ryanair.com/ie/en
+      - https://www.iaa.ie/travel-trade/consumer/booking-a-holiday---am-i-protected-
+      - https://www.semrush.com/trending-websites/ie/travel-and-tourism
+    status: verified
+    last_verified: 2026-12-24
   - name: Aer Lingus
     url: https://www.aerlingus.com/en-ie/
     type: flights
     scope: local
-    rank: 6
+    rank: 7
     notes: "Irish airline flying from Dublin, Cork and Shannon. Displayed fares include taxes; bags and extras may cost more."
     evidence:
       - https://www.aerlingus.com/en-ie/
@@ -142,7 +154,7 @@ sites:
     url: https://www.touramerica.ie/
     type: package
     scope: local
-    rank: 7
+    rank: 8
     notes: "Agency specialising in USA, Canada and cruise holidays. Deals show per-person prices with flights and baggage included."
     evidence:
       - https://www.touramerica.ie/
@@ -155,7 +167,7 @@ sites:
     url: https://www.traveldepartment.ie/
     type: package
     scope: local
-    rank: 8
+    rank: 9
     notes: "Guided group holidays including flights, accommodation, transfers and tours. Shows from-prices per person. Departures from Dublin, Shannon and Cork."
     evidence:
       - https://www.traveldepartment.ie/
@@ -167,7 +179,7 @@ sites:
     url: https://www.topflight.ie/
     type: package
     scope: local
-    rank: 9
+    rank: 10
     notes: "Irish operator of ski and Italian summer holidays from Dublin, Cork and Belfast. Offers list inclusions and from-prices."
     evidence:
       - https://www.topflight.ie/
@@ -179,7 +191,7 @@ sites:
     url: https://www.trailfinders.ie/
     type: package
     scope: local
-    rank: 10
+    rank: 11
     notes: "Agency selling tailormade long-haul trips, tours and fly-drives. Offers show from-prices; some list extra charges payable locally."
     evidence:
       - https://www.trailfinders.ie/special-offers
@@ -191,7 +203,7 @@ sites:
     url: https://www.onthebeach.ie/
     type: package
     scope: local
-    rank: 11
+    rank: 12
     notes: "Online agency selling beach holidays and city breaks. Site showed a bot verification page, so prices were not checked."
     evidence:
       - https://www.travelextra.ie/on-the-beach-reports-resilient-bookings-growth/
@@ -202,7 +214,7 @@ sites:
     url: https://www.best4travel.ie/
     type: package
     scope: local
-    rank: 12
+    rank: 13
     notes: "Irish travel agency with several branches. Site blocked access during checking, so prices were not checked."
     evidence:
       - https://www.iaa.ie/travel-trade/consumer/booking-a-holiday---am-i-protected-
