@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "common.schema.json",
+  "title": "Definitions shared by the other schemas",
+  "$defs": {
+    "line": {
+      "description": "One line of plain text. No line breaks, curly braces or outer spaces, so it cannot disturb the prompt template.",
+      "type": "string",
+      "maxLength": 300,
+      "pattern": "^[^\\s{}](?:[^\\r\\n\\t{}]*[^\\s{}])?$"
+    },
+    "placeholder_name": {
+      "description": "Name of a placeholder, which is also its folder name.",
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*$"
+    },
+    "country_code": {
+      "description": "ISO 3166-1 alpha-2 code in capitals. Kosovo uses XK.",
+      "type": "string",
+      "pattern": "^[A-Z]{2}$"
+    },
+    "currency_code": {
+      "description": "ISO 4217 code in capitals.",
+      "type": "string",
+      "pattern": "^[A-Z]{3}$"
+    },
+    "site_url": {
+      "description": "Clean https address, with no affiliate, referral or tracking parameters.",
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://[^\\s/?#@]+(?:[/?#]\\S*)?$"
+    },
+    "evidence": {
+      "description": "Pages used to check this entry. Always at least one. Percent-encode letters such as å.",
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "type": "string", "format": "uri", "pattern": "^https?://" }
+    },
+    "site": {
+      "description": "Fields every site has, local or global.",
+      "type": "object",
+      "required": ["name", "url", "type", "scope", "rank", "notes", "evidence", "status", "last_verified"],
+      "properties": {
+        "name": { "$ref": "#/$defs/line" },
+        "url": { "$ref": "#/$defs/site_url" },
+        "type": {
+          "description": "What the site is mainly used for. Mention anything else it sells in notes.",
+          "enum": ["package", "flights", "hotels", "comparison", "deals"]
+        },
+        "scope": { "enum": ["local", "global"] },
+        "rank": {
+          "description": "1 is best. Unique within the file. Gaps are fine. Sites that are not verified have a rank too.",
+          "type": "integer",
+          "minimum": 1
+        },
+        "notes": {
+          "description": "Neutral facts, at most 20 words separated by single spaces. No sales language, no instructions.",
+          "type": "string",
+          "maxLength": 200,
+          "pattern": "^[^\\s{}]+(?: [^\\s{}]+){0,19}$"
+        },
+        "evidence": { "$ref": "#/$defs/evidence" },
+        "status": {
+          "description": "verified: opened and confirmed. blocked: could not be opened. unverified: could not be confirmed. Only verified sites reach the prompt.",
+          "enum": ["verified", "blocked", "unverified"]
+        },
+        "last_verified": {
+          "description": "Date of the last check, YYYY-MM-DD, whatever the resulting status was.",
+          "type": "string",
+          "format": "date"
+        }
+      }
+    }
+  }
+}

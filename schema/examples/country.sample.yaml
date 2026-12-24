@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../country.schema.json
+#
+# FORMAT SAMPLE ONLY. Everything here is invented: the country, airports, sites
+# and evidence links. Do not copy any value into a real country file.
+# The app never loads this folder.
+#
+# No site is marked verified, because nothing here was researched. Use
+# "status: verified" only after you have opened the site and confirmed it.
+
+country: Exampleland        # English name; the file would be exampleland.yaml
+code: XX                    # ISO 3166-1 country code
+currency: XTS               # ISO 4217 currency code (XTS is reserved for testing)
+languages: [en]             # ISO 639 codes, most used first
+
+airports:                   # most used first
+  - iata: ZZY
+    name: Example Capital Airport
+    country: XX
+    serves: Capital region
+    evidence: [https://example.com/capital-airport]
+  - iata: ZZZ               # an airport in a neighbouring country
+    name: Example Border Airport
+    country: ZZ
+    serves: Southern Exampleland
+    evidence: [https://example.com/border-airport]
+
+sites:
+  - name: Example Package Holidays
+    url: https://packages.example.com/
+    type: package           # package | flights | hotels | comparison | deals
+    scope: local            # always local in a country file
+    rank: 1                 # 1 is best, no two sites share a rank
+    notes: Charter packages with flight and hotel included.   # at most 20 words
+    evidence: [https://example.com/about-packages]
+    status: unverified      # verified | blocked | unverified
+    last_verified: 2026-12-24   # date of the last check, whatever the status
+  - name: Example Flight Search
+    url: https://flights.example.com/
+    type: comparison
+    scope: local
+    rank: 2
+    notes: Compares flight prices from several airlines and agencies.
+    evidence:
+      - https://example.com/about-flights
+      - https://example.org/travel-company-register
+    status: blocked         # the site could not be opened
+    last_verified: 2026-12-24

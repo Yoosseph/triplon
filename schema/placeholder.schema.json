@@ -1,0 +1,223 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "placeholder.schema.json",
+  "title": "Placeholder: placeholders/<name>/_index.yaml",
+  "type": "object",
+  "required": ["order", "question", "input", "required", "sentence"],
+  "additionalProperties": false,
+  "properties": {
+    "order": {
+      "description": "Position in the form, lowest first. Unique across placeholders. Use steps of 10.",
+      "type": "integer",
+      "minimum": 1
+    },
+    "group": {
+      "description": "Questions with the same group name are shown together. They must be neighbours in order.",
+      "$ref": "common.schema.json#/$defs/placeholder_name"
+    },
+    "question": { "$ref": "common.schema.json#/$defs/line" },
+    "help": {
+      "description": "Short explanation shown with the question.",
+      "$ref": "common.schema.json#/$defs/line"
+    },
+    "input": {
+      "description": "Kind of input. schema/README.md gives the answer each one produces.",
+      "enum": ["text", "number", "number_range", "date_period", "people", "select", "multi_select"]
+    },
+    "required": {
+      "description": "true: the user must answer, so there is no default or no_answer.",
+      "type": "boolean"
+    },
+    "ask_when": {
+      "description": "Ask only when an earlier answer matches. Otherwise the question is hidden and its line is removed from the prompt.",
+      "type": "object",
+      "required": ["placeholder", "equals"],
+      "additionalProperties": false,
+      "properties": {
+        "placeholder": { "$ref": "common.schema.json#/$defs/placeholder_name" },
+        "equals": {
+          "description": "An option value of a select, or exact or flexible for a date_period.",
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "multiline": { "description": "text only: show a larger box.", "type": "boolean" },
+    "searchable": { "description": "select and multi_select only: let the user type to filter.", "type": "boolean" },
+    "options": {
+      "description": "select and multi_select only.",
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["value", "label"],
+        "additionalProperties": false,
+        "properties": {
+          "value": {
+            "description": "Stored answer, such as SEK. Unique within the list.",
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]+$"
+          },
+          "label": {
+            "description": "What the user sees, such as Svenska.",
+            "$ref": "common.schema.json#/$defs/line"
+          },
+          "prompt": {
+            "description": "English text for the prompt, such as Swedish. The label is used if this is left out.",
+            "$ref": "common.schema.json#/$defs/line"
+          },
+          "file": {
+            "description": "Markdown file in the same folder that {{content}} inserts, such as claude.md.",
+            "type": "string",
+            "pattern": "^[a-z0-9_]+\\.md$"
+          }
+        }
+      }
+    },
+    "options_from": {
+      "description": "select only, instead of options. country_files makes one option per country file in this folder: value is code, label is country.",
+      "enum": ["country_files"]
+    },
+    "default": {
+      "description": "Used when the user gives no answer. Same shape as an answer of this input type."
+    },
+    "default_from": {
+      "description": "Take the default from the country file the user chose: <placeholder>.<field>, such as departure_country.currency.",
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*\\.(?:currency|code)$"
+    },
+    "no_answer": {
+      "description": "A visible way to not answer, such as No limit. It is the starting choice. Cannot be combined with a default.",
+      "type": "object",
+      "required": ["label"],
+      "additionalProperties": false,
+      "properties": {
+        "label": { "$ref": "common.schema.json#/$defs/line" },
+        "sentence": {
+          "description": "Sentence for the prompt in this case. If left out, the line is removed.",
+          "type": "string",
+          "maxLength": 300,
+          "pattern": "^(?:[^{}\\r\\n]|\\{\\{[a-z][a-z0-9_]*\\.value\\}\\})+$"
+        }
+      }
+    },
+    "validation": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": false,
+      "properties": {
+        "min": { "description": "number, number_range: lowest value.", "type": "integer" },
+        "max": { "description": "number, number_range: highest value. people: most people in total.", "type": "integer" },
+        "max_length": { "description": "text: most characters.", "type": "integer", "minimum": 1 },
+        "max_items": { "description": "multi_select: most choices.", "type": "integer", "minimum": 1 },
+        "message": {
+          "description": "What the user sees when the answer is missing or not valid.",
+          "$ref": "common.schema.json#/$defs/line"
+        }
+      }
+    },
+    "sentence": {
+      "description": "What the answer becomes in the prompt, in English. {{value}} is the answer, {{content}} the chosen option's file, {{other_name.value}} another answer.",
+      "type": "string",
+      "maxLength": 300,
+      "pattern": "^(?=.*\\{\\{(?:value|content)\\}\\})(?:[^{}\\r\\n]|\\{\\{(?:value|content|[a-z][a-z0-9_]*\\.value)\\}\\})+$"
+    }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "required": { "const": true } } },
+      "then": { "properties": { "default": false, "default_from": false, "no_answer": false } }
+    },
+    {
+      "description": "At most one of default, default_from and no_answer.",
+      "dependentSchemas": {
+        "default": { "properties": { "default_from": false, "no_answer": false } },
+        "default_from": { "properties": { "no_answer": false } }
+      }
+    },
+    {
+      "if": { "properties": { "input": { "const": "text" } } },
+      "then": {
+        "properties": {
+          "default": { "$ref": "common.schema.json#/$defs/line" },
+          "validation": { "propertyNames": { "enum": ["max_length", "message"] } }
+        }
+      },
+      "else": { "properties": { "multiline": false } }
+    },
+    {
+      "if": { "properties": { "input": { "const": "number" } } },
+      "then": {
+        "properties": {
+          "default": { "type": "integer" },
+          "validation": { "propertyNames": { "enum": ["min", "max", "message"] } }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "input": { "const": "number_range" } } },
+      "then": {
+        "properties": {
+          "default": {
+            "type": "object",
+            "required": ["min", "max"],
+            "additionalProperties": false,
+            "properties": { "min": { "type": "integer" }, "max": { "type": "integer" } }
+          },
+          "validation": { "propertyNames": { "enum": ["min", "max", "message"] } }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "input": { "const": "date_period" } } },
+      "then": {
+        "properties": {
+          "default": false,
+          "validation": { "propertyNames": { "enum": ["message"] } }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "input": { "const": "people" } } },
+      "then": {
+        "properties": {
+          "default": {
+            "type": "object",
+            "required": ["adults", "child_ages"],
+            "additionalProperties": false,
+            "properties": {
+              "adults": { "type": "integer", "minimum": 1 },
+              "child_ages": { "type": "array", "items": { "type": "integer", "minimum": 0, "maximum": 17 } }
+            }
+          },
+          "validation": { "propertyNames": { "enum": ["max", "message"] } }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "input": { "const": "select" } } },
+      "then": {
+        "oneOf": [{ "required": ["options"] }, { "required": ["options_from"] }],
+        "properties": {
+          "default": { "type": "string" },
+          "validation": { "propertyNames": { "enum": ["message"] } }
+        }
+      },
+      "else": { "properties": { "options_from": false, "default_from": false } }
+    },
+    {
+      "if": { "properties": { "input": { "const": "multi_select" } } },
+      "then": {
+        "required": ["options"],
+        "properties": {
+          "default": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string" } },
+          "validation": { "propertyNames": { "enum": ["max_items", "message"] } }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "input": { "enum": ["select", "multi_select"] } } },
+      "else": { "properties": { "options": false, "searchable": false } }
+    }
+  ]
+}

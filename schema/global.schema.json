@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "global.schema.json",
+  "title": "Global sites: placeholders/departure_country/_global.yaml",
+  "type": "object",
+  "required": ["sites"],
+  "additionalProperties": false,
+  "properties": {
+    "sites": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "$ref": "common.schema.json#/$defs/site",
+        "required": ["countries_served"],
+        "properties": {
+          "scope": { "const": "global" },
+          "countries_served": {
+            "description": "Departure countries whose residents can use the site: the word all, or a list of country codes. all means every country with a file here, minus unavailable_in.",
+            "oneOf": [
+              { "const": "all" },
+              {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": { "$ref": "common.schema.json#/$defs/country_code" }
+              }
+            ]
+          },
+          "unavailable_in": {
+            "description": "Countries where the site was found to be unavailable. Leave out if none.",
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": { "$ref": "common.schema.json#/$defs/country_code" }
+          },
+          "local_domains": {
+            "description": "Country code to local address. The prompt uses it in place of url for that country. Leave out if none.",
+            "type": "object",
+            "minProperties": 1,
+            "propertyNames": { "$ref": "common.schema.json#/$defs/country_code" },
+            "additionalProperties": { "$ref": "common.schema.json#/$defs/site_url" }
+          }
+        },
+        "unevaluatedProperties": false
+      }
+    }
+  }
+}

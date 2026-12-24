@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "country.schema.json",
+  "title": "Country file: placeholders/departure_country/<country>.yaml",
+  "type": "object",
+  "required": ["country", "code", "currency", "languages", "airports", "sites"],
+  "additionalProperties": false,
+  "properties": {
+    "country": {
+      "description": "English name. The file name is this name in lower case with underscores, such as united_kingdom.yaml.",
+      "$ref": "common.schema.json#/$defs/line"
+    },
+    "code": { "$ref": "common.schema.json#/$defs/country_code" },
+    "currency": { "$ref": "common.schema.json#/$defs/currency_code" },
+    "languages": {
+      "description": "ISO 639 codes, most used first.",
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "type": "string", "pattern": "^[a-z]{2,3}$" }
+    },
+    "airports": {
+      "description": "Airports residents really use, most used first, including ones in neighbouring countries.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["iata", "name", "country", "serves", "evidence"],
+        "additionalProperties": false,
+        "properties": {
+          "iata": { "type": "string", "pattern": "^[A-Z]{3}$" },
+          "name": { "$ref": "common.schema.json#/$defs/line" },
+          "country": {
+            "description": "Country the airport is in, which can differ from this file's country.",
+            "$ref": "common.schema.json#/$defs/country_code"
+          },
+          "serves": {
+            "description": "Area of this file's country that uses the airport.",
+            "$ref": "common.schema.json#/$defs/line"
+          },
+          "evidence": { "$ref": "common.schema.json#/$defs/evidence" }
+        }
+      }
+    },
+    "sites": {
+      "description": "Local sites only. May be short or even empty: do not pad it.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "$ref": "common.schema.json#/$defs/site",
+        "properties": { "scope": { "const": "local" } },
+        "unevaluatedProperties": false
+      }
+    }
+  }
+}
