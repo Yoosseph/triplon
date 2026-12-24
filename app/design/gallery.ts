@@ -74,7 +74,9 @@ export function layTable(table: HTMLElement): void {
       const image = document.createElement('img')
       // Landscape photos in a tall print are scaled up to fill it, so the height counts too.
       const units = Math.max(print.columns, print.rows * 1.3)
-      const sizes = `(max-width: 640px) ${Math.round(units * 90)}px, max(${units * 9.6}vw, ${units * 15.5}vh)`
+      const size = `max(${units * 9.6}vw, ${units * 15.5}vh)`
+      // The caps make large and sharp screens use the 800 pixel files, which keeps the first load under 1.5 MB.
+      const sizes = `(max-width: 640px) ${Math.round(units * 90)}px, (min-resolution: 1.5dppx) min(${size}, 400px), min(${size}, 640px)`
       avif.type = 'image/avif'
       avif.sizes = image.sizes = sizes
       image.alt = ''
