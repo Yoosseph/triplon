@@ -56,6 +56,14 @@ A question hidden by `ask_when` always has its line removed, even if it has a de
 
 This works for every placeholder, not only `budget`. If a token on a line is empty, the whole line is removed, so put each optional placeholder on its own line. Tokens that insert a list or a file (`{{agent}}`, `{{output_format}}`) also need their own line.
 
+## Site status
+
+- `verified`: opened in a normal browser and confirmed.
+- `blocked`: would not open in a normal browser.
+- `unverified`: could not be confirmed.
+
+A site that opens in a normal browser but shows a bot check to an automated request, or refuses it, is not `blocked`. Give it `bot_check: true`, which adds "(may show a bot check)" to its line in the prompt. Leave `bot_check` out if none was seen. It does not change the status, selection or order.
+
 ## Site selection
 
 1. Keep `verified` sites. For global sites, also require that the country is served and not in `unavailable_in`.

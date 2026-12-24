@@ -99,6 +99,9 @@ function airportLine({ name, iata, country, serves }: Airport): string {
 function siteList(sites: Site[], firstNumber: number): string {
   if (sites.length === 0) return 'None.'
   return sites
-    .map(({ name, type, url, notes }, i) => `${firstNumber + i}. ${plainText(name)} (${type}): <${url}> ${plainText(notes)}`)
+    .map(({ name, type, url, notes, bot_check }, i) => {
+      const remark = bot_check ? ' (may show a bot check)' : ''
+      return `${firstNumber + i}. ${plainText(name)} (${type}): <${url}> ${plainText(notes)}${remark}`
+    })
     .join('\n')
 }

@@ -75,6 +75,8 @@ export interface Site {
   notes: string
   evidence: string[]
   status: 'verified' | 'blocked' | 'unverified'
+  /** Opened in a normal browser, but challenged or refused an automated request. */
+  bot_check?: boolean
   last_verified: string
 }
 

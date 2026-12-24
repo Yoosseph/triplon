@@ -43,6 +43,13 @@ test('valid files pass and load back unchanged', () => {
   assert.deepEqual(loaded, { ...expected, files: { ...Object.fromEntries(Object.keys(expected.placeholders).map((name) => [name, {}])), ...expected.files } })
 })
 
+test('bot_check is allowed in both kinds of file', () => {
+  const knowledge = testKnowledge()
+  knowledge.globalSites[0]!.bot_check = true
+  knowledge.countries[0]!.sites[0]!.bot_check = true
+  assert.deepEqual(validateRepo(writeRepo(knowledge), TODAY), [])
+})
+
 test('a new country file is picked up by the build without other changes', async () => {
   const norway = { ...testKnowledge().countries[0]!, country: 'Norway', code: 'NO', currency: 'EUR' }
   const root = writeRepo(testKnowledge(), {
@@ -61,6 +68,7 @@ test('a new country file is picked up by the build without other changes', async
 test('problems are reported', async (t) => {
   const cases: [name: string, change: (knowledge: Knowledge) => void, file: string, message: RegExp][] = [
     ['schema error', (k) => { k.countries[0]!.sites[0]!.notes = 'word '.repeat(21).trim() }, 'sweden.yaml', /at most 20 words/],
+    ['bot_check that is not true or false', (k) => { (k.globalSites[0] as { bot_check?: unknown }).bot_check = 'yes' }, '_global.yaml', /bot_check must be boolean/],
     ['missing evidence', (k) => { delete (k.countries[0]!.sites[0] as { evidence?: unknown }).evidence }, 'sweden.yaml', /evidence/],
     ['empty evidence', (k) => { k.countries[0]!.airports[0]!.evidence = [] }, 'sweden.yaml', /evidence/],
     ['duplicate rank', (k) => { k.countries[0]!.sites[1]!.rank = 1 }, 'sweden.yaml', /rank 1 is used more than once/],

@@ -43,5 +43,5 @@ sites:
     evidence:
       - https://example.com/about-flights
       - https://example.org/travel-company-register
-    status: blocked         # the site could not be opened
+    status: blocked         # would not open in a normal browser
     last_verified: 2026-12-24

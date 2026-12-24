@@ -114,6 +114,18 @@ test('site selection', async (t) => {
   })
 })
 
+test('a bot check adds a remark and changes nothing else', () => {
+  const knowledge = testKnowledge()
+  const before = assemblePrompt(knowledge, minimal)
+  knowledge.globalSites[0]!.bot_check = true
+  knowledge.countries[0]!.sites[4]!.bot_check = true
+  knowledge.countries[0]!.sites[0]!.bot_check = false
+  const expected = before
+    .replace('Global note 1.', 'Global note 1. (may show a bot check)')
+    .replace('Local note 5.', 'Local note 5. (may show a bot check)')
+  assert.equal(assemblePrompt(knowledge, minimal), expected)
+})
+
 test('free text cannot break the template', async (t) => {
   const extrasLine = (extras: string) => {
     const prompt = assemblePrompt(testKnowledge(), { ...minimal, extras })

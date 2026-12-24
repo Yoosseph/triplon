@@ -62,8 +62,12 @@
         },
         "evidence": { "$ref": "#/$defs/evidence" },
         "status": {
-          "description": "verified: opened and confirmed. blocked: could not be opened. unverified: could not be confirmed. Only verified sites reach the prompt.",
+          "description": "verified: opened and confirmed. blocked: would not open in a normal browser. unverified: could not be confirmed. Only verified sites reach the prompt.",
           "enum": ["verified", "blocked", "unverified"]
+        },
+        "bot_check": {
+          "description": "true: opened in a normal browser, but showed a bot check to an automated request or refused it. Leave out if none was seen. Does not affect status, selection or order.",
+          "type": "boolean"
         },
         "last_verified": {
           "description": "Date of the last check, YYYY-MM-DD, whatever the resulting status was.",
