@@ -104,6 +104,7 @@ sites:
       - https://www.semrush.com/trending-websites/se/travel-and-tourism
       - https://www.kammarkollegiet.se/engelska/start/all-services/travel-guarantees/sdg/search-travel-guarantees?query=TUI
     status: verified
+    bot_check: true
     last_verified: 2026-12-24
   - name: Apollo
     url: https://www.apollo.se/
@@ -117,6 +118,7 @@ sites:
       - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/15-suecia-estructura-sector-turistico-2026.pdf
       - https://www.kammarkollegiet.se/engelska/start/all-services/travel-guarantees/sdg/search-travel-guarantees?query=Apollo
     status: verified
+    bot_check: true
     last_verified: 2026-12-24
   - name: Ticket
     url: https://www.ticket.se/
@@ -155,6 +157,7 @@ sites:
       - https://www.reseguiden.se/sista-minuten
       - https://www.kammarkollegiet.se/engelska/start/all-services/travel-guarantees/sdg/search-travel-guarantees?query=Reseguiden
     status: verified
+    bot_check: true
     last_verified: 2026-12-24
   - name: Mytrip
     url: https://se.mytrip.com/
