@@ -106,6 +106,7 @@ sites:
       - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/21-portugal-estructura-sector-turistico-2026.pdf
       - https://rnt.turismodeportugal.pt/RNT/RNAVT.aspx?nr=3507
     status: verified
+    bot_check: true
     last_verified: 2026-12-24
   - name: B travel
     url: https://www.btravel.pt/
@@ -133,6 +134,7 @@ sites:
       - https://portaldaqueixa.com/brands/hoteis-viagens-e-turismo/agencias-de-viagens
       - https://rnt.turismodeportugal.pt/RNT/RNAVT.aspx?nr=2084
     status: verified
+    bot_check: true
     last_verified: 2026-12-24
   - name: Netviagens
     url: https://www.netviagens.pt/
@@ -197,6 +199,7 @@ sites:
       - https://www.semrush.com/trending-websites/pt/travel-and-tourism
       - https://www.semrush.com/website/flytap.com/overview/
     status: verified
+    bot_check: true
     last_verified: 2026-12-24
   - name: Bestravel
     url: https://www.bestravel.pt/
@@ -223,4 +226,5 @@ sites:
       - https://www.semrush.com/trending-websites/pt/travel-and-tourism
       - https://rnt.turismodeportugal.pt/RNT/RNAVT.aspx?nr=2780
     status: verified
+    bot_check: true
     last_verified: 2026-12-24
