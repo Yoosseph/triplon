@@ -1,0 +1,214 @@
+country: Netherlands
+code: NL
+currency: EUR
+languages: [nl]
+airports:
+  - iata: AMS
+    name: Amsterdam Airport Schiphol
+    country: NL
+    serves: Whole country, especially Amsterdam and the Randstad
+    evidence:
+      - https://www.cbs.nl/nl-nl/nieuws/2026/07/ruim-78-miljoen-luchtvaartpassagiers-in-2025
+      - https://www.anvr.nl/uploads/ANVR_Jaarmeting_2026_1fefc77f72.pdf
+      - https://en.wikipedia.org/wiki/Amsterdam_Airport_Schiphol
+  - iata: EIN
+    name: Eindhoven Airport
+    country: NL
+    serves: Noord-Brabant and the southern Netherlands
+    evidence:
+      - https://www.cbs.nl/nl-nl/nieuws/2026/07/ruim-78-miljoen-luchtvaartpassagiers-in-2025
+      - https://www.anvr.nl/uploads/ANVR_Jaarmeting_2026_1fefc77f72.pdf
+  - iata: RTM
+    name: Rotterdam The Hague Airport
+    country: NL
+    serves: Rotterdam, The Hague and Zuid-Holland
+    evidence:
+      - https://www.cbs.nl/nl-nl/nieuws/2026/07/ruim-78-miljoen-luchtvaartpassagiers-in-2025
+      - https://www.anvr.nl/uploads/ANVR_Jaarmeting_2026_1fefc77f72.pdf
+  - iata: NRN
+    name: Weeze Airport
+    country: DE
+    serves: Noord-Brabant and the central Netherlands, about 90 minutes by car from Utrecht
+    evidence:
+      - https://nltimes.nl/2025/01/17/dutch-travelers-flying-belgium-germany-cheaper-tickets
+      - https://www.iamexpat.nl/lifestyle/lifestyle-news/dutch-travellers-fly-belgian-and-german-airports-more-often-save-money
+      - https://www.anvr.nl/uploads/ANVR_Jaarmeting_2026_1fefc77f72.pdf
+      - https://www.tui.nl/reizen/
+  - iata: DUS
+    name: Düsseldorf Airport
+    country: DE
+    serves: Eastern and southern Netherlands
+    evidence:
+      - https://www.dus.com/en/inform/vliegen-vanaf-dusseldorf
+      - https://nltimes.nl/2025/01/17/dutch-travelers-flying-belgium-germany-cheaper-tickets
+      - https://www.tui.nl/reizen/
+  - iata: BRU
+    name: Brussels Airport
+    country: BE
+    serves: Noord-Brabant and the southern Netherlands
+    evidence:
+      - https://www.anvr.nl/uploads/ANVR_Jaarmeting_2026_1fefc77f72.pdf
+      - https://nltimes.nl/2025/01/17/dutch-travelers-flying-belgium-germany-cheaper-tickets
+      - https://www.tui.nl/reizen/
+  - iata: GRQ
+    name: Groningen Airport Eelde
+    country: NL
+    serves: Groningen, Drenthe, Friesland and the wider north-east
+    evidence:
+      - https://www.groningenairport.nl/over-groningen-airport-eelde
+      - https://www.cbs.nl/nl-nl/nieuws/2026/07/ruim-78-miljoen-luchtvaartpassagiers-in-2025
+  - iata: MST
+    name: Maastricht Aachen Airport
+    country: NL
+    serves: Limburg
+    evidence:
+      - https://www.maa.nl/over-ons/
+      - https://www.cbs.nl/nl-nl/nieuws/2026/07/ruim-78-miljoen-luchtvaartpassagiers-in-2025
+sites:
+  - name: TUI
+    url: https://www.tui.nl/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Tour operator selling packages, flights and cruises. Per-person prices include mandatory costs. Departures from Dutch, Belgian and German airports."
+    evidence:
+      - https://www.tui.nl/reizen/
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/04-paises-bajos-estructura-sector-turistico-2026.pdf
+      - https://www.multiscope.nl/kennis/weblog/tui-nederland-de-marktleider-onder-de-loep/
+      - https://ahrefstop.com/websites/netherlands/travel-and-transportation
+      - https://www.sgr.nl/reiziger/aangesloten-reisondernemingen/?search=TUI
+    status: verified
+    last_verified: 2026-12-24
+  - name: Corendon
+    url: https://www.corendon.nl/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Tour operator with its own airlines, selling flight and hotel packages. Listings show from-prices per person."
+    evidence:
+      - https://www.corendon.nl/vakanties/lastminutes
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/04-paises-bajos-estructura-sector-turistico-2026.pdf
+      - https://www.sgr.nl/reiziger/aangesloten-reisondernemingen/?search=Corendon
+    status: verified
+    last_verified: 2026-12-24
+  - name: Prijsvrij
+    url: https://www.prijsvrij.nl/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Online agency selling flight, car and ski packages. Shows from-prices per person. Same group as D-reizen."
+    evidence:
+      - https://www.prijsvrij.nl/last-minute
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/04-paises-bajos-estructura-sector-turistico-2026.pdf
+      - https://www.sgr.nl/reiziger/aangesloten-reisondernemingen/?search=Prijsvrij
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-24
+  - name: Sunweb
+    url: https://www.sunweb.nl/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Online tour operator for sun and ski packages. Listings show from-prices per person."
+    evidence:
+      - https://www.sunweb.nl/vakantie/last-minutes
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/04-paises-bajos-estructura-sector-turistico-2026.pdf
+      - https://www.sgr.nl/reiziger/aangesloten-reisondernemingen/?search=Sunweb
+    status: verified
+    last_verified: 2026-12-24
+  - name: VakantieDiscounter
+    url: https://www.vakantiediscounter.nl/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Online package agency. Per-person prices include mandatory costs. Departures include Dutch and German airports."
+    evidence:
+      - https://www.vakantiediscounter.nl/last-minute
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/04-paises-bajos-estructura-sector-turistico-2026.pdf
+      - https://www.sgr.nl/reiziger/aangesloten-reisondernemingen/?search=VakantieDiscounter
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-24
+  - name: D-reizen
+    url: https://www.d-reizen.nl/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Online and high-street agency comparing packages from several operators. Same group as Prijsvrij."
+    evidence:
+      - https://www.d-reizen.nl/zonvakantie/last-minute-zonvakantie
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/04-paises-bajos-estructura-sector-turistico-2026.pdf
+      - https://www.sgr.nl/reiziger/aangesloten-reisondernemingen/?search=D-reizen
+    status: verified
+    last_verified: 2026-12-24
+  - name: Transavia
+    url: https://www.transavia.com/home/nl-nl
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Airline selling direct flights and flight-plus-hotel holidays. Shows from-prices per person. No booking fee on flights."
+    evidence:
+      - https://www.transavia.com/home/nl-nl
+      - https://www.sgr.nl/reiziger/aangesloten-reisondernemingen/?search=Transavia
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-24
+  - name: CheapTickets.nl
+    url: https://www.cheaptickets.nl/
+    type: flights
+    scope: local
+    rank: 8
+    notes: "Online flight agency run by Travix Nederland. Advertised return prices exclude a €29.90 booking fee."
+    evidence:
+      - https://www.cheaptickets.nl/
+      - https://www.sgr.nl/reiziger/aangesloten-reisondernemingen/?search=CheapTickets
+    status: verified
+    last_verified: 2026-12-24
+  - name: Vliegtickets.nl
+    url: https://www.vliegtickets.nl/
+    type: flights
+    scope: local
+    rank: 9
+    notes: "Flight comparison and booking agency run by Tix.nl. Advertised prices exclude a €29.90 booking fee. Also hotels."
+    evidence:
+      - https://www.vliegtickets.nl/aanbiedingen/
+      - https://www.vliegtickets.nl/europa/spanje/barcelona/
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/04-paises-bajos-estructura-sector-turistico-2026.pdf
+      - https://help.vliegtickets.nl/nl/support/solutions/articles/75000134822
+    status: verified
+    last_verified: 2026-12-24
+  - name: Fox
+    url: https://www.fox.nl/
+    type: package
+    scope: local
+    rank: 10
+    notes: "Tour operator for guided group tours and round trips. Shows complete from-prices per person."
+    evidence:
+      - https://www.fox.nl/
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/04-paises-bajos-estructura-sector-turistico-2026.pdf
+      - https://www.sgr.nl/reiziger/aangesloten-reisondernemingen/?search=Fox
+    status: verified
+    last_verified: 2026-12-24
+  - name: Eliza was here
+    url: https://www.elizawashere.nl/
+    type: package
+    scope: local
+    rank: 11
+    notes: "Small-scale European stays with flights, some with rental car. Shows from-prices per person. Part of Sunweb Group."
+    evidence:
+      - https://www.elizawashere.nl/zoeken
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/04-paises-bajos-estructura-sector-turistico-2026.pdf
+      - https://www.sgr.nl/reiziger/aangesloten-reisondernemingen/?search=Eliza%20was%20here
+    status: verified
+    last_verified: 2026-12-24
+  - name: HotelSpecials
+    url: https://www.hotelspecials.nl/
+    type: hotels
+    scope: local
+    rank: 12
+    notes: "Hotel deals in the Netherlands and Europe, often with breakfast or dinner. Shows from-prices per stay."
+    evidence:
+      - https://www.hotelspecials.nl/nl
+      - https://www.hotelspecials.nl/service/voorwaarden-hotelspecials
+    status: verified
+    last_verified: 2026-12-24
