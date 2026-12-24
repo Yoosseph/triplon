@@ -89,15 +89,16 @@ sites:
       - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/25-dinamarca-estructura-sector-turistico-2026.pdf
       - https://www.semrush.com/trending-websites/dk/travel-and-tourism
     status: verified
+    bot_check: true
     last_verified: 2026-12-24
   - name: Bravo Tours
     url: https://www.bravotours.dk/
     type: package
     scope: local
     rank: 3
-    notes: "Charter package operator in the Travelheart group. Shows from-prices for destinations and hotel types."
+    notes: "Charter package operator in the Travelheart group. Last-minute listings show dated flight-and-hotel offers with per-person prices."
     evidence:
-      - https://www.bravotours.dk/
+      - https://www.bravotours.dk/afbudsrejser
       - https://www.rejsegarantifonden.dk/medlem?s=Bravo
       - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/25-dinamarca-estructura-sector-turistico-2026.pdf
     status: verified
@@ -113,6 +114,7 @@ sites:
       - https://www.rejsegarantifonden.dk/medlem?s=Apollo
       - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/25-dinamarca-estructura-sector-turistico-2026.pdf
     status: verified
+    bot_check: true
     last_verified: 2026-12-24
   - name: Travelmarket
     url: https://www.travelmarket.dk/
