@@ -1,4 +1,5 @@
 import { type Answers, checkAnswers, type Knowledge, listQuestions } from '../../assembler/index.ts'
+import { groupTitles } from '../config.ts'
 import { el, syncChildren } from '../dom.ts'
 import { createQuestion, type QuestionView } from './question.ts'
 import { today } from './simple.ts'
@@ -22,7 +23,16 @@ export function createForm(container: HTMLElement, knowledge: Knowledge, answers
   const checked = new Set<string>()
 
   const groupElement = (group: string) => {
-    if (!groups.has(group)) groups.set(group, el('div', { class: 'question-group', 'data-group': group }))
+    if (!groups.has(group)) {
+      const element = el('div', { class: 'question-group', 'data-group': group })
+      if (Object.hasOwn(groupTitles, group)) {
+        const id = `group-${group}`
+        element.append(el('h2', { id, class: 'question-group__title' }, groupTitles[group]!))
+        element.setAttribute('role', 'group')
+        element.setAttribute('aria-labelledby', id)
+      }
+      groups.set(group, element)
+    }
     return groups.get(group)!
   }
 
@@ -69,7 +79,10 @@ export function createForm(container: HTMLElement, knowledge: Knowledge, answers
         topLevel.add(view.element)
       }
     }
-    for (const [group, elements] of grouped) syncChildren(group, elements)
+    for (const [group, elements] of grouped) {
+      const title = group.querySelector('.question-group__title')
+      syncChildren(group, title ? [title, ...elements] : elements)
+    }
     syncChildren(container, [...topLevel])
   }
 

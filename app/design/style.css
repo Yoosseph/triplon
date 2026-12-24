@@ -247,6 +247,10 @@ h2 {
   min-width: 0;
 }
 
+.question-group__title {
+  margin-bottom: 20px;
+}
+
 .question + .question {
   margin-top: 30px;
 }

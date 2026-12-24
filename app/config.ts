@@ -9,3 +9,12 @@ export const product = {
   /** Every project on the same github.io address shares the browser's storage, so this must be unique. */
   storageKey: 'triplon.answers.v1',
 }
+
+/** Headings for questions shown together. A group that is not listed has none, such as dates, which starts as one question. */
+export const groupTitles: Record<string, string> = {
+  departure: 'Departure',
+  destination: 'Your trip',
+  money: 'Money',
+  results: 'Results',
+  answer: 'Answer',
+}
