@@ -190,32 +190,18 @@ sites:
     rank: 3
     notes: Agency for packages from more than 80 providers. Main prices are totals for two adults, usually including flights.
     evidence:
-      - https://www.ab-in-den-urlaub.de/pauschalreisen/spanien/mallorca
+      - https://www.ab-in-den-urlaub.de/
       - https://www.ab-in-den-urlaub.de/impressum
       - https://www.ab-in-den-urlaub.de/presse/pressemitteilungen/invia-travel-germany-wird-ab-in-den-urlaub-gmbh
       - https://www.semrush.com/website/ab-in-den-urlaub.de/overview/
       - https://www.netzwelt.de/vergleich/urlaub-schnell-guenstig-online-buchen-reiseportale-haben-uns-test-ueberzeugt.html
     status: verified
     last_verified: 2026-12-24
-  - name: HolidayCheck
-    url: https://www.holidaycheck.de/
-    type: package
-    scope: local
-    rank: 4
-    notes: Hotel review site and agency for package holidays and hotels. Prices were not checked on the site itself.
-    evidence:
-      - https://www.holidaycheck.de/
-      - https://www.holidaycheck.de/impressum
-      - https://www.similarweb.com/website/holidaycheck.de/
-      - https://www.netzwelt.de/vergleich/urlaub-schnell-guenstig-online-buchen-reiseportale-haben-uns-test-ueberzeugt.html
-      - https://www.test.de/Test-von-Online-Reiseportalen-6070481-0/
-    status: unverified
-    last_verified: 2026-12-24
   - name: DERTOUR
     url: https://www.dertour.de/
     type: package
     scope: local
-    rank: 5
+    rank: 4
     notes: Tour operator in the REWE Group. Flight and hotel packages, with per-person prices and departure airports shown.
     evidence:
       - https://www.dertour.de/
@@ -227,7 +213,7 @@ sites:
     url: https://www.lidl-reisen.de/
     type: package
     scope: local
-    rank: 6
+    rank: 5
     notes: Agency run by Lidl. Tours, cruises, hotel stays and packages from other providers. Mostly per-person prices.
     evidence:
       - https://www.lidl-reisen.de/
@@ -239,7 +225,7 @@ sites:
     url: https://www.sonnenklar.tv/
     type: package
     scope: local
-    rank: 7
+    rank: 6
     notes: Travel shopping channel run by EUVIA Travel. Packages, cruises and tours, with per-person prices.
     evidence:
       - https://www.sonnenklar.tv/
@@ -251,7 +237,7 @@ sites:
     url: https://www.alltours.de/
     type: package
     scope: local
-    rank: 8
+    rank: 7
     notes: Tour operator with packages including flight, hotel and transfer. Lists show per-person prices.
     evidence:
       - https://www.alltours.de/
@@ -259,23 +245,11 @@ sites:
       - https://www.semrush.com/website/alltours.de/overview/
     status: verified
     last_verified: 2026-12-24
-  - name: Urlaubspiraten
-    url: https://www.urlaubspiraten.de/
-    type: deals
-    scope: local
-    rank: 9
-    notes: Editorial deals for flights, hotels and packages, mostly per person. Links to other companies for booking.
-    evidence:
-      - https://www.urlaubspiraten.de/
-      - https://www.urlaubspiraten.de/rechtliches/impressum
-      - https://www.similarweb.com/website/urlaubspiraten.de/
-    status: verified
-    last_verified: 2026-12-24
   - name: schauinsland-reisen
     url: https://www.schauinsland-reisen.de/
     type: package
     scope: local
-    rank: 10
+    rank: 8
     notes: Tour operator covered by the German travel guarantee fund. Packages and hotels, with per-person prices.
     evidence:
       - https://www.schauinsland-reisen.de/
@@ -288,7 +262,7 @@ sites:
     url: https://www.condor.com/de/
     type: flights
     scope: local
-    rank: 11
+    rank: 9
     notes: German leisure airline. Fares are per person and leg, including taxes when a return trip is booked.
     evidence:
       - https://www.condor.com/de/
@@ -300,23 +274,40 @@ sites:
     url: https://www.swoodoo.com/
     type: comparison
     scope: local
-    rank: 12
+    rank: 10
     notes: Flight price comparison, also covering hotels, cars and packages. Shows starting fares and refers users elsewhere.
     evidence:
       - https://www.swoodoo.com/
+      - https://www.swoodoo.com/flights/BER-PMI/2027-06-05/2027-06-12
       - https://www.swoodoo.com/impressum
       - https://www.similarweb.com/website/swoodoo.com/
     status: verified
+    bot_check: true
     last_verified: 2026-12-24
   - name: Traum-Ferienwohnungen
     url: https://www.traum-ferienwohnungen.de/
     type: hotels
     scope: local
-    rank: 13
+    rank: 11
     notes: Holiday apartments and houses from private hosts. Shows totals for the whole stay. No flights.
     evidence:
       - https://www.traum-ferienwohnungen.de/
+      - https://www.traum-ferienwohnungen.de/europa/deutschland/ostsee/
       - https://www.traum-ferienwohnungen.de/impressum/
       - https://www.semrush.com/website/traum-ferienwohnungen.de/overview/
     status: verified
+    last_verified: 2026-12-24
+  - name: HolidayCheck
+    url: https://www.holidaycheck.de/
+    type: package
+    scope: local
+    rank: 12
+    notes: Hotel review site and agency for package holidays and hotels. Prices were not checked on the site itself.
+    evidence:
+      - https://www.holidaycheck.de/
+      - https://www.holidaycheck.de/impressum
+      - https://www.similarweb.com/website/holidaycheck.de/
+      - https://www.netzwelt.de/vergleich/urlaub-schnell-guenstig-online-buchen-reiseportale-haben-uns-test-ueberzeugt.html
+      - https://www.test.de/Test-von-Online-Reiseportalen-6070481-0/
+    status: unverified
     last_verified: 2026-12-24
