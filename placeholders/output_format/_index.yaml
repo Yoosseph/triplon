@@ -1,13 +1,13 @@
 order: 140
 group: answer
 question: How do you want to get the results?
-help: A table in the chat works everywhere. If your AI agent cannot make a file, you get the table instead.
+help: If your AI agent cannot make a file, you get a table in the chat instead.
 input: select
 required: false
 options:
-  - {value: chat_table, label: Table in the chat, file: chat_table.md}
-  - {value: csv, label: "CSV file, for Excel or Google Sheets", file: csv.md}
-  - {value: pdf, label: "PDF file, to print or share", file: pdf.md}
+  - {value: chat_table, label: Table in the chat, help: Works in every AI agent., file: chat_table.md}
+  - {value: csv, label: CSV file, help: "To open in Excel or Google Sheets.", file: csv.md}
+  - {value: pdf, label: PDF file, help: To print or share., file: pdf.md}
 default: chat_table
 validation:
   message: Choose how you want to get the results.

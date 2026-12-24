@@ -371,8 +371,23 @@ h2 {
 }
 
 .choice label {
+  display: inline-block;
   padding: 8px 0 8px 12px;
   cursor: pointer;
+}
+
+.choice:has(.choice__help) {
+  align-items: flex-start;
+  padding-bottom: 8px;
+}
+
+.choice:has(.choice__help) input {
+  margin-top: 11px;
+}
+
+.choice__help {
+  margin: -6px 0 0 12px;
+  color: var(--ink-soft);
 }
 
 .choice input {

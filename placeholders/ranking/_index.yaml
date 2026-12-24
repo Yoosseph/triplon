@@ -1,13 +1,12 @@
 order: 120
 group: results
 question: Which trips should come first?
-help: Best match looks at everything you asked for, not only the price.
 input: select
 required: false
 options:
-  - {value: best_match, label: Best match, prompt: best match with my whole request first}
-  - {value: lowest_price, label: Lowest total price, prompt: lowest total price first}
-  - {value: best_reviews, label: Best reviews, prompt: best guest reviews first}
+  - {value: best_match, label: Best match, help: "Looks at everything you asked for, not only the price.", prompt: best match with my whole request first}
+  - {value: lowest_price, label: Lowest total price, help: The price for everyone and the whole trip., prompt: lowest total price first}
+  - {value: best_reviews, label: Best reviews, help: Ratings from guests who stayed there., prompt: best guest reviews first}
 default: best_match
 validation:
   message: Choose what should come first.

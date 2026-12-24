@@ -3,6 +3,7 @@ group: when
 question: How many nights do you want to be away?
 help: Enter one number, or a range such as 7 to 10. A range gives you more trips to choose from.
 input: number_range
+labels: {min: Fewest nights, max: Most nights (optional)}
 required: false
 # Exact dates already decide the number of nights.
 ask_when: {placeholder: dates, equals: flexible}

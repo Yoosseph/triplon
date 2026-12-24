@@ -4,10 +4,10 @@ help: An AI agent is an app that can visit websites for you. You will paste your
 input: select
 required: false
 options:
-  - {value: claude, label: Claude, file: claude.md}
-  - {value: gpt, label: ChatGPT, file: gpt.md}
-  - {value: gemini, label: Gemini, file: gemini.md}
-  - {value: other, label: Other or not sure, file: other.md}
+  - {value: claude, label: Claude, help: Use a chat where Claude can control a browser., file: claude.md}
+  - {value: gpt, label: ChatGPT, help: Select Work if ChatGPT says it cannot use a browser., file: gpt.md}
+  - {value: gemini, label: Gemini, help: "Select Task first. Task is not available in every country.", file: gemini.md}
+  - {value: other, label: Other or not sure, help: Works with any AI agent that can visit websites., file: other.md}
 default: other
 validation:
   message: Choose the app you will use, or choose Other or not sure.

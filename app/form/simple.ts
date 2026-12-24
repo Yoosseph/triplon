@@ -35,11 +35,12 @@ export const numberControl: CreateControl = (_, id) => {
   }
 }
 
-export const numberRangeControl: CreateControl = (_, id) => {
+export const numberRangeControl: CreateControl = ({ placeholder }, id) => {
   const min = numberField(`${id}-min`)
   const max = numberField(`${id}-max`)
+  const labels = placeholder.labels ?? { min: 'From', max: 'To (optional)' }
   return {
-    element: el('div', { class: 'fields' }, labelled('From', min), labelled('To (optional)', max)),
+    element: el('div', { class: 'fields' }, labelled(labels.min, min), labelled(labels.max, max)),
     read() {
       const low = parseWholeNumber(min.value)
       const high = parseWholeNumber(max.value)

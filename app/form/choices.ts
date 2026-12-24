@@ -31,9 +31,11 @@ function nativeSelectControl({ placeholder, options }: Question, id: string): Co
   }
 }
 
-function choice(type: 'radio' | 'checkbox', id: string, name: string, { value, label }: Option) {
-  const input = el('input', { id, type, name, value })
-  return { input, element: el('div', { class: 'choice' }, input, el('label', { for: id }, label)) }
+function choice(type: 'radio' | 'checkbox', id: string, name: string, { value, label, help }: Option) {
+  const input = el('input', { id, type, name, value, 'aria-describedby': help && `${id}-help` })
+  const text = el('div', { class: 'choice__text' }, el('label', { for: id }, label))
+  if (help) text.append(el('p', { id: `${id}-help`, class: 'choice__help' }, help))
+  return { input, element: el('div', { class: 'choice' }, input, text) }
 }
 
 function radioControl({ placeholder, options }: Question, id: string): Control {
