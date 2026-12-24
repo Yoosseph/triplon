@@ -1,0 +1,255 @@
+country: Belgium
+code: BE
+currency: EUR
+languages: [nl, fr, de]
+airports:
+  - iata: BRU
+    name: Brussels Airport
+    country: BE
+    serves: Brussels, Flanders and most of the country
+    evidence:
+      - https://www.brusselsairport.be/en/pressroom/news/traffic-results-2025
+      - https://www.vrt.be/vrtnws/nl/2026/02/07/recordaantal-passagiers-op-belgische-luchthavens/
+  - iata: CRL
+    name: Brussels South Charleroi Airport
+    country: BE
+    serves: Wallonia and Brussels
+    evidence:
+      - https://www.vrt.be/vrtnws/nl/2026/02/07/recordaantal-passagiers-op-belgische-luchthavens/
+      - https://en.wikipedia.org/wiki/Brussels_South_Charleroi_Airport
+  - iata: EIN
+    name: Eindhoven Airport
+    country: NL
+    serves: Northern Belgium near the Dutch border
+    evidence:
+      - https://www.rvo.nl/sites/default/files/2021/02/Eindrapport-Verkeersaantrekkende-werking-Eindhoven-Airport.pdf
+      - https://www.dhnet.be/conso/vacances/2022/06/24/aeroport-de-charleroi-vs-lille-dusseldorf-luxembourg-ou-eindhoven-est-il-interessant-de-voler-depuis-un-aeroport-frontalier-comparatif-OWC6N7T23JHP7NDNASYW3SSIAE/
+  - iata: OST
+    name: Ostend-Bruges International Airport
+    country: BE
+    serves: Ostend, Bruges and West Flanders
+    evidence:
+      - https://www.vrt.be/vrtnws/nl/2026/02/07/recordaantal-passagiers-op-belgische-luchthavens/
+      - https://en.wikipedia.org/wiki/Ostend%E2%80%93Bruges_International_Airport
+  - iata: ANR
+    name: Antwerp International Airport
+    country: BE
+    serves: Antwerp area
+    evidence:
+      - https://www.dhnet.be/dernieres-depeches/2026/02/07/un-record-de-passagers-dans-les-aeroports-belges-en-2025-LRJT7QVNUZHPHNS7HXP5YYCHNA/
+      - https://en.wikipedia.org/wiki/Antwerp_International_Airport
+  - iata: LUX
+    name: Luxembourg Airport
+    country: LU
+    serves: Liège region and the far south of Belgium
+    evidence:
+      - https://www.dhnet.be/conso/vacances/beaucoup-de-belges-passent-la-frontiere-pour-partir-en-vacances-mais-est-ce-vraiment-plus-avantageux-5c50ae847b50a6072427744d
+      - https://fresques.ina.fr/esch-sur-alzette/fiche-media/ESCH0000080/la-frequentation-de-l-aeroport-du-luxembourg-en-augmentation.html
+  - iata: LIL
+    name: Lille Airport
+    country: FR
+    serves: Tournai and western Hainaut
+    evidence:
+      - https://www.rtbf.be/article/l-an-dernier-pres-de-10-des-passagers-de-l-aeroport-de-lille-etaient-belges-11014598
+      - https://www.dhnet.be/conso/vacances/beaucoup-de-belges-passent-la-frontiere-pour-partir-en-vacances-mais-est-ce-vraiment-plus-avantageux-5c50ae847b50a6072427744d
+  - iata: AMS
+    name: Amsterdam Airport Schiphol
+    country: NL
+    serves: Travellers reaching Amsterdam by train for cheaper flights
+    evidence:
+      - https://www.vrt.be/vrtnws/nl/2026/08/10/vliegtuigtickets-boeken-betaalbaar/
+  - iata: DUS
+    name: Düsseldorf Airport
+    country: DE
+    serves: Travellers reaching Düsseldorf by train or car for cheaper flights
+    evidence:
+      - https://www.vrt.be/vrtnws/nl/2026/08/10/vliegtuigtickets-boeken-betaalbaar/
+      - https://www.dhnet.be/conso/vacances/2022/06/24/aeroport-de-charleroi-vs-lille-dusseldorf-luxembourg-ou-eindhoven-est-il-interessant-de-voler-depuis-un-aeroport-frontalier-comparatif-OWC6N7T23JHP7NDNASYW3SSIAE/
+  - iata: LGG
+    name: Liège Airport
+    country: BE
+    serves: Liège area; few passenger flights
+    evidence:
+      - https://www.dhnet.be/dernieres-depeches/2026/02/07/un-record-de-passagers-dans-les-aeroports-belges-en-2025-LRJT7QVNUZHPHNS7HXP5YYCHNA/
+      - https://en.wikipedia.org/wiki/Li%C3%A8ge_Airport
+sites:
+  - name: TUI
+    url: https://www.tui.be/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Largest Belgian tour operator; packages, flights and hotels. Dutch and French. Listings show from-prices per person."
+    evidence:
+      - https://www.tui.be/nl/last-minutes
+      - https://www.tui.be/fr/last-minutes
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/23-belgica-estructura-sector-turistico-2026.pdf
+      - https://www.semrush.com/website/tui.be/overview/
+      - https://www.libertyspecialtymarkets.com/fr-en/Belgium-Insolvency-Travel-Protection
+      - https://www.abto.be/over-abto/effectief-lidmaatschap/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Sunweb
+    url: https://www.sunweb.be/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Online operator of sun and ski packages. Dutch and French. Listings show from-prices per person."
+    evidence:
+      - https://www.sunweb.be/nl/vakantie/last-minutes
+      - https://www.sunweb.be/fr/vacances/last-minutes
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/23-belgica-estructura-sector-turistico-2026.pdf
+      - https://www.semrush.com/website/sunweb.be/overview/
+      - https://www.sgr.nl/reiziger/aangesloten-reisondernemingen/?search=sunweb
+      - https://www.abto.be/over-abto/effectief-lidmaatschap/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Corendon
+    url: https://www.corendon.be/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Tour operator, mainly for Turkey, Greece and Spain. Dutch and French. Listings show from-prices per person and departure airport."
+    evidence:
+      - https://www.corendon.be/vakanties/lastminutes
+      - https://fr.corendon.be/
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/23-belgica-estructura-sector-turistico-2026.pdf
+      - https://www.semrush.com/website/corendon.be/overview/
+      - https://www.sgr.nl/reiziger/aangesloten-reisondernemingen/?search=corendon
+      - https://www.abto.be/over-abto/effectief-lidmaatschap/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Neckermann
+    url: https://neckermann.be/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Belgian travel agency selling packages from several operators, city trips and flights. Dutch and French. Shows from-prices per person."
+    evidence:
+      - https://neckermann.be/nl/vakanties/last-minutes/super-last-minutes
+      - https://neckermann.be/nl/over-neckermann/wettelijke-informatie
+      - https://neckermann.be/nl/voorwaarden-en-belangrijke-informatie/klantencontract
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/23-belgica-estructura-sector-turistico-2026.pdf
+      - https://www.semrush.com/website/neckermann.be/overview/
+      - https://msig-europe.be/fr/reseau-agences-de-voyage/
+      - https://www.lechotouristique.com/production/lmx-voyages-s-offre-neckermann-en-belgique
+    status: verified
+    last_verified: 2026-12-24
+  - name: VakantieDiscounter
+    url: https://www.vakantiediscounter.be/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Online agency for sun packages, no booking fees. Dutch only. Many departures from Amsterdam and Düsseldorf; prices per person."
+    evidence:
+      - https://www.vakantiediscounter.be/last-minute
+      - https://www.vakantiediscounter.be/service/over-ons
+      - https://www.semrush.com/website/vakantiediscounter.be/overview/
+      - https://www.abto.be/over-abto/effectief-lidmaatschap/
+      - https://www.sgr.nl/reiziger/aangesloten-reisondernemingen/?search=discounter
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-24
+  - name: Connections
+    url: https://www.connections.be/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Belgian travel agency chain for tours, city trips and flights, mainly outside Europe. Dutch and French."
+    evidence:
+      - https://www.connections.be/nl-be/vliegtickets/verenigde-staten/new-york
+      - https://www.connections.be/fr-be
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/23-belgica-estructura-sector-turistico-2026.pdf
+      - https://gfg.be/nl-be/home/leden-gfg/?q=connections
+    status: verified
+    last_verified: 2026-12-24
+  - name: Ryanair
+    url: https://www.ryanair.com/be/nl
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Irish airline, booked online most often by Belgians according to ABTO. Fare finder shows return from-prices from Charleroi."
+    evidence:
+      - https://www.ryanair.com/be/nl/fare-finder?originIata=CRL&destinationIata=ANY&isReturn=true&adults=1&dateOut=2027-03-01&dateIn=2027-03-31&isExactDate=true&outboundFromHour=00:00&outboundToHour=23:59&inboundFromHour=00:00&inboundToHour=23:59&currency=EUR
+      - https://www.ryanair.com/be/nl
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/23-belgica-estructura-sector-turistico-2026.pdf
+    status: verified
+    last_verified: 2026-12-24
+  - name: Brussels Airlines
+    url: https://www.brusselsairlines.com/be/nl/homepage
+    type: flights
+    scope: local
+    rank: 8
+    notes: "Belgian airline of Lufthansa Group. Dutch and French. Offers page shows return prices including taxes from Brussels."
+    evidence:
+      - https://www.brusselsairlines.com/be/nl/book-a-flight/our-destinations
+      - https://www.brusselsairlines.com/be/fr/homepage
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/23-belgica-estructura-sector-turistico-2026.pdf
+      - https://www.semrush.com/website/brusselsairlines.com/overview/
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-24
+  - name: CheapTickets.be
+    url: https://www.cheaptickets.be/
+    type: flights
+    scope: local
+    rank: 9
+    notes: "Online flight agency, also flight and hotel packages. Dutch and French. Advertised prices exclude a €29.90 booking fee."
+    evidence:
+      - https://www.cheaptickets.be/last-minutes
+      - https://www.cheaptickets.be/fr
+      - https://s1.travix.com/cheaptickets/BE/assets/pdf/ctbe-conditions-packages-nl.pdf
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/23-belgica-estructura-sector-turistico-2026.pdf
+      - https://www.semrush.com/website/cheaptickets.be/overview/
+      - https://www.sgr.nl/reiziger/aangesloten-reisondernemingen/?search=travix
+    status: verified
+    last_verified: 2026-12-24
+  - name: Prijsvrij
+    url: https://www.prijsvrij.be/
+    type: package
+    scope: local
+    rank: 10
+    notes: "Dutch online agency comparing packages from several operators, no booking fees. Dutch only. Default prices often depart from Amsterdam."
+    evidence:
+      - https://www.prijsvrij.be/vakanties/egypte/resultaten
+      - https://www.prijsvrij.be/over-prijsvrij-be
+      - https://www.sgr.nl/reiziger/aangesloten-reisondernemingen/?search=prijsvrij
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-24
+  - name: Les voyages Léonard
+    url: https://www.voyages-leonard.com/
+    type: package
+    scope: local
+    rank: 11
+    notes: "Belgian operator of organised coach and air tours, with agencies in Wallonia. French only. Shows from-prices per person."
+    evidence:
+      - https://www.voyages-leonard.com/
+      - https://www.voyages-leonard.com/leo-evasion/
+      - https://www.voyages-leonard.com/conditions-agences-leonard
+      - https://gfg.be/nl-be/home/leden-gfg/?q=leonard
+      - https://www.semrush.com/website/voyages-leonard.com/overview/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Eliza was here
+    url: https://www.elizawashere.be/
+    type: package
+    scope: local
+    rank: 12
+    notes: "Small-scale accommodation packages with flights, part of Sunweb Group. Dutch only. Shows from-prices per person and departure airport."
+    evidence:
+      - https://www.elizawashere.be/vakantie/last-minute
+      - https://www.elizawashere.be/organisatie/voorwaarden
+      - https://www.sgr.nl/reiziger/aangesloten-reisondernemingen/?search=eliza
+    status: verified
+    last_verified: 2026-12-24
+  - name: HotelSpecials
+    url: https://www.hotelspecials.be/
+    type: hotels
+    scope: local
+    rank: 13
+    notes: "Hotel deals for short breaks in Belgium and neighbouring countries. Dutch only. Prices shown per stay."
+    evidence:
+      - https://www.hotelspecials.be/be/belgische-ardennen
+      - https://www.hotelspecials.be/service/voorwaarden-hotelspecials
+    status: verified
+    last_verified: 2026-12-24
