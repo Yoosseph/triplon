@@ -1,0 +1,333 @@
+country: France
+code: FR
+currency: EUR
+languages: [fr]
+airports:
+  - iata: CDG
+    name: Paris Charles de Gaulle Airport
+    country: FR
+    serves: Paris region and long-haul travellers from across France
+    evidence:
+      - https://www.ecologie.gouv.fr/sites/default/files/documents/Bulletin_Statistiques_transport_aerien_2025.pdf
+      - https://en.wikipedia.org/wiki/Paris_Charles_de_Gaulle_Airport
+  - iata: ORY
+    name: Paris Orly Airport
+    country: FR
+    serves: Paris region, especially the south
+    evidence:
+      - https://www.ecologie.gouv.fr/sites/default/files/documents/Bulletin_Statistiques_transport_aerien_2025.pdf
+      - https://en.wikipedia.org/wiki/Paris_Orly_Airport
+  - iata: NCE
+    name: Nice Côte d'Azur Airport
+    country: FR
+    serves: Nice, Alpes-Maritimes and the French Riviera
+    evidence:
+      - https://www.ecologie.gouv.fr/sites/default/files/documents/Bulletin_Statistiques_transport_aerien_2025.pdf
+      - https://en.wikipedia.org/wiki/Nice_C%C3%B4te_d'Azur_Airport
+  - iata: MRS
+    name: Marseille Provence Airport
+    country: FR
+    serves: Marseille and Provence, from Arles and Avignon to Toulon and Gap
+    evidence:
+      - https://www.ecologie.gouv.fr/sites/default/files/documents/Bulletin_Statistiques_transport_aerien_2025.pdf
+      - https://en.wikipedia.org/wiki/Marseille_Provence_Airport
+  - iata: LYS
+    name: Lyon-Saint Exupéry Airport
+    country: FR
+    serves: Lyon and the Auvergne-Rhône-Alpes region
+    evidence:
+      - https://www.ecologie.gouv.fr/sites/default/files/documents/Bulletin_Statistiques_transport_aerien_2025.pdf
+      - https://en.wikipedia.org/wiki/Lyon%E2%80%93Saint-Exup%C3%A9ry_Airport
+  - iata: BSL
+    name: EuroAirport Basel Mulhouse Freiburg
+    country: FR
+    serves: Mulhouse and southern Alsace
+    evidence:
+      - https://www.ecologie.gouv.fr/sites/default/files/documents/Bulletin_Statistiques_transport_aerien_2025.pdf
+      - https://en.wikipedia.org/wiki/EuroAirport_Basel_Mulhouse_Freiburg
+      - https://www.aerotelegraph.com/interviews/ab-basel-koennten-taegliche-langstreckenfluege-in-die-usa-angeboten-werden/vchzhz3
+  - iata: TLS
+    name: Toulouse-Blagnac Airport
+    country: FR
+    serves: Toulouse and western Occitanie
+    evidence:
+      - https://www.ecologie.gouv.fr/sites/default/files/documents/Bulletin_Statistiques_transport_aerien_2025.pdf
+      - https://en.wikipedia.org/wiki/Toulouse%E2%80%93Blagnac_Airport
+  - iata: NTE
+    name: Nantes Atlantique Airport
+    country: FR
+    serves: Nantes and the surrounding west of France
+    evidence:
+      - https://www.ecologie.gouv.fr/sites/default/files/documents/Bulletin_Statistiques_transport_aerien_2025.pdf
+      - https://en.wikipedia.org/wiki/Nantes_Atlantique_Airport
+  - iata: BVA
+    name: Paris-Beauvais Airport
+    country: FR
+    serves: Beauvais, northern Paris region and low-cost travellers from northern France
+    evidence:
+      - https://www.ecologie.gouv.fr/sites/default/files/documents/Bulletin_Statistiques_transport_aerien_2025.pdf
+      - https://en.wikipedia.org/wiki/Beauvais%E2%80%93Till%C3%A9_Airport
+      - https://ulysse.com/news/ryanair-charleroi-taxe-belgique-sieges-alternatives-francais
+  - iata: BOD
+    name: Bordeaux-Mérignac Airport
+    country: FR
+    serves: Bordeaux and south-western France
+    evidence:
+      - https://www.ecologie.gouv.fr/sites/default/files/documents/Bulletin_Statistiques_transport_aerien_2025.pdf
+      - https://en.wikipedia.org/wiki/Bordeaux%E2%80%93M%C3%A9rignac_Airport
+  - iata: LIL
+    name: Lille Airport
+    country: FR
+    serves: Lille and the Hauts-de-France region
+    evidence:
+      - https://www.ecologie.gouv.fr/sites/default/files/documents/Bulletin_Statistiques_transport_aerien_2025.pdf
+      - https://en.wikipedia.org/wiki/Lille_Airport
+      - https://ulysse.com/news/ryanair-charleroi-taxe-belgique-sieges-alternatives-francais
+  - iata: MPL
+    name: Montpellier-Méditerranée Airport
+    country: FR
+    serves: Montpellier and Hérault
+    evidence:
+      - https://www.ecologie.gouv.fr/sites/default/files/documents/Bulletin_Statistiques_transport_aerien_2025.pdf
+      - https://en.wikipedia.org/wiki/Montpellier%E2%80%93M%C3%A9diterran%C3%A9e_Airport
+  - iata: GVA
+    name: Geneva Airport
+    country: CH
+    serves: Haute-Savoie and Pays de Gex
+    evidence:
+      - https://www.ecologie.gouv.fr/sites/default/files/documents/Enquete_nationale_passagers_aeriens_2025.pdf
+      - https://en.wikipedia.org/wiki/Geneva_Airport
+  - iata: CRL
+    name: Brussels South Charleroi Airport
+    country: BE
+    serves: Lille, Valenciennes and Charleville-Mézières areas
+    evidence:
+      - https://www.air-journal.fr/2026-03-10-bon-plan-depuis-charleroi-bruxelles-sud-leurope-a-prix-mini-pour-les-frontaliers-francais-5273654.html
+      - https://ulysse.com/news/ryanair-charleroi-taxe-belgique-sieges-alternatives-francais
+  - iata: BRU
+    name: Brussels Airport
+    country: BE
+    serves: Lille area
+    evidence:
+      - https://www.ecologie.gouv.fr/sites/default/files/documents/Enquete_nationale_passagers_aeriens_2025.pdf
+      - https://ulysse.com/news/ryanair-charleroi-taxe-belgique-sieges-alternatives-francais
+  - iata: LUX
+    name: Luxembourg Airport
+    country: LU
+    serves: Northern Lorraine and the Ardennes
+    evidence:
+      - https://www.lesfrontaliers.lu/mobilite/la-lorraine-a-t-elle-encore-besoin-dun-aeroport/
+      - https://ulysse.com/news/ryanair-charleroi-taxe-belgique-sieges-alternatives-francais
+  - iata: AJA
+    name: Ajaccio Napoleon Bonaparte Airport
+    country: FR
+    serves: Ajaccio and western Corsica
+    evidence:
+      - https://www.ecologie.gouv.fr/sites/default/files/documents/Bulletin_Statistiques_transport_aerien_2025.pdf
+      - https://en.wikipedia.org/wiki/Ajaccio_Napoleon_Bonaparte_Airport
+  - iata: BIA
+    name: Bastia-Poretta Airport
+    country: FR
+    serves: Bastia and northern Corsica
+    evidence:
+      - https://www.ecologie.gouv.fr/sites/default/files/documents/Bulletin_Statistiques_transport_aerien_2025.pdf
+      - https://en.wikipedia.org/wiki/Bastia%E2%80%93Poretta_Airport
+  - iata: SXB
+    name: Strasbourg Airport
+    country: FR
+    serves: Strasbourg and northern Alsace
+    evidence:
+      - https://www.ecologie.gouv.fr/sites/default/files/documents/Bulletin_Statistiques_transport_aerien_2025.pdf
+      - https://en.wikipedia.org/wiki/Strasbourg_Airport
+  - iata: BIQ
+    name: Biarritz Pays Basque Airport
+    country: FR
+    serves: Biarritz, Bayonne and the French Basque Country
+    evidence:
+      - https://www.ecologie.gouv.fr/sites/default/files/documents/Bulletin_Statistiques_transport_aerien_2025.pdf
+      - https://en.wikipedia.org/wiki/Biarritz_Pays_Basque_Airport
+  - iata: BES
+    name: Brest Bretagne Airport
+    country: FR
+    serves: Brest and Finistère
+    evidence:
+      - https://www.ecologie.gouv.fr/sites/default/files/documents/Bulletin_Statistiques_transport_aerien_2025.pdf
+      - https://www.ecologie.gouv.fr/sites/default/files/documents/Enquete_nationale_passagers_aeriens_2025.pdf
+      - https://en.wikipedia.org/wiki/Brest_Bretagne_Airport
+  - iata: RNS
+    name: Rennes Bretagne Airport
+    country: FR
+    serves: Rennes and eastern Brittany
+    evidence:
+      - https://www.ecologie.gouv.fr/sites/default/files/documents/Bulletin_Statistiques_transport_aerien_2025.pdf
+      - https://en.wikipedia.org/wiki/Rennes%E2%80%93Saint-Jacques_Airport
+  - iata: RUN
+    name: Roland Garros Airport
+    country: FR
+    serves: Réunion
+    evidence:
+      - https://www.ecologie.gouv.fr/sites/default/files/documents/Bulletin_Statistiques_transport_aerien_2025.pdf
+      - https://en.wikipedia.org/wiki/Roland_Garros_Airport
+  - iata: PTP
+    name: Guadeloupe Maryse Condé Airport
+    country: FR
+    serves: Guadeloupe
+    evidence:
+      - https://www.ecologie.gouv.fr/sites/default/files/documents/Bulletin_Statistiques_transport_aerien_2025.pdf
+      - https://en.wikipedia.org/wiki/Pointe-%C3%A0-Pitre_International_Airport
+  - iata: FDF
+    name: Martinique Aimé Césaire International Airport
+    country: FR
+    serves: Martinique
+    evidence:
+      - https://www.ecologie.gouv.fr/sites/default/files/documents/Bulletin_Statistiques_transport_aerien_2025.pdf
+      - https://en.wikipedia.org/wiki/Martinique_Aim%C3%A9_C%C3%A9saire_International_Airport
+sites:
+  - name: Voyages E.Leclerc
+    url: https://www.voyages.leclerc/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Supermarket group's travel agency selling packages, clubs, cruises and rentals from several operators. Shows from-prices per person."
+    evidence:
+      - https://www.voyages.leclerc/
+      - https://www.voyages.leclerc/mentions-legales
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/07-francia-estructura-sector-turistico-2026.pdf
+    status: verified
+    last_verified: 2026-12-24
+  - name: FRAM
+    url: https://www.fram.fr/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Tour operator selling clubs, stays and tours with flights. From-prices exclude booking fees. Sold by Karavel, like Promovacances."
+    evidence:
+      - https://www.fram.fr/
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/07-francia-estructura-sector-turistico-2026.pdf
+      - https://www.lechotouristique.com/article/karavel-promovacances-fram-change-dactionnaires
+      - https://www.semrush.com/website/promovacances.com/overview
+    status: verified
+    last_verified: 2026-12-24
+  - name: TUI France
+    url: https://www.tui.fr/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Tour operator behind Club Marmara, Club Lookéa and Nouvelles Frontières. Shows from-prices per person, with several regional departure cities."
+    evidence:
+      - https://www.tui.fr/
+      - https://www.tui.fr/derniere-minute/
+      - https://www.tui.fr/mentions-legales/
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/07-francia-estructura-sector-turistico-2026.pdf
+      - https://www.semrush.com/website/tui.fr/overview
+    status: verified
+    last_verified: 2026-12-24
+  - name: Promovacances
+    url: https://www.promovacances.com/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Online agency for packages, tours and cruises, departing Paris and regional cities. From-prices exclude booking fees. Sold by Karavel."
+    evidence:
+      - https://www.promovacances.com/
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/07-francia-estructura-sector-turistico-2026.pdf
+      - https://www.lechotouristique.com/article/karavel-promovacances-fram-change-dactionnaires
+      - https://www.semrush.com/website/promovacances.com/overview
+    status: verified
+    last_verified: 2026-12-24
+  - name: Ôvoyages
+    url: https://www.ovoyages.com/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Tour operator selling Ôclub holidays, tours and flash sales directly. Shows from-prices per person. Published by Thalasso n°1."
+    evidence:
+      - https://www.ovoyages.com/
+      - https://www.ovoyages.com/mentions-legales
+      - https://www.lechotouristique.com/production/palmares-des-enseignes-2027-qui-sont-les-gagnants-du-tourisme
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/07-francia-estructura-sector-turistico-2026.pdf
+      - https://www.semrush.com/website/tui.fr/overview
+    status: verified
+    last_verified: 2026-12-24
+  - name: Carrefour Voyages
+    url: https://voyages.carrefour.fr/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Supermarket group's travel agency selling packages, flights, hotels, cruises and campsites. Shows from-prices per person."
+    evidence:
+      - https://voyages.carrefour.fr/
+      - https://voyages.carrefour.fr/accueil/mentions-legales
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/07-francia-estructura-sector-turistico-2026.pdf
+    status: verified
+    last_verified: 2026-12-24
+  - name: Havas Voyages
+    url: https://www.havas-voyages.fr/
+    type: package
+    scope: local
+    rank: 7
+    notes: "Agency network owned by Marietton, selling packages, tours and cruises from several operators. Shows from-prices per person."
+    evidence:
+      - https://www.havas-voyages.fr/
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/07-francia-estructura-sector-turistico-2026.pdf
+      - https://www.lechotouristique.com/production/palmares-des-enseignes-2027-qui-sont-les-gagnants-du-tourisme
+    status: verified
+    last_verified: 2026-12-24
+  - name: Sunweb
+    url: https://www.sunweb.fr/
+    type: package
+    scope: local
+    rank: 8
+    notes: "Online operator of sun and ski packages. Shows prices per person for dated departures and states no fuel surcharge."
+    evidence:
+      - https://www.sunweb.fr/
+      - https://www.sunweb.fr/vacances/last-minute
+    status: verified
+    last_verified: 2026-12-24
+  - name: GO Voyages
+    url: https://www.govoyages.com/
+    type: flights
+    scope: local
+    rank: 9
+    notes: "Online flight agency run by Vacaciones eDreams. Highlighted prices are for paying Prime members; standard prices appear alongside."
+    evidence:
+      - https://www.govoyages.com/
+      - https://www.semrush.com/website/liligo.fr/overview
+    status: verified
+    last_verified: 2026-12-24
+  - name: Liligo
+    url: https://www.liligo.fr/
+    type: comparison
+    scope: local
+    rank: 10
+    notes: "Compares flights, trains, hotels and car hire. Booking happens on the seller's site. Owned by eDreams ODIGEO."
+    evidence:
+      - https://www.liligo.fr/
+      - https://www.liligo.fr/aide/mentions-legales
+      - https://www.semrush.com/website/liligo.fr/overview
+    status: verified
+    last_verified: 2026-12-24
+  - name: Salaün Holidays
+    url: https://www.salaun-holidays.com/
+    type: package
+    scope: local
+    rank: 11
+    notes: "Breton operator of guided tours, coach trips, stays and cruises. Shows from-prices per person."
+    evidence:
+      - https://www.salaun-holidays.com/
+      - https://www.salaun-holidays.com/informations/mentions-legales
+      - https://www.lechotouristique.com/production/palmares-des-enseignes-2027-qui-sont-les-gagnants-du-tourisme
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/07-francia-estructura-sector-turistico-2026.pdf
+    status: verified
+    last_verified: 2026-12-24
+  - name: Gîtes de France
+    url: https://www.gites-de-france.com/fr
+    type: hotels
+    scope: local
+    rank: 12
+    notes: "Rural holiday homes and guest rooms across France. Search results sit behind a bot check, so prices were not seen."
+    evidence:
+      - https://www.gites-de-france.com/fr
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/07-francia-estructura-sector-turistico-2026.pdf
+    status: blocked
+    last_verified: 2026-12-24
