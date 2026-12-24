@@ -1,0 +1,356 @@
+# Every photo in this folder. Each one is stored as <file>-400, -800 and -1200, in .avif and .webp.
+# Changes made to all of them: resized, compressed, and slightly brightened and warmed. The page crops them to fit.
+# Edited versions of CC BY-SA photos are shared under the same licence as the original.
+# Locations come from the source page.
+photos:
+  - file: mauritius-lagoon
+    location: Le Morne, Mauritius
+    alt: Aerial view of Le Morne mountain and its turquoise lagoon
+    category: islands
+    author: Christopher Brown
+    licence: CC0
+    licence_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: https://commons.wikimedia.org/wiki/File:Underwater_waterfall_Mauritius_HDR.jpg
+    generated: false
+  - file: mauritius-pavilion
+    location: Mauritius
+    alt: Thatched pavilion beside an infinity pool and the sea
+    category: islands
+    author: Martin Falbisoner
+    licence: CC BY-SA 4.0
+    licence_url: https://creativecommons.org/licenses/by-sa/4.0
+    source: https://commons.wikimedia.org/wiki/File:Infinity_Edge_Pool,_Mauritius.JPG
+    generated: false
+  - file: mauritius-beach
+    location: Le Morne, Mauritius
+    alt: Long white beach lined with palms
+    category: islands
+    author: dronepicr
+    licence: CC BY 2.0
+    licence_url: https://creativecommons.org/licenses/by/2.0
+    source: https://commons.wikimedia.org/wiki/File:Fine_sand_at_Le_Morne_Beach_in_Mauritius_(53697781831).jpg
+    generated: false
+  - file: seychelles-cove
+    location: Anse Royale, Mahé, Seychelles
+    alt: Small sandy cove with granite rocks and palms
+    category: islands
+    author: NorbertNagel
+    licence: CC BY-SA 4.0
+    licence_url: https://creativecommons.org/licenses/by-sa/4.0
+    source: https://commons.wikimedia.org/wiki/File:Anse_Royale_Beach_-_Mahe_-_Seychelles.jpg
+    generated: false
+  - file: seychelles-dusk
+    location: La Digue, Seychelles
+    alt: Granite boulder on a beach under a pink sky
+    category: islands
+    author: Giles Laurent
+    licence: CC BY-SA 4.0
+    licence_url: https://creativecommons.org/licenses/by-sa/4.0
+    source: https://commons.wikimedia.org/wiki/File:198_Granite_rock_in_La_Digue_Island_at_sunset_Photo_by_Giles_Laurent.jpg
+    generated: false
+  - file: seychelles-palm
+    location: Anse Takamaka, Mahé, Seychelles
+    alt: Palm leaning over a clear shallow sea
+    category: islands
+    author: Tobi 87
+    licence: CC BY-SA 4.0
+    licence_url: https://creativecommons.org/licenses/by-sa/4.0
+    source: https://commons.wikimedia.org/wiki/File:Anse_Takamaka-Mah%C3%A9-Seychelles.jpg
+    generated: false
+  - file: maldives-hammock
+    location: Thudufushi, Ari Atoll, Maldives
+    alt: Hammock between palms on a white beach
+    category: islands
+    author: Martin Falbisoner
+    licence: CC BY-SA 4.0
+    licence_url: https://creativecommons.org/licenses/by-sa/4.0
+    source: https://commons.wikimedia.org/wiki/File:Diamonds_Thudufushi_Beach_and_Water_Villas,_May_2017_-07.jpg
+    generated: false
+  - file: sahara-footprints
+    location: Tadrart Rouge, Sahara, Algeria
+    alt: Person in dark robes sitting on an orange dune beside footprints
+    category: desert
+    author: Hamdanmourad
+    licence: CC BY-SA 3.0
+    licence_url: https://creativecommons.org/licenses/by-sa/3.0
+    source: https://commons.wikimedia.org/wiki/File:Esprit_nomade.JPG
+    generated: false
+  - file: sahara-dunes
+    location: Ahaggar, Sahara, Algeria
+    alt: Rippled orange dune with rocks along its crest
+    category: desert
+    author: Hamza-sia, edited by Julian Herzog
+    licence: CC BY-SA 3.0
+    licence_url: https://creativecommons.org/licenses/by-sa/3.0
+    source: https://commons.wikimedia.org/wiki/File:Dune_de_sable_au_parc_Culturel_De_l%27Ahaggar_crop.jpg
+    generated: false
+  - file: sahara-acacia
+    location: Ahaggar, Sahara, Algeria
+    alt: Lone acacia in front of a rock tower in the desert
+    category: desert
+    author: Hamza-sia
+    licence: CC BY-SA 3.0
+    licence_url: https://creativecommons.org/licenses/by-sa/3.0
+    source: https://commons.wikimedia.org/wiki/File:Parc_Culturel_De_l%27Ahaggar_(37).JPG
+    generated: false
+  - file: huacachina-oasis
+    location: Huacachina, Ica, Peru
+    alt: Green oasis surrounded by sand dunes
+    category: desert
+    author: Diego Delso
+    licence: CC BY-SA 4.0
+    licence_url: https://creativecommons.org/licenses/by-sa/4.0
+    source: https://commons.wikimedia.org/wiki/File:Oasis_de_Huacachina,_Ica,_Per%C3%BA,_2015-07-29,_DD_18.JPG
+    generated: false
+  - file: borneo-mist
+    location: Danum Valley, Borneo, Malaysia
+    alt: Rainforest treetops rising out of morning mist
+    category: jungle
+    author: Christopher Michel
+    licence: CC BY 2.0
+    licence_url: https://creativecommons.org/licenses/by/2.0
+    source: https://commons.wikimedia.org/wiki/File:Morning_fog_over_Danum_Valley_(27329938517).jpg
+    generated: false
+  - file: borneo-forest
+    location: Danum Valley, Borneo, Malaysia
+    alt: Tall rainforest trees
+    category: jungle
+    author: Mike Prince
+    licence: CC BY 2.0
+    licence_url: https://creativecommons.org/licenses/by/2.0
+    source: https://commons.wikimedia.org/wiki/File:Dipterocarp_Forest_at_Danum_Valley_(13997709808).jpg
+    generated: false
+  - file: amazon-river
+    location: Urubu River, Amazonas, Brazil
+    alt: Rainforest reflected in a calm river
+    category: jungle
+    author: Andre Deak
+    licence: CC BY 2.0
+    licence_url: https://creativecommons.org/licenses/by/2.0
+    source: https://commons.wikimedia.org/wiki/File:Amazonia.jpg
+    generated: false
+  - file: arenal
+    location: Arenal, Costa Rica
+    alt: Volcano rising above green rainforest
+    category: jungle
+    author: Rhododendrites
+    licence: CC BY-SA 4.0
+    licence_url: https://creativecommons.org/licenses/by-sa/4.0
+    source: https://commons.wikimedia.org/wiki/File:Arenal_volcano_(70785p).jpg
+    generated: false
+  - file: seceda-slope
+    location: Seceda, Dolomites, Italy
+    alt: Skiers on a wide slope below Dolomite peaks
+    category: snow
+    author: Wolfgang Moroder
+    licence: CC BY-SA 3.0
+    licence_url: https://creativecommons.org/licenses/by-sa/3.0
+    source: https://commons.wikimedia.org/wiki/File:Groomed_skirun_from_Seceda_Val_Gardena.jpg
+    generated: false
+  - file: lenzerheide-piste
+    location: Lenzerheide, Switzerland
+    alt: Freshly groomed ski slope with mountains behind
+    category: snow
+    author: Maciupiciu68
+    licence: CC BY-SA 4.0
+    licence_url: https://creativecommons.org/licenses/by-sa/4.0
+    source: https://commons.wikimedia.org/wiki/File:Lenzerheide_Ski_Slope.jpg
+    generated: false
+  - file: are-morning
+    location: Åreskutan, Åre, Sweden
+    alt: Snowy mountain in pink morning light
+    category: snow
+    author: Guntars Mednis
+    licence: CC BY-SA 3.0
+    licence_url: https://creativecommons.org/licenses/by-sa/3.0
+    source: https://commons.wikimedia.org/wiki/File:Areskuten_in_the_morning_-_panoramio.jpg
+    generated: false
+  - file: lapland-sun
+    location: Kittilä, Lapland, Finland
+    alt: Low sun through snowy pine trees
+    category: snow
+    author: Markus Trienke
+    licence: CC BY-SA 3.0
+    licence_url: https://creativecommons.org/licenses/by-sa/3.0
+    source: https://commons.wikimedia.org/wiki/File:Morning_Gold_(147555519).jpeg
+    generated: false
+  - file: lapland-branches
+    location: Sodankylä, Lapland, Finland
+    alt: Snow-covered branches in soft sunlight
+    category: snow
+    author: Borja Asensio
+    licence: CC0
+    licence_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: https://commons.wikimedia.org/wiki/File:Beauty_In_The_Cold_(203418531).jpeg
+    generated: false
+  - file: giraffes
+    location: Masai Mara, Kenya
+    alt: Three giraffes in golden grass
+    category: safari
+    author: Byrdyak
+    licence: CC BY-SA 4.0
+    licence_url: https://creativecommons.org/licenses/by-sa/4.0
+    source: https://commons.wikimedia.org/wiki/File:Three_giraffes_01.jpg
+    generated: false
+  - file: kilimanjaro
+    location: Kilimanjaro seen from Amboseli, Kenya
+    alt: Snow-topped Kilimanjaro above acacia trees
+    category: safari
+    author: Sergey Pesterev
+    licence: CC BY-SA 4.0
+    licence_url: https://creativecommons.org/licenses/by-sa/4.0
+    source: https://commons.wikimedia.org/wiki/File:Kilimanjaro_from_Amboseli.jpg
+    generated: false
+  - file: serengeti-acacia
+    location: Serengeti, Tanzania
+    alt: Umbrella acacia on the savanna
+    category: safari
+    author: Diego Delso
+    licence: CC BY-SA 4.0
+    licence_url: https://creativecommons.org/licenses/by-sa/4.0
+    source: https://commons.wikimedia.org/wiki/File:Acacia_(Vachellia_tortilis),_parque_nacional_Serengueti,_Tanzania,_2024-05-26,_DD_26.jpg
+    generated: false
+  - file: navagio
+    location: Navagio, Zakynthos, Greece
+    alt: Bright blue bay below white cliffs
+    category: mediterranean
+    author: Wilnel José Verdú Guerrero
+    licence: CC BY-SA 4.0
+    licence_url: https://creativecommons.org/licenses/by-sa/4.0
+    source: https://commons.wikimedia.org/wiki/File:Navagio,_Zante_02.jpg
+    generated: false
+  - file: mykonos
+    location: Little Venice, Mykonos, Greece
+    alt: Waterfront houses in sunset light
+    category: mediterranean
+    author: Roberto Faccenda
+    licence: CC BY-SA 2.0
+    licence_url: https://creativecommons.org/licenses/by-sa/2.0
+    source: https://commons.wikimedia.org/wiki/File:Sunset_of_Mykonos.jpg
+    generated: false
+  - file: dubrovnik
+    location: Dubrovnik, Croatia
+    alt: Old walled town beside the sea
+    category: mediterranean
+    author: Diego Delso
+    licence: CC BY-SA 3.0
+    licence_url: https://creativecommons.org/licenses/by-sa/3.0
+    source: https://commons.wikimedia.org/wiki/File:Casco_viejo_de_Dubrovnik,_Croacia,_2014-04-14,_DD_01.JPG
+    generated: false
+  - file: lofoten
+    location: Reinefjorden, Lofoten, Norway
+    alt: Fishing villages below mountains lit by the midnight sun
+    category: mountains
+    author: Simo Räsänen (Ximonic)
+    licence: CC BY-SA 4.0
+    licence_url: https://creativecommons.org/licenses/by-sa/4.0
+    source: https://commons.wikimedia.org/wiki/File:Hamn%C3%B8ya,_Topp%C3%B8ya,_Olenils%C3%B8ya_and_other_islands_of_Reinefjorden_in_Moskenes,_Nordland,_Norway,_2022_June_-_2.jpg
+    generated: false
+  - file: moraine-lake
+    location: Moraine Lake, Canada
+    alt: Turquoise lake below snowy peaks
+    category: mountains
+    author: Ronny Von Arx
+    licence: CC BY-SA 3.0
+    licence_url: https://creativecommons.org/licenses/by-sa/3.0
+    source: https://commons.wikimedia.org/wiki/File:Moraine_Lake_(193629991).jpeg
+    generated: false
+  - file: fitz-roy
+    location: Fitz Roy, Patagonia, Argentina
+    alt: Snowy granite peaks framed by trees
+    category: mountains
+    author: Jenny Mealing, colour balance adjusted by Lycaon
+    licence: CC BY 2.0
+    licence_url: https://creativecommons.org/licenses/by/2.0
+    source: https://commons.wikimedia.org/wiki/File:Fitz_Roy_framed_trees_(colour_balans).jpg
+    generated: false
+  - file: machu-picchu
+    location: Machu Picchu, Peru
+    alt: Inca ruins on a green mountain ridge
+    category: mountains
+    author: Martin St-Amant (S23678)
+    licence: CC BY-SA 3.0
+    licence_url: https://creativecommons.org/licenses/by-sa/3.0
+    source: https://commons.wikimedia.org/wiki/File:80_-_Machu_Picchu_-_Juin_2009_-_edit.jpg
+    generated: false
+  - file: prague
+    location: Prague, Czechia
+    alt: River and Charles Bridge under evening clouds
+    category: cities
+    author: DXR
+    licence: CC BY-SA 4.0
+    licence_url: https://creativecommons.org/licenses/by-sa/4.0
+    source: https://commons.wikimedia.org/wiki/File:North_view_of_Charles_Bridge_from_M%C3%A1nes%C5%AFv_most,_Prague_20160808_1.jpg
+    generated: false
+  - file: chefchaouen
+    location: Chefchaouen, Morocco
+    alt: Blue-painted steps and doors
+    category: cities
+    author: Fbrandao.1963
+    licence: CC BY-SA 4.0
+    licence_url: https://creativecommons.org/licenses/by-sa/4.0
+    source: https://commons.wikimedia.org/wiki/File:2018_01_(Blue)_-_Chaouen.jpg
+    generated: false
+  - file: kyoto-pavilion
+    location: Kinkaku-ji, Kyoto, Japan
+    alt: Golden pavilion by a pond with red maple leaves
+    category: cities
+    author: Martin Falbisoner
+    licence: CC BY-SA 4.0
+    licence_url: https://creativecommons.org/licenses/by-sa/4.0
+    source: https://commons.wikimedia.org/wiki/File:Kinkaku-ji_in_November_2016_-02.jpg
+    generated: false
+  - file: kyoto-temple
+    location: Kiyomizu-dera, Kyoto, Japan
+    alt: Temple above red autumn trees
+    category: cities
+    author: Martin Falbisoner
+    licence: CC BY-SA 4.0
+    licence_url: https://creativecommons.org/licenses/by-sa/4.0
+    source: https://commons.wikimedia.org/wiki/File:Kiyomizu-dera,_Kyoto,_November_2016_-01.jpg
+    generated: false
+  - file: tokyo-pagoda
+    location: Senso-ji, Tokyo, Japan
+    alt: Red five-storey pagoda
+    category: cities
+    author: Jakub Hałun
+    licence: CC BY 4.0
+    licence_url: https://creativecommons.org/licenses/by/4.0
+    source: https://commons.wikimedia.org/wiki/File:Five-storied_Pagoda,_Sensoji,_Tokyo,_20240824_1103_5616.jpg
+    generated: false
+  - file: mountain-tent
+    location: Kabardino-Balkaria, Caucasus, Russia
+    alt: Yellow tent below a snowy mountain
+    category: camping
+    author: Alexander Novikov
+    licence: CC BY-SA 4.0
+    licence_url: https://creativecommons.org/licenses/by-sa/4.0
+    source: https://commons.wikimedia.org/wiki/File:Chegem-001.jpg
+    generated: false
+  - file: glowing-tent
+    location: Norway
+    alt: Orange tent glowing at dusk in the mountains
+    category: camping
+    author: Christer Gundersen
+    licence: CC BY 3.0
+    licence_url: https://creativecommons.org/licenses/by/3.0
+    source: https://commons.wikimedia.org/wiki/File:Norwegian_Mountains_(247968919).jpeg
+    generated: false
+  - file: beech-forest
+    location: Spain
+    alt: Mossy beech trees in mist
+    category: camping
+    author: Jesús Ignacio Bravo Soler
+    licence: CC BY 3.0
+    licence_url: https://creativecommons.org/licenses/by/3.0
+    source: https://commons.wikimedia.org/wiki/File:Beech_forest_(76313223).jpg
+    generated: false
+  - file: autumn-path
+    location: Mason Neck State Park, Virginia, USA
+    alt: Boardwalk through an orange autumn forest
+    category: camping
+    author: vastateparksstaff
+    licence: CC BY 2.0
+    licence_url: https://creativecommons.org/licenses/by/2.0
+    source: https://commons.wikimedia.org/wiki/File:Autumn_at_Mason_Neck_(32772361020).jpg
+    generated: false
