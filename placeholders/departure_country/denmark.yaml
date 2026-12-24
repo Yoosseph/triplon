@@ -1,0 +1,211 @@
+country: Denmark
+code: DK
+currency: DKK
+languages: [da]
+airports:
+  - iata: CPH
+    name: Copenhagen Airport
+    country: DK
+    serves: Copenhagen, Zealand and eastern Denmark; most routes for the whole country
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Denmark
+      - https://en.wikipedia.org/wiki/Copenhagen_Airport
+  - iata: BLL
+    name: Billund Airport
+    country: DK
+    serves: Central and southern Jutland, and Funen
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Denmark
+      - https://en.wikipedia.org/wiki/Billund_Airport
+      - https://www.thelocal.dk/20260227/denmarks-billund-airport-suffers-major-loss-in-passenger-numbers
+  - iata: AAL
+    name: Aalborg Airport
+    country: DK
+    serves: Aalborg and northern Jutland
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Denmark
+      - https://en.wikipedia.org/wiki/Aalborg_Airport
+  - iata: AAR
+    name: Aarhus Airport
+    country: DK
+    serves: Aarhus and eastern Jutland
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Denmark
+      - https://en.wikipedia.org/wiki/Aarhus_Airport
+      - https://www.aar.dk/
+  - iata: HAM
+    name: Hamburg Airport
+    country: DE
+    serves: Southern Jutland
+    evidence:
+      - https://www.hamburg-airport.de/en/corporate
+      - https://www.nazar.dk/afbudsrejser
+      - https://www.travelmarket.dk/afbudsrejser.cfm
+      - https://www.corendon.dk/rejser/afbudsrejser
+      - https://www.sunweb.dk/rejser/afbudsrejser/hamburg
+  - iata: RNN
+    name: Bornholm Airport
+    country: DK
+    serves: Bornholm
+    evidence:
+      - https://en.wikipedia.org/wiki/Bornholm_Airport
+  - iata: KRP
+    name: Midtjyllands Airport, Karup
+    country: DK
+    serves: Central and western Jutland
+    evidence:
+      - https://en.wikipedia.org/wiki/Midtjyllands_Airport
+      - https://karup-lufthavn.dk/
+  - iata: SGD
+    name: Sønderborg Airport
+    country: DK
+    serves: Sønderborg, Aabenraa and southernmost Jutland
+    evidence:
+      - https://en.wikipedia.org/wiki/S%C3%B8nderborg_Airport
+      - https://www.sonderborg-lufthavn.dk/
+sites:
+  - name: Spies
+    url: https://www.spies.dk/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Tour operator selling charter packages, city breaks and flights. Last-minute results show total and per-person prices."
+    evidence:
+      - https://www.spies.dk/afbudsrejser
+      - https://www.rejsegarantifonden.dk/medlem?s=Spies
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/25-dinamarca-estructura-sector-turistico-2026.pdf
+      - https://www.semrush.com/trending-websites/dk/travel-and-tourism
+    status: verified
+    last_verified: 2026-12-24
+  - name: TUI
+    url: https://www.tui.dk/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Tour operator selling charter and city packages, flights and hotels. Homepage offers show prices for two people."
+    evidence:
+      - https://www.tui.dk/
+      - https://www.rejsegarantifonden.dk/medlem?s=TUI
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/25-dinamarca-estructura-sector-turistico-2026.pdf
+      - https://www.semrush.com/trending-websites/dk/travel-and-tourism
+    status: verified
+    last_verified: 2026-12-24
+  - name: Bravo Tours
+    url: https://www.bravotours.dk/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Charter package operator in the Travelheart group. Shows from-prices for destinations and hotel types."
+    evidence:
+      - https://www.bravotours.dk/
+      - https://www.rejsegarantifonden.dk/medlem?s=Bravo
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/25-dinamarca-estructura-sector-turistico-2026.pdf
+    status: verified
+    last_verified: 2026-12-24
+  - name: Apollo
+    url: https://www.apollorejser.dk/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Tour operator selling charter, active and city packages and flights. Last-minute results show the total for two adults."
+    evidence:
+      - https://www.apollorejser.dk/afbudsrejser
+      - https://www.rejsegarantifonden.dk/medlem?s=Apollo
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/25-dinamarca-estructura-sector-turistico-2026.pdf
+    status: verified
+    last_verified: 2026-12-24
+  - name: Travelmarket
+    url: https://www.travelmarket.dk/
+    type: comparison
+    scope: local
+    rank: 5
+    notes: "Danish-owned comparison of charter, last-minute, flight and hotel prices, founded 1996. Booking happens on the seller's site."
+    evidence:
+      - https://www.travelmarket.dk/afbudsrejser.cfm
+      - https://www.travelmarket.dk/om-travelmarket.htm
+    status: verified
+    last_verified: 2026-12-24
+  - name: Sunweb
+    url: https://www.sunweb.dk/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Online operator of sun and ski packages. Shows prices per person. Covered by a Dutch travel guarantee."
+    evidence:
+      - https://www.sunweb.dk/rejser/afbudsrejser/hamburg
+      - https://www.rejsegarantifonden.dk/medlem?s=Sunweb
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/25-dinamarca-estructura-sector-turistico-2026.pdf
+    status: verified
+    last_verified: 2026-12-24
+  - name: Afbudsrejser.dk
+    url: https://www.afbudsrejser.dk/
+    type: comparison
+    scope: local
+    rank: 7
+    notes: "Compares packages, flights and hotels, with prices per adult. Owned by Reisegiganten; booking happens on the seller's site."
+    evidence:
+      - https://www.afbudsrejser.dk/
+      - https://www.afbudsrejser.dk/artikler/om
+    status: verified
+    last_verified: 2026-12-24
+  - name: Århus Charter
+    url: https://www.aarhuscharter.dk/
+    type: package
+    scope: local
+    rank: 8
+    notes: "Charter package operator in the Travelheart group, based in Aarhus. Shows from-prices per person."
+    evidence:
+      - https://www.aarhuscharter.dk/
+      - https://www.rejsegarantifonden.dk/medlem?s=%C3%85rhus%20Charter
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/25-dinamarca-estructura-sector-turistico-2026.pdf
+      - https://via.ritzau.dk/pressemeddelelse/15215680/arhus-charter-karet-til-danmarks-bedste-charterarrangor-for-niende-gang?lang=da
+    status: verified
+    last_verified: 2026-12-24
+  - name: FolkeFerie.dk
+    url: https://www.folkeferie.dk/
+    type: package
+    scope: local
+    rank: 9
+    notes: "Package operator owned by DFF-Fonden. Malta offers show per-person price, departure airport, length and room."
+    evidence:
+      - https://www.folkeferie.dk/tilbud/
+      - https://www.folkeferie.dk/om-folkeferiedk/
+      - https://www.rejsegarantifonden.dk/medlem?s=FolkeFerie
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/25-dinamarca-estructura-sector-turistico-2026.pdf
+    status: verified
+    last_verified: 2026-12-24
+  - name: Corendon
+    url: https://www.corendon.dk/
+    type: package
+    scope: local
+    rank: 10
+    notes: "Package operator with many Turkey hotels. Shows from-prices per person. Covered by a Dutch travel guarantee."
+    evidence:
+      - https://www.corendon.dk/rejser/afbudsrejser
+      - https://www.rejsegarantifonden.dk/medlem?s=Corendon
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/25-dinamarca-estructura-sector-turistico-2026.pdf
+    status: verified
+    last_verified: 2026-12-24
+  - name: Nazar
+    url: https://www.nazar.dk/
+    type: package
+    scope: local
+    rank: 11
+    notes: "All-inclusive package operator owned by TUI Group, mainly Turkey. Shows prices per adult. Covered by a Swedish travel guarantee."
+    evidence:
+      - https://www.nazar.dk/afbudsrejser
+      - https://www.nazar.dk/om-nazar/om-os
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/25-dinamarca-estructura-sector-turistico-2026.pdf
+    status: verified
+    last_verified: 2026-12-24
+  - name: FDM Travel
+    url: https://fdmtravel.dk/
+    type: package
+    scope: local
+    rank: 12
+    notes: "Travel agency specialising in self-drive holidays and road trips. Listings show from-prices, length and distance."
+    evidence:
+      - https://fdmtravel.dk/
+      - https://www.rejsegarantifonden.dk/medlem?s=FDM
+    status: verified
+    last_verified: 2026-12-24
