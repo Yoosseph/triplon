@@ -1,0 +1,248 @@
+country: Finland
+code: FI
+currency: EUR
+languages: [fi, sv]
+airports:
+  - iata: HEL
+    name: Helsinki Airport
+    country: FI
+    serves: Helsinki, Uusimaa and the whole country
+    evidence:
+      - https://www.finavia.fi/en/newsroom/2026/statistics-2025-leisure-travel-driven-airports-northern-finland-lead-growth
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_the_Nordic_countries
+      - https://www.tui.fi/matkatarjoukset/akkilahdot/
+  - iata: OUL
+    name: Oulu Airport
+    country: FI
+    serves: Oulu and northern Ostrobothnia
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_the_Nordic_countries
+      - https://en.wikipedia.org/wiki/Oulu_Airport
+      - https://www.tui.fi/matkatarjoukset/akkilahdot/
+      - https://www.tjareborg.fi/akkilahdot
+  - iata: TKU
+    name: Turku Airport
+    country: FI
+    serves: Turku and southwestern Finland
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_the_Nordic_countries
+      - https://en.wikipedia.org/wiki/Turku_Airport
+      - https://www.tui.fi/matkatarjoukset/akkilahdot/
+      - https://www.tjareborg.fi/akkilahdot
+  - iata: VAA
+    name: Vaasa Airport
+    country: FI
+    serves: Vaasa and Ostrobothnia
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_the_Nordic_countries
+      - https://en.wikipedia.org/wiki/Vaasa_Airport
+      - https://www.tui.fi/matkatarjoukset/akkilahdot/
+      - https://www.tjareborg.fi/akkilahdot
+  - iata: KUO
+    name: Kuopio Airport
+    country: FI
+    serves: Kuopio and northern Savonia
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_the_Nordic_countries
+      - https://en.wikipedia.org/wiki/Kuopio_Airport
+      - https://www.tui.fi/matkatarjoukset/akkilahdot/
+      - https://www.tjareborg.fi/akkilahdot
+  - iata: TMP
+    name: Tampere-Pirkkala Airport
+    country: FI
+    serves: Tampere and Pirkanmaa
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_the_Nordic_countries
+      - https://en.wikipedia.org/wiki/Tampere%E2%80%93Pirkkala_Airport
+      - https://www.tui.fi/matkatarjoukset/akkilahdot/
+      - https://www.tjareborg.fi/akkilahdot
+  - iata: RVN
+    name: Rovaniemi Airport
+    country: FI
+    serves: Rovaniemi and Lapland
+    evidence:
+      - https://www.finavia.fi/en/newsroom/2026/statistics-2025-leisure-travel-driven-airports-northern-finland-lead-growth
+      - https://en.wikipedia.org/wiki/Rovaniemi_Airport
+      - https://www.tui.fi/matkatarjoukset/akkilahdot/
+  - iata: MHQ
+    name: Mariehamn Airport
+    country: FI
+    serves: Åland
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_the_Nordic_countries
+      - https://en.wikipedia.org/wiki/Mariehamn_Airport
+sites:
+  - name: TUI
+    url: https://www.tui.fi/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Tour operator selling packages, flights and hotels from several Finnish airports. Results show total price for the party."
+    evidence:
+      - https://www.tui.fi/matkatarjoukset/akkilahdot/
+      - https://www.tui.fi/fi/hae-matka?airports%5B%5D=HEL&units%5B%5D=&when=31-12-2026&until=&flexibility=true&monthSearch=false&flexibleDays=3&flexibleMonths=&noOfAdults=2&noOfChildren=0&childrenAge=&duration=7115&choiceSearch=true&searchRequestType=ins&searchType=search&sp=true&multiSelect=true&room=&isVilla=false&showSearchFilters=2&reqType=&sortBy=&fcp=false&semanticSearchType=Default
+      - https://www.semrush.com/trending-websites/fi/travel-and-tourism
+      - https://www.epsi-finland.org/wp-content/uploads/2026/06/epsi-matkatoimistot-2026-study-summary.pdf
+      - https://www.kkv.fi/en/consumer-affairs/travel-and-accommodation/travel-packages-and-linked-travel-arrangements/travel-guarantee-register/
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-24
+  - name: Tjäreborg
+    url: https://www.tjareborg.fi/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Tour operator selling charter packages and flights from six Finnish airports. Shows total and per-person prices."
+    evidence:
+      - https://www.tjareborg.fi/akkilahdot
+      - https://www.semrush.com/website/tjareborg.fi/overview/
+      - https://www.epsi-finland.org/wp-content/uploads/2026/06/epsi-matkatoimistot-2026-study-summary.pdf
+      - https://www.kkv.fi/en/consumer-affairs/travel-and-accommodation/travel-packages-and-linked-travel-arrangements/travel-guarantee-register/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Aurinkomatkat
+    url: https://www.aurinkomatkat.fi/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Tour operator selling packages with Finnair flights, including checked baggage. Listings show from-prices per adult."
+    evidence:
+      - https://www.aurinkomatkat.fi/akkilahdot
+      - https://www.semrush.com/website/aurinkomatkat.fi/overview/
+      - https://www.epsi-finland.org/wp-content/uploads/2026/06/epsi-matkatoimistot-2026-study-summary.pdf
+      - https://www.kkv.fi/en/consumer-affairs/travel-and-accommodation/travel-packages-and-linked-travel-arrangements/travel-guarantee-register/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Finnair
+    url: https://www.finnair.com/fi-fi
+    type: flights
+    scope: local
+    rank: 4
+    notes: "Finnish airline selling flights and flight-plus-hotel packages. Offer pages show one-way fares and package from-prices."
+    evidence:
+      - https://www.finnair.com/fi-fi/lentotarjoukset
+      - https://www.semrush.com/trending-websites/fi/travel-and-tourism
+      - https://www.kkv.fi/en/consumer-affairs/travel-and-accommodation/travel-packages-and-linked-travel-arrangements/travel-guarantee-register/
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-24
+  - name: Rantapallo
+    url: https://www.rantapallo.fi/
+    type: comparison
+    scope: local
+    rank: 5
+    notes: "Compares packages from operators including TUI, Tjäreborg and Apollo, plus flights. Shows totals; booking happens elsewhere."
+    evidence:
+      - https://matka.rantapallo.fi/akkilahdot
+      - https://www.rantapallo.fi/about/
+      - https://www.semrush.com/website/rantapallo.fi/overview/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Apollomatkat
+    url: https://www.apollomatkat.fi/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Tour operator selling packages and flights; part of DERTOUR Nordic. Results show the total for all travellers."
+    evidence:
+      - https://www.apollomatkat.fi/akkilahdot
+      - https://www.semrush.com/website/apollomatkat.fi/overview/
+      - https://www.kkv.fi/en/consumer-affairs/travel-and-accommodation/travel-packages-and-linked-travel-arrangements/travel-guarantee-register/
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-24
+  - name: Viking Line
+    url: https://www.vikingline.fi/
+    type: package
+    scope: local
+    rank: 7
+    notes: "Ferry company selling cruises and ferry-plus-hotel packages to Tallinn, Stockholm and Åland. Shows per-person from-prices."
+    evidence:
+      - https://www.vikingline.fi/hotellipaketit/viro/tallinna/
+      - https://www.semrush.com/trending-websites/fi/travel-and-tourism
+      - https://www.regeringen.ax/sites/default/files/attachments/page/Register%20%C3%B6ver%20resebyr%C3%A5er_hemsida_18.pdf
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-24
+  - name: Nazar
+    url: https://www.nazar.fi/
+    type: package
+    scope: local
+    rank: 8
+    notes: "All-inclusive package operator, mainly Turkey, Rhodes and Cyprus. Shows from-prices for flight-inclusive weeks."
+    evidence:
+      - https://www.nazar.fi/tarjouksia
+      - https://matka.rantapallo.fi/akkilahdot
+      - https://www.kkv.fi/en/consumer-affairs/travel-and-accommodation/travel-packages-and-linked-travel-arrangements/travel-guarantee-register/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Matkapojat
+    url: https://matkapojat.fi/
+    type: package
+    scope: local
+    rank: 9
+    notes: "Tour operator selling guided group tours, city breaks and cruises. Dates list per-person prices."
+    evidence:
+      - https://matkapojat.fi/matka/algarve/
+      - https://www.kkv.fi/en/consumer-affairs/travel-and-accommodation/travel-packages-and-linked-travel-arrangements/travel-guarantee-register/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Ikaalisten Matkatoimisto (imt.fi)
+    url: https://www.imt.fi/
+    type: package
+    scope: local
+    rank: 10
+    notes: "Tour operator selling Baltic hotel, spa and city trips by ferry, coach or air. Shows from-prices."
+    evidence:
+      - https://www.imt.fi/riika/lomat/riian-kaupunkiloma-lentaen-tampereelta/
+      - https://www.imt.fi/ikaalisten-matkatoimisto/
+      - https://www.kkv.fi/en/consumer-affairs/travel-and-accommodation/travel-packages-and-linked-travel-arrangements/travel-guarantee-register/
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-24
+  - name: Kon-Tiki Tours
+    url: https://www.kontiki.fi/
+    type: package
+    scope: local
+    rank: 11
+    notes: "Tour operator selling guided group and cultural tours, with dates and prices listed."
+    evidence:
+      - https://www.kontiki.fi/
+      - https://www.kkv.fi/en/consumer-affairs/travel-and-accommodation/travel-packages-and-linked-travel-arrangements/travel-guarantee-register/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Lentodiilit
+    url: https://lentodiilit.fi/
+    type: deals
+    scope: local
+    rank: 12
+    notes: "Publishes flight, hotel and package offers with example prices. Does not sell travel. The site names no operator."
+    evidence:
+      - https://lentodiilit.fi/
+      - https://lentodiilit.fi/ota-yhteytta/
+      - https://avoindata.prh.fi/opendata-ytj-api/v3/companies?name=Lentodiilit
+      - https://moottori.fi/uutinen/etsitko-edullista-akkilahtoa-finavian-vinkit-todellisiin-loytoihin/
+    status: unverified
+    last_verified: 2026-12-24
+  - name: Mytrip
+    url: https://fi.mytrip.com/
+    type: flights
+    scope: local
+    rank: 13
+    notes: "Online flight agency with a Finnish-language site. Prices were not seen during the check."
+    evidence:
+      - https://fi.mytrip.com/
+    status: unverified
+    bot_check: true
+    last_verified: 2026-12-24
+  - name: Ticket
+    url: https://www.ticket.fi/
+    type: package
+    scope: local
+    rank: 14
+    notes: "Online agency selling flights, hotels and combined trips. Prices and travel guarantee were not confirmed."
+    evidence:
+      - https://www.ticket.fi/
+      - https://matka.rantapallo.fi/akkilahdot
+    status: unverified
+    last_verified: 2026-12-24
