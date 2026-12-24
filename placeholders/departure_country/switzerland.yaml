@@ -119,6 +119,7 @@ sites:
       - https://garantiefonds.ch/teilnehmer/teilnehmer-am-garantiefonds
     status: verified
     last_verified: 2026-12-24
+    bot_check: true
   - name: easyJet holidays Switzerland
     url: https://www.easyjet.com/ch-fr/vacances
     type: package
@@ -132,6 +133,7 @@ sites:
       - https://www.semrush.com/trending-websites/ch/travel-and-tourism
     status: verified
     last_verified: 2026-12-24
+    bot_check: true
   - name: Helvetic Tours
     url: https://www.helvetictours.ch/
     type: package
