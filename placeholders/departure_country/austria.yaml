@@ -1,0 +1,202 @@
+country: Austria
+code: AT
+currency: EUR
+languages: [de]
+
+# Austrian airports are ordered by 2025 passengers. Foreign ones come last because no count of Austrian users was found.
+airports:
+  - iata: VIE
+    name: Vienna Airport
+    country: AT
+    serves: Vienna and eastern Austria, with the widest choice of routes
+    evidence: &traffic
+      - https://www.statistik.at/fileadmin/announcement/2026/02/20260219Zivilluftfahrt2025.pdf
+  - {iata: SZG, name: Salzburg Airport, country: AT, serves: Salzburg and surroundings, evidence: *traffic}
+  - {iata: INN, name: Innsbruck Airport, country: AT, serves: Innsbruck and Tyrol, evidence: *traffic}
+  - {iata: GRZ, name: Graz Airport, country: AT, serves: Graz and Styria, evidence: *traffic}
+  - {iata: LNZ, name: Linz Airport, country: AT, serves: Linz and Upper Austria, evidence: *traffic}
+  - {iata: KLU, name: Klagenfurt Airport, country: AT, serves: Klagenfurt and Carinthia, evidence: *traffic}
+  - iata: MUC
+    name: Munich Airport
+    country: DE
+    serves: Parts of western Austria
+    evidence:
+      - https://en.wikipedia.org/wiki/Munich_Airport
+      - https://www.restplatzboerse.at/last-minute/ab-muenchen/
+      - https://www.rhomberg-reisen.com/
+  - iata: BTS
+    name: Bratislava Airport
+    country: SK
+    serves: Vienna, Lower Austria and Burgenland, mainly for low-cost flights
+    evidence:
+      - https://www.news.at/ausflugsziele/flughafen-bratislava-vier-millionen-passagiere-wien
+  - iata: ZRH
+    name: Zurich Airport
+    country: CH
+    serves: Vorarlberg
+    evidence:
+      - https://en.wikipedia.org/wiki/Zurich_Airport
+      - https://www.oebb.at/de/regionale-angebote/vorarlberg/swiss-airrail-ticket
+      - https://www.rhomberg-reisen.com/reisen/flughafen-zuerich
+  - iata: FDH
+    name: Friedrichshafen Airport
+    country: DE
+    serves: Vorarlberg
+    evidence:
+      - https://www.rhomberg-reisen.com/reisen/flughafen-friedrichshafen
+      - https://www.rhomberg-reisen.com/info/rechtliches/impressum
+  - iata: ACH
+    name: St. Gallen-Altenrhein Airport
+    country: CH
+    serves: Vorarlberg
+    evidence:
+      - https://www.schwaebische.de/wirtschaft/keine-lust-auf-abenteuer-549557
+      - https://www.rhomberg-reisen.com/reisen/flughafen-altenrhein
+      - https://www.rhomberg-reisen.com/info/rechtliches/impressum
+  - iata: FMM
+    name: Memmingen Airport
+    country: DE
+    serves: Western Austria
+    evidence:
+      - https://www.schwaebische.de/regional/bodensee/flughafen-memmingen-zurueck-auf-wachstumskurs-1284693
+      - https://www.aerotelegraph.com/interviews/muenchen-kann-memmingen-nicht-ersetzen/gncgzb1
+
+sites:
+  - name: TUI Austria
+    url: https://www.tui.at/
+    type: package
+    scope: local
+    rank: 1
+    notes: Packages from six Austrian airports and Munich. Prices can be shown per person or as a total.
+    evidence:
+      - https://www.tui.at/pauschalreisen/suchen/regionen/?searchScope=PACKAGE&departureAirports=GRZ;INN;KLU;LNZ;MUC;SZG;VIE&startDate=2026-12-25&endDate=2027-01-27&duration=7-&panel=true
+      - https://www.tui.at/impressum/
+      - &report https://wien.arbeiterkammer.at/service/studien/WirtschaftundPolitik/branchenanalysen/2025_Branchenreport_Reisebueros.pdf
+      - &semrush https://www.semrush.com/trending-websites/at/travel-and-tourism
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-24
+  - name: HOFER REISEN
+    url: https://www.hofer-reisen.at/
+    type: package
+    scope: local
+    rank: 2
+    notes: Flight packages, tours and hotel stays organised by Eurotours. Lists show the total price for two adults.
+    evidence:
+      - https://www.hofer-reisen.at/at/reisearten/last-minute-d0000017
+      - https://www.hofer-reisen.at/at/service/ueber-uns
+      - https://www.hofer-reisen.at/at/service/impressum
+      - *report
+      - *semrush
+    status: verified
+    last_verified: 2026-12-24
+  - name: HolidayCheck
+    url: https://www.holidaycheck.at/
+    type: package
+    scope: local
+    rank: 3
+    notes: Hotel reviews and package price comparison. Prices are totals for two adults for one week, flight included.
+    evidence:
+      - https://www.holidaycheck.at/
+      - https://www.holidaycheck.at/impressum
+      - &ahrefs https://ahrefs.com/top/austria/travel-and-transportation
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-24
+  - name: Ruefa
+    url: https://www.ruefa.at/
+    type: package
+    scope: local
+    rank: 4
+    notes: Travel agency chain. Flight and hotel packages, tours and cruises, with prices per person in a double room.
+    evidence:
+      - https://www.ruefa.at/
+      - https://www.ruefa.at/ueber-uns/impressum
+      - *report
+    status: verified
+    last_verified: 2026-12-24
+  - name: Restplatzbörse
+    url: https://www.restplatzboerse.at/
+    type: package
+    scope: local
+    rank: 5
+    notes: Agency for last-minute and other packages from many operators. Offer lists by departure airport show total prices.
+    evidence:
+      - https://www.restplatzboerse.at/last-minute/ab-muenchen/
+      - https://www.restplatzboerse.at/impressum/
+      - *report
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-24
+  - name: BILLA Reisen
+    url: https://www.billareisen.at/
+    type: package
+    scope: local
+    rank: 6
+    notes: Travel portal of DERTOUR Austria. Packages list departure airport, date, board and price per person.
+    evidence:
+      - https://www.billareisen.at/Pauschalreisen/Sommerurlaub/Fluege-ab-Graz.html
+      - https://www.billareisen.at/Service/Impressum.html
+      - *report
+    status: verified
+    last_verified: 2026-12-24
+  - name: Austrian Airlines
+    url: https://www.austrian.com/at/de/homepage
+    type: flights
+    scope: local
+    rank: 7
+    notes: Airline site. Route pages show lowest return fares by month; displayed prices include taxes, fees and surcharges.
+    evidence:
+      - https://www.austrian.com/at/de/homepage
+      - https://www.austrian.com/lhg/at/de/o-d/cy-cy/wien-rom
+      - *ahrefs
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-24
+  - name: CHECK24 Reisen
+    url: https://urlaub.check24.at/
+    type: comparison
+    scope: local
+    rank: 8
+    notes: Compares packages, hotels and flights, with Austrian departures preselected. Results show total price for two people.
+    evidence:
+      - https://urlaub.check24.at/
+      - https://urlaub.check24.at/suche/hotel?areaId=546&offerSort=default&areaSort=topregion&transportType=flight&roomAllocation=A-A&departureDate=2027-05-01&returnDate=2027-10-31&days=1w&sorting=deal
+      - https://www.check24.at/unternehmen/impressum/
+    status: verified
+    last_verified: 2026-12-24
+  - name: ab in den urlaub
+    url: https://www.ab-in-den-urlaub.at/
+    type: package
+    scope: local
+    rank: 9
+    notes: German agency comparing over 80 operators. Offers show the total for two people and price per person.
+    evidence:
+      - https://www.ab-in-den-urlaub.at/lastminute
+      - https://www.ab-in-den-urlaub.at/ueber-uns
+      - https://www.ab-in-den-urlaub.at/service/impressum
+    status: verified
+    last_verified: 2026-12-24
+  - name: Urlaubsguru
+    url: https://www.urlaubsguru.at/
+    type: deals
+    scope: local
+    rank: 10
+    notes: Deal site and booking platform with a Vienna branch. Package prices are shown per person.
+    evidence:
+      - https://www.urlaubsguru.at/
+      - https://www.urlaubsguru.at/info/ueber-uns/
+      - https://www.urlaubsguru.at/impressum/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Rhomberg Reisen
+    url: https://www.rhomberg-reisen.com/
+    type: package
+    scope: local
+    rank: 11
+    notes: Tour operator in Dornbirn, Vorarlberg. Packages to Corsica, Greece and Menorca, with airport and price per person.
+    evidence:
+      - https://www.rhomberg-reisen.com/
+      - https://www.rhomberg-reisen.com/info/rechtliches/impressum
+    status: verified
+    last_verified: 2026-12-24
