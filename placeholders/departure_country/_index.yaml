@@ -1,0 +1,11 @@
+order: 10
+group: departure
+question: Which country are you travelling from?
+help: We use this to pick travel sites and airports that suit people who live there.
+input: select
+searchable: true
+required: true
+options_from: country_files
+validation:
+  message: Choose the country your trip starts in.
+sentence: "Departure country: {{value}}."

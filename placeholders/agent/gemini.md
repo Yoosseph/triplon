@@ -1,0 +1,4 @@
+- Use Chrome auto browse or the remote browser to fill in search forms on the travel sites. Use Google Search only to find pages.
+- When you ask me to confirm the task, or to submit a travel search form, say which site it is for.
+- If you cannot control a browser in this chat, tell me that I may need to select Task. It is not available in every country. If I cannot use it, open pages that already show dates and prices, and list every site you could not search with my dates among the sites you did not reach.
+- If I asked for a file, give me a file to download, not a Google Doc, a Google Sheet or a Canvas document.

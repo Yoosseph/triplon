@@ -1,0 +1,3 @@
+- If you have a browser that can click and fill in forms, use it to search the travel sites. Use web search only to find pages.
+- If you can only read pages, open pages that already show dates and prices. List every site you could not search with my dates among the sites you did not reach.
+- If you need my approval or help to continue, ask me and say exactly what you need.

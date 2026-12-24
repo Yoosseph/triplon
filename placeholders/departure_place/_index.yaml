@@ -1,0 +1,10 @@
+order: 20
+group: departure
+question: Which city or area are you leaving from?
+help: Enter a city or area, such as Malmö. If you only want to fly from certain airports, name them instead.
+input: text
+required: true
+validation:
+  max_length: 200
+  message: Enter a city, an area or one or more airports, using at most 200 characters.
+sentence: "Departure city, area or airports: {{value}}"

@@ -1,0 +1,13 @@
+order: 30
+group: destination
+question: Where do you want to go?
+help: Enter a country, city or area. You can name more than one, such as Greece or Cyprus.
+input: text
+required: false
+no_answer:
+  label: I'm open to ideas
+  sentence: "Destination: I am open to ideas. Suggest places that fit the rest of my request."
+validation:
+  max_length: 200
+  message: Enter a place, using at most 200 characters, or choose I'm open to ideas.
+sentence: "Destination: {{value}}"

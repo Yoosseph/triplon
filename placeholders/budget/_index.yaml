@@ -1,0 +1,13 @@
+order: 80
+group: money
+question: What is the most you want to spend in total, for everyone?
+help: Count travel and accommodation for the whole group and the whole trip, not the price per person.
+input: number
+required: false
+no_answer:
+  label: No limit
+  sentence: There is no budget limit.
+validation:
+  min: 1
+  message: Enter a whole number above 0, or choose No limit.
+sentence: "Maximum total budget for everyone: {{value}} {{currency.value}}."

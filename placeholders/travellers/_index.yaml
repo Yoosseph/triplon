@@ -1,0 +1,10 @@
+order: 70
+question: Who is travelling?
+help: Count everyone, including yourself. For each child, enter the age they will be when you travel, because it can change the price.
+input: people
+required: false
+default: {adults: 2, child_ages: []}
+validation:
+  max: 20
+  message: Enter at least 1 adult and at most 20 people. Give each child an age from 0 to 17.
+sentence: "Travellers: {{value}}."

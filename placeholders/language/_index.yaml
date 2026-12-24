@@ -1,0 +1,195 @@
+order: 130
+group: answer
+question: Which language should the answer be in?
+help: The text you copy from here is always in English. Only the answer you get back will be in this language.
+input: select
+searchable: true
+required: false
+default: en
+validation:
+  message: Choose a language from the list.
+sentence: "Write the answer in {{value}}."
+# ISO 639-1 codes (Library of Congress list). label is the language's own name and prompt its English name,
+# so search should match both. Names are from Unicode CLDR 48, or MediaWiki where CLDR has none.
+# For oj, mh and ng no own name could be confirmed, so the English name is used. Chinese is split by script. Left out: ae, cu and pi (ancient languages) and no (use nb or nn).
+options:
+  - {value: ab, label: Аԥсшәа, prompt: Abkhazian}
+  - {value: aa, label: Qafár af, prompt: Afar}
+  - {value: af, label: Afrikaans, prompt: Afrikaans}
+  - {value: ak, label: Akan, prompt: Akan}
+  - {value: sq, label: Shqip, prompt: Albanian}
+  - {value: am, label: አማርኛ, prompt: Amharic}
+  - {value: ar, label: العربية, prompt: Arabic}
+  - {value: an, label: Aragonés, prompt: Aragonese}
+  - {value: hy, label: Հայերեն, prompt: Armenian}
+  - {value: as, label: অসমীয়া, prompt: Assamese}
+  - {value: av, label: Авар, prompt: Avaric}
+  - {value: ay, label: Aymar aru, prompt: Aymara}
+  - {value: az, label: Azərbaycan, prompt: Azerbaijani}
+  - {value: bm, label: Bamanakan, prompt: Bambara}
+  - {value: ba, label: Башҡорт, prompt: Bashkir}
+  - {value: eu, label: Euskara, prompt: Basque}
+  - {value: be, label: Беларуская, prompt: Belarusian}
+  - {value: bn, label: বাংলা, prompt: Bengali}
+  - {value: bi, label: Bislama, prompt: Bislama}
+  - {value: bs, label: Bosanski, prompt: Bosnian}
+  - {value: br, label: Brezhoneg, prompt: Breton}
+  - {value: bg, label: Български, prompt: Bulgarian}
+  - {value: my, label: မြန်မာ, prompt: Burmese}
+  - {value: ca, label: Català, prompt: Catalan}
+  - {value: ch, label: Chamoru, prompt: Chamorro}
+  - {value: ce, label: Нохчийн, prompt: Chechen}
+  - {value: zh-Hans, label: 简体中文, prompt: Chinese (Simplified)}
+  - {value: zh-Hant, label: 繁體中文, prompt: Chinese (Traditional)}
+  - {value: cv, label: Чӑваш чӗлхи, prompt: Chuvash}
+  - {value: kw, label: Kernewek, prompt: Cornish}
+  - {value: co, label: Corsu, prompt: Corsican}
+  - {value: cr, label: Nēhiyawēwin / ᓀᐦᐃᔭᐍᐏᐣ, prompt: Cree}
+  - {value: hr, label: Hrvatski, prompt: Croatian}
+  - {value: cs, label: Čeština, prompt: Czech}
+  - {value: da, label: Dansk, prompt: Danish}
+  - {value: dv, label: ދިވެހިބަސް, prompt: Divehi (Maldivian)}
+  - {value: nl, label: Nederlands, prompt: Dutch}
+  - {value: dz, label: "རྫོང་ཁ", prompt: Dzongkha}
+  - {value: en, label: English, prompt: English}
+  - {value: eo, label: Esperanto, prompt: Esperanto}
+  - {value: et, label: Eesti, prompt: Estonian}
+  - {value: ee, label: Eʋegbe, prompt: Ewe}
+  - {value: fo, label: Føroyskt, prompt: Faroese}
+  - {value: fj, label: Na Vosa Vakaviti, prompt: Fijian}
+  - {value: tl, label: Filipino, prompt: Filipino (Tagalog)}
+  - {value: fi, label: Suomi, prompt: Finnish}
+  - {value: fr, label: Français, prompt: French}
+  - {value: ff, label: Fulfulde / Pulaar, prompt: Fula (Fulah)}
+  - {value: gl, label: Galego, prompt: Galician}
+  - {value: lg, label: Luganda, prompt: Ganda}
+  - {value: ka, label: ქართული, prompt: Georgian}
+  - {value: de, label: Deutsch, prompt: German}
+  - {value: el, label: Ελληνικά, prompt: Greek}
+  - {value: kl, label: Kalaallisut, prompt: Greenlandic (Kalaallisut)}
+  - {value: gn, label: Avañe'ẽ, prompt: Guarani}
+  - {value: gu, label: ગુજરાતી, prompt: Gujarati}
+  - {value: ht, label: Kreyòl ayisyen, prompt: Haitian Creole}
+  - {value: ha, label: Hausa, prompt: Hausa}
+  - {value: he, label: עברית, prompt: Hebrew}
+  - {value: hz, label: Otsiherero, prompt: Herero}
+  - {value: hi, label: हिन्दी, prompt: Hindi}
+  - {value: ho, label: Hiri Motu, prompt: Hiri Motu}
+  - {value: hu, label: Magyar, prompt: Hungarian}
+  - {value: is, label: Íslenska, prompt: Icelandic}
+  - {value: io, label: Ido, prompt: Ido}
+  - {value: ig, label: Igbo, prompt: Igbo}
+  - {value: id, label: Bahasa Indonesia, prompt: Indonesian}
+  - {value: ia, label: Interlingua, prompt: Interlingua}
+  - {value: ie, label: Interlingue, prompt: Interlingue}
+  - {value: iu, label: ᐃᓄᒃᑎᑐᑦ / Inuktitut, prompt: Inuktitut}
+  - {value: ik, label: Iñupiatun, prompt: Inupiaq}
+  - {value: ga, label: Gaeilge, prompt: Irish}
+  - {value: it, label: Italiano, prompt: Italian}
+  - {value: ja, label: 日本語, prompt: Japanese}
+  - {value: jv, label: Jawa, prompt: Javanese}
+  - {value: kn, label: ಕನ್ನಡ, prompt: Kannada}
+  - {value: kr, label: Kanuri, prompt: Kanuri}
+  - {value: ks, label: کٲشُر, prompt: Kashmiri}
+  - {value: kk, label: Қазақ тілі, prompt: Kazakh}
+  - {value: km, label: ខ្មែរ, prompt: Khmer}
+  - {value: ki, label: Gikuyu, prompt: Kikuyu}
+  - {value: rw, label: Ikinyarwanda, prompt: Kinyarwanda}
+  - {value: kv, label: Коми, prompt: Komi}
+  - {value: kg, label: Kongo, prompt: Kongo}
+  - {value: ko, label: 한국어, prompt: Korean}
+  - {value: kj, label: Kwanyama, prompt: Kuanyama}
+  - {value: ku, label: Kurdî, prompt: Kurdish}
+  - {value: ky, label: Кыргызча, prompt: Kyrgyz}
+  - {value: lo, label: ລາວ, prompt: Lao}
+  - {value: la, label: Latina, prompt: Latin}
+  - {value: lv, label: Latviešu, prompt: Latvian}
+  - {value: li, label: Limburgs, prompt: Limburgish}
+  - {value: ln, label: Lingála, prompt: Lingala}
+  - {value: lt, label: Lietuvių, prompt: Lithuanian}
+  - {value: lu, label: Tshiluba, prompt: Luba-Katanga}
+  - {value: lb, label: Lëtzebuergesch, prompt: Luxembourgish}
+  - {value: mk, label: Македонски, prompt: Macedonian}
+  - {value: mg, label: Malagasy, prompt: Malagasy}
+  - {value: ms, label: Bahasa Melayu, prompt: Malay}
+  - {value: ml, label: മലയാളം, prompt: Malayalam}
+  - {value: mt, label: Malti, prompt: Maltese}
+  - {value: gv, label: Gaelg, prompt: Manx}
+  - {value: mi, label: Māori, prompt: Māori}
+  - {value: mr, label: मराठी, prompt: Marathi}
+  - {value: mh, label: Marshallese, prompt: Marshallese}
+  - {value: mn, label: Монгол, prompt: Mongolian}
+  - {value: na, label: Dorerin Naoero, prompt: Nauru}
+  - {value: nv, label: Diné bizaad, prompt: Navajo}
+  - {value: ng, label: Ndonga, prompt: Ndonga}
+  - {value: ne, label: नेपाली, prompt: Nepali}
+  - {value: nd, label: isiNdebele, prompt: North Ndebele}
+  - {value: se, label: Davvisámegiella, prompt: Northern Sami}
+  - {value: nb, label: Norsk bokmål, prompt: Norwegian Bokmål}
+  - {value: nn, label: Norsk nynorsk, prompt: Norwegian Nynorsk}
+  - {value: ny, label: Chi-Chewa, prompt: Nyanja (Chichewa)}
+  - {value: oc, label: Occitan, prompt: Occitan}
+  - {value: or, label: ଓଡ଼ିଆ, prompt: Odia}
+  - {value: oj, label: Ojibwa, prompt: Ojibwa}
+  - {value: om, label: Oromoo, prompt: Oromo}
+  - {value: os, label: Ирон, prompt: Ossetic}
+  - {value: ps, label: پښتو, prompt: Pashto}
+  - {value: fa, label: فارسی, prompt: Persian (Farsi)}
+  - {value: pl, label: Polski, prompt: Polish}
+  - {value: pt, label: Português, prompt: Portuguese}
+  - {value: pa, label: ਪੰਜਾਬੀ, prompt: Punjabi}
+  - {value: qu, label: Runasimi, prompt: Quechua}
+  - {value: ro, label: Română, prompt: Romanian}
+  - {value: rm, label: Rumantsch, prompt: Romansh}
+  - {value: rn, label: Ikirundi, prompt: Rundi}
+  - {value: ru, label: Русский, prompt: Russian}
+  - {value: sm, label: Gagana Samoa, prompt: Samoan}
+  - {value: sg, label: Sängö, prompt: Sango}
+  - {value: sa, label: संस्कृत भाषा, prompt: Sanskrit}
+  - {value: sc, label: Sardu, prompt: Sardinian}
+  - {value: gd, label: Gàidhlig, prompt: Scottish Gaelic}
+  - {value: sr, label: Српски / srpski, prompt: Serbian}
+  - {value: sn, label: chiShona, prompt: Shona}
+  - {value: ii, label: ꆈꌠꉙ, prompt: Sichuan Yi (Nuosu)}
+  - {value: sd, label: سنڌي, prompt: Sindhi}
+  - {value: si, label: සිංහල, prompt: Sinhala}
+  - {value: sk, label: Slovenčina, prompt: Slovak}
+  - {value: sl, label: Slovenščina, prompt: Slovenian}
+  - {value: so, label: Soomaali, prompt: Somali}
+  - {value: nr, label: isiNdebele seSewula, prompt: South Ndebele}
+  - {value: st, label: Sesotho, prompt: Southern Sotho}
+  - {value: es, label: Español, prompt: Spanish}
+  - {value: su, label: Basa Sunda, prompt: Sundanese}
+  - {value: sw, label: Kiswahili, prompt: Swahili}
+  - {value: ss, label: SiSwati, prompt: Swati}
+  - {value: sv, label: Svenska, prompt: Swedish}
+  - {value: ty, label: Reo tahiti, prompt: Tahitian}
+  - {value: tg, label: Тоҷикӣ, prompt: Tajik}
+  - {value: ta, label: தமிழ், prompt: Tamil}
+  - {value: tt, label: Татар, prompt: Tatar}
+  - {value: te, label: తెలుగు, prompt: Telugu}
+  - {value: th, label: ไทย, prompt: Thai}
+  - {value: bo, label: "བོད་སྐད་", prompt: Tibetan}
+  - {value: ti, label: ትግርኛ, prompt: Tigrinya}
+  - {value: to, label: Lea fakatonga, prompt: Tongan}
+  - {value: ts, label: Xitsonga, prompt: Tsonga}
+  - {value: tn, label: Setswana, prompt: Tswana}
+  - {value: tr, label: Türkçe, prompt: Turkish}
+  - {value: tk, label: Türkmen dili, prompt: Turkmen}
+  - {value: tw, label: Twi, prompt: Twi}
+  - {value: uk, label: Українська, prompt: Ukrainian}
+  - {value: ur, label: اردو, prompt: Urdu}
+  - {value: ug, label: ئۇيغۇرچە, prompt: Uyghur}
+  - {value: uz, label: O‘zbek, prompt: Uzbek}
+  - {value: ve, label: Tshivenda, prompt: Venda}
+  - {value: vi, label: Tiếng Việt, prompt: Vietnamese}
+  - {value: vo, label: Volapük, prompt: Volapük}
+  - {value: wa, label: Walon, prompt: Walloon}
+  - {value: cy, label: Cymraeg, prompt: Welsh}
+  - {value: fy, label: Frysk, prompt: Western Frisian}
+  - {value: wo, label: Wolof, prompt: Wolof}
+  - {value: xh, label: IsiXhosa, prompt: Xhosa}
+  - {value: yi, label: ייִדיש, prompt: Yiddish}
+  - {value: yo, label: Èdè Yorùbá, prompt: Yoruba}
+  - {value: za, label: Vahcuengh, prompt: Zhuang}
+  - {value: zu, label: isiZulu, prompt: Zulu}

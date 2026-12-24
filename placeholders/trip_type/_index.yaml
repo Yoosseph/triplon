@@ -1,0 +1,24 @@
+order: 40
+group: destination
+question: What kind of trip do you want?
+help: Choose one or more. Leave it on Any kind if you do not mind.
+input: multi_select
+required: false
+options:
+  - {value: beach, label: Beach and sun, prompt: beach and sun}
+  - {value: city, label: City break, prompt: city break}
+  - {value: nature, label: Nature and hiking, prompt: nature and hiking}
+  - {value: ski, label: Skiing and snow, prompt: skiing and snow}
+  - {value: family, label: Family-friendly, prompt: family-friendly}
+  - {value: culture, label: Culture and history, prompt: culture and history}
+  - {value: food, label: Food and drink, prompt: food and drink}
+  - {value: wellness, label: Spa and relaxation, prompt: spa and relaxation}
+  - {value: active, label: Sports and adventure, prompt: sports and adventure}
+  - {value: nightlife, label: Nightlife, prompt: nightlife}
+  - {value: romantic, label: Romantic, prompt: romantic}
+no_answer:
+  label: Any kind
+  sentence: "Type of trip: any kind."
+validation:
+  message: Choose at least one kind of trip, or choose Any kind.
+sentence: "Type of trip: {{value}}."

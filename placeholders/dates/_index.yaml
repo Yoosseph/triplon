@@ -1,0 +1,9 @@
+order: 50
+group: when
+question: When do you want to travel?
+help: Choose exact dates if you know the day you leave and the day you come home. Choose flexible if any time within a period works.
+input: date_period
+required: true
+validation:
+  message: Choose a start date and a later end date. Neither can be in the past.
+sentence: "Travel dates, from departure to return: {{value}}."

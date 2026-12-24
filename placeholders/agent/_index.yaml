@@ -1,0 +1,14 @@
+order: 150
+question: Which AI agent will you use?
+help: An AI agent is an app that can visit websites for you. You will paste your finished text into it. Some apps need a paid plan to use websites. Choose Other if yours is not listed or you are not sure.
+input: select
+required: false
+options:
+  - {value: claude, label: Claude, file: claude.md}
+  - {value: gpt, label: ChatGPT, file: gpt.md}
+  - {value: gemini, label: Gemini, file: gemini.md}
+  - {value: other, label: Other or not sure, file: other.md}
+default: other
+validation:
+  message: Choose the app you will use, or choose Other or not sure.
+sentence: "{{content}}"

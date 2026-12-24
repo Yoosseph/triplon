@@ -1,0 +1,3 @@
+- Use the cloud browser or the built-in browser to fill in search forms on the travel sites. Use web search only to find pages.
+- If you need my approval to open websites, ask for all the sites in one message before you start.
+- If you have no browser in this chat, tell me that I may need to select Work or a higher reasoning level. If I cannot, open pages that already show dates and prices, and list every site you could not search with my dates among the sites you did not reach.

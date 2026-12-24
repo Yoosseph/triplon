@@ -1,0 +1,3 @@
+- Use a browser that can click and fill in search forms: the built-in browser, Claude in Chrome or the cloud browser, whichever is available. Web search and web fetch only read pages, so use them to find pages, not to run a search with my dates.
+- If you have no such browser, open pages that already show dates and prices. List every site you could not search with my dates among the sites you did not reach.
+- If I asked for a file, give me a file to download, not an artifact.

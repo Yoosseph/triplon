@@ -1,0 +1,170 @@
+order: 90
+group: money
+question: Which currency should prices be in?
+help: Your budget and all the prices you get back will use this currency.
+input: select
+searchable: true
+required: false
+default_from: departure_country.currency
+validation:
+  message: Choose a currency from the list. You can search by name or by code, such as EUR.
+sentence: "Currency: {{value}}."
+# Active codes in ISO 4217 List One (SIX, published 2026-09-17). Names are from Unicode CLDR 48.
+# Left out because nobody pays for a trip with them: fund codes, precious metals,
+# units of account, and the codes for testing and for no currency.
+options:
+  - {value: AFN, label: Afghan Afghani (AFN), prompt: AFN}
+  - {value: ALL, label: Albanian Lek (ALL), prompt: ALL}
+  - {value: DZD, label: Algerian Dinar (DZD), prompt: DZD}
+  - {value: AOA, label: Angolan Kwanza (AOA), prompt: AOA}
+  - {value: ARS, label: Argentine Peso (ARS), prompt: ARS}
+  - {value: AMD, label: Armenian Dram (AMD), prompt: AMD}
+  - {value: AWG, label: Aruban Florin (AWG), prompt: AWG}
+  - {value: AUD, label: Australian Dollar (AUD), prompt: AUD}
+  - {value: AZN, label: Azerbaijani Manat (AZN), prompt: AZN}
+  - {value: BSD, label: Bahamian Dollar (BSD), prompt: BSD}
+  - {value: BHD, label: Bahraini Dinar (BHD), prompt: BHD}
+  - {value: BDT, label: Bangladeshi Taka (BDT), prompt: BDT}
+  - {value: BBD, label: Barbadian Dollar (BBD), prompt: BBD}
+  - {value: BYN, label: Belarusian Ruble (BYN), prompt: BYN}
+  - {value: BZD, label: Belize Dollar (BZD), prompt: BZD}
+  - {value: BMD, label: Bermudan Dollar (BMD), prompt: BMD}
+  - {value: BTN, label: Bhutanese Ngultrum (BTN), prompt: BTN}
+  - {value: BOB, label: Bolivian Boliviano (BOB), prompt: BOB}
+  - {value: BAM, label: Bosnia-Herzegovina Convertible Mark (BAM), prompt: BAM}
+  - {value: BWP, label: Botswanan Pula (BWP), prompt: BWP}
+  - {value: BRL, label: Brazilian Real (BRL), prompt: BRL}
+  - {value: GBP, label: British Pound (GBP), prompt: GBP}
+  - {value: BND, label: Brunei Dollar (BND), prompt: BND}
+  - {value: BIF, label: Burundian Franc (BIF), prompt: BIF}
+  - {value: KHR, label: Cambodian Riel (KHR), prompt: KHR}
+  - {value: CAD, label: Canadian Dollar (CAD), prompt: CAD}
+  - {value: CVE, label: Cape Verdean Escudo (CVE), prompt: CVE}
+  - {value: XCG, label: Caribbean Guilder (XCG), prompt: XCG}
+  - {value: KYD, label: Cayman Islands Dollar (KYD), prompt: KYD}
+  - {value: XAF, label: Central African CFA Franc (XAF), prompt: XAF}
+  - {value: XPF, label: CFP Franc (XPF), prompt: XPF}
+  - {value: CLP, label: Chilean Peso (CLP), prompt: CLP}
+  - {value: CNY, label: Chinese Yuan (CNY), prompt: CNY}
+  - {value: COP, label: Colombian Peso (COP), prompt: COP}
+  - {value: KMF, label: Comorian Franc (KMF), prompt: KMF}
+  - {value: CDF, label: Congolese Franc (CDF), prompt: CDF}
+  - {value: CRC, label: Costa Rican Colón (CRC), prompt: CRC}
+  - {value: CUP, label: Cuban Peso (CUP), prompt: CUP}
+  - {value: CZK, label: Czech Koruna (CZK), prompt: CZK}
+  - {value: DKK, label: Danish Krone (DKK), prompt: DKK}
+  - {value: DJF, label: Djiboutian Franc (DJF), prompt: DJF}
+  - {value: DOP, label: Dominican Peso (DOP), prompt: DOP}
+  - {value: XCD, label: East Caribbean Dollar (XCD), prompt: XCD}
+  - {value: EGP, label: Egyptian Pound (EGP), prompt: EGP}
+  - {value: ERN, label: Eritrean Nakfa (ERN), prompt: ERN}
+  - {value: ETB, label: Ethiopian Birr (ETB), prompt: ETB}
+  - {value: EUR, label: Euro (EUR), prompt: EUR}
+  - {value: FKP, label: Falkland Islands Pound (FKP), prompt: FKP}
+  - {value: FJD, label: Fijian Dollar (FJD), prompt: FJD}
+  - {value: GMD, label: Gambian Dalasi (GMD), prompt: GMD}
+  - {value: GEL, label: Georgian Lari (GEL), prompt: GEL}
+  - {value: GHS, label: Ghanaian Cedi (GHS), prompt: GHS}
+  - {value: GIP, label: Gibraltar Pound (GIP), prompt: GIP}
+  - {value: GTQ, label: Guatemalan Quetzal (GTQ), prompt: GTQ}
+  - {value: GNF, label: Guinean Franc (GNF), prompt: GNF}
+  - {value: GYD, label: Guyanaese Dollar (GYD), prompt: GYD}
+  - {value: HTG, label: Haitian Gourde (HTG), prompt: HTG}
+  - {value: HNL, label: Honduran Lempira (HNL), prompt: HNL}
+  - {value: HKD, label: Hong Kong Dollar (HKD), prompt: HKD}
+  - {value: HUF, label: Hungarian Forint (HUF), prompt: HUF}
+  - {value: ISK, label: Icelandic Króna (ISK), prompt: ISK}
+  - {value: INR, label: Indian Rupee (INR), prompt: INR}
+  - {value: IDR, label: Indonesian Rupiah (IDR), prompt: IDR}
+  - {value: IRR, label: Iranian Rial (IRR), prompt: IRR}
+  - {value: IQD, label: Iraqi Dinar (IQD), prompt: IQD}
+  - {value: ILS, label: Israeli New Shekel (ILS), prompt: ILS}
+  - {value: JMD, label: Jamaican Dollar (JMD), prompt: JMD}
+  - {value: JPY, label: Japanese Yen (JPY), prompt: JPY}
+  - {value: JOD, label: Jordanian Dinar (JOD), prompt: JOD}
+  - {value: KZT, label: Kazakhstani Tenge (KZT), prompt: KZT}
+  - {value: KES, label: Kenyan Shilling (KES), prompt: KES}
+  - {value: KWD, label: Kuwaiti Dinar (KWD), prompt: KWD}
+  - {value: KGS, label: Kyrgyz Som (KGS), prompt: KGS}
+  - {value: LAK, label: Laotian Kip (LAK), prompt: LAK}
+  - {value: LBP, label: Lebanese Pound (LBP), prompt: LBP}
+  - {value: LSL, label: Lesotho Loti (LSL), prompt: LSL}
+  - {value: LRD, label: Liberian Dollar (LRD), prompt: LRD}
+  - {value: LYD, label: Libyan Dinar (LYD), prompt: LYD}
+  - {value: MOP, label: Macanese Pataca (MOP), prompt: MOP}
+  - {value: MKD, label: Macedonian Denar (MKD), prompt: MKD}
+  - {value: MGA, label: Malagasy Ariary (MGA), prompt: MGA}
+  - {value: MWK, label: Malawian Kwacha (MWK), prompt: MWK}
+  - {value: MYR, label: Malaysian Ringgit (MYR), prompt: MYR}
+  - {value: MVR, label: Maldivian Rufiyaa (MVR), prompt: MVR}
+  - {value: MRU, label: Mauritanian Ouguiya (MRU), prompt: MRU}
+  - {value: MUR, label: Mauritian Rupee (MUR), prompt: MUR}
+  - {value: MXN, label: Mexican Peso (MXN), prompt: MXN}
+  - {value: MDL, label: Moldovan Leu (MDL), prompt: MDL}
+  - {value: MNT, label: Mongolian Tugrik (MNT), prompt: MNT}
+  - {value: MAD, label: Moroccan Dirham (MAD), prompt: MAD}
+  - {value: MZN, label: Mozambican Metical (MZN), prompt: MZN}
+  - {value: MMK, label: Myanmar Kyat (MMK), prompt: MMK}
+  - {value: NAD, label: Namibian Dollar (NAD), prompt: NAD}
+  - {value: NPR, label: Nepalese Rupee (NPR), prompt: NPR}
+  - {value: TWD, label: New Taiwan Dollar (TWD), prompt: TWD}
+  - {value: NZD, label: New Zealand Dollar (NZD), prompt: NZD}
+  - {value: NIO, label: Nicaraguan Córdoba (NIO), prompt: NIO}
+  - {value: NGN, label: Nigerian Naira (NGN), prompt: NGN}
+  - {value: KPW, label: North Korean Won (KPW), prompt: KPW}
+  - {value: NOK, label: Norwegian Krone (NOK), prompt: NOK}
+  - {value: OMR, label: Omani Rial (OMR), prompt: OMR}
+  - {value: PKR, label: Pakistani Rupee (PKR), prompt: PKR}
+  - {value: PAB, label: Panamanian Balboa (PAB), prompt: PAB}
+  - {value: PGK, label: Papua New Guinean Kina (PGK), prompt: PGK}
+  - {value: PYG, label: Paraguayan Guarani (PYG), prompt: PYG}
+  - {value: PEN, label: Peruvian Sol (PEN), prompt: PEN}
+  - {value: PHP, label: Philippine Peso (PHP), prompt: PHP}
+  - {value: PLN, label: Polish Zloty (PLN), prompt: PLN}
+  - {value: QAR, label: Qatari Riyal (QAR), prompt: QAR}
+  - {value: RON, label: Romanian Leu (RON), prompt: RON}
+  - {value: RUB, label: Russian Ruble (RUB), prompt: RUB}
+  - {value: RWF, label: Rwandan Franc (RWF), prompt: RWF}
+  - {value: SVC, label: Salvadoran Colón (SVC), prompt: SVC}
+  - {value: WST, label: Samoan Tala (WST), prompt: WST}
+  - {value: STN, label: São Tomé & Príncipe Dobra (STN), prompt: STN}
+  - {value: SAR, label: Saudi Riyal (SAR), prompt: SAR}
+  - {value: RSD, label: Serbian Dinar (RSD), prompt: RSD}
+  - {value: SCR, label: Seychellois Rupee (SCR), prompt: SCR}
+  - {value: SLE, label: Sierra Leonean Leone (SLE), prompt: SLE}
+  - {value: SGD, label: Singapore Dollar (SGD), prompt: SGD}
+  - {value: SBD, label: Solomon Islands Dollar (SBD), prompt: SBD}
+  - {value: SOS, label: Somali Shilling (SOS), prompt: SOS}
+  - {value: ZAR, label: South African Rand (ZAR), prompt: ZAR}
+  - {value: KRW, label: South Korean Won (KRW), prompt: KRW}
+  - {value: SSP, label: South Sudanese Pound (SSP), prompt: SSP}
+  - {value: LKR, label: Sri Lankan Rupee (LKR), prompt: LKR}
+  - {value: SHP, label: St. Helena Pound (SHP), prompt: SHP}
+  - {value: SDG, label: Sudanese Pound (SDG), prompt: SDG}
+  - {value: SRD, label: Surinamese Dollar (SRD), prompt: SRD}
+  - {value: SZL, label: Swazi Lilangeni (SZL), prompt: SZL}
+  - {value: SEK, label: Swedish Krona (SEK), prompt: SEK}
+  - {value: CHF, label: Swiss Franc (CHF), prompt: CHF}
+  - {value: SYP, label: Syrian Pound (SYP), prompt: SYP}
+  - {value: TJS, label: Tajikistani Somoni (TJS), prompt: TJS}
+  - {value: TZS, label: Tanzanian Shilling (TZS), prompt: TZS}
+  - {value: THB, label: Thai Baht (THB), prompt: THB}
+  - {value: TOP, label: Tongan Paʻanga (TOP), prompt: TOP}
+  - {value: TTD, label: Trinidad & Tobago Dollar (TTD), prompt: TTD}
+  - {value: TND, label: Tunisian Dinar (TND), prompt: TND}
+  - {value: TRY, label: Turkish Lira (TRY), prompt: TRY}
+  - {value: TMT, label: Turkmenistani Manat (TMT), prompt: TMT}
+  - {value: UGX, label: Ugandan Shilling (UGX), prompt: UGX}
+  - {value: UAH, label: Ukrainian Hryvnia (UAH), prompt: UAH}
+  - {value: AED, label: United Arab Emirates Dirham (AED), prompt: AED}
+  - {value: UYU, label: Uruguayan Peso (UYU), prompt: UYU}
+  - {value: USD, label: US Dollar (USD), prompt: USD}
+  - {value: UZS, label: Uzbekistani Som (UZS), prompt: UZS}
+  - {value: VUV, label: Vanuatu Vatu (VUV), prompt: VUV}
+  - {value: VED, label: Venezuelan Bolívar (VED), prompt: VED}
+  - {value: VES, label: Venezuelan Bolívar (VES), prompt: VES}
+  - {value: VND, label: Vietnamese Dong (VND), prompt: VND}
+  - {value: XOF, label: West African CFA Franc (XOF), prompt: XOF}
+  - {value: YER, label: Yemeni Rial (YER), prompt: YER}
+  - {value: ZMW, label: Zambian Kwacha (ZMW), prompt: ZMW}
+  - {value: ZWG, label: Zimbabwean Gold (ZWG), prompt: ZWG}

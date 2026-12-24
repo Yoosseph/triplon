@@ -1,0 +1,10 @@
+order: 100
+question: Is there anything your trip must have?
+help: For example a pool, breakfast, direct flights or step-free access. Leave it empty if nothing is essential.
+input: text
+multiline: true
+required: false
+validation:
+  max_length: 500
+  message: Use at most 500 characters. Keep only what matters most.
+sentence: "Must-haves: {{value}}"
