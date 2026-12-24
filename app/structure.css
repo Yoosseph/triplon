@@ -1,0 +1,25 @@
+/* Only what the page needs to function. The look belongs in app/design/. */
+
+[hidden] {
+  display: none !important;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Without a height limit the currency list would push the rest of the form off the screen. */
+.combobox__list {
+  max-height: 16rem;
+  overflow-y: auto;
+}
+
+.prompt__preview {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}

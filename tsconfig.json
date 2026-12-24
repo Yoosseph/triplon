@@ -11,5 +11,5 @@
     "skipLibCheck": true,
     "types": ["node"]
   },
-  "include": ["assembler", "scripts"]
+  "include": ["assembler", "scripts", "vite.config.ts"]
 }

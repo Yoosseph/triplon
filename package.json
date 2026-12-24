@@ -9,7 +9,10 @@
   "scripts": {
     "validate": "node scripts/validate.ts",
     "test": "node --test \"assembler/**/*.test.ts\" \"scripts/**/*.test.ts\"",
-    "typecheck": "tsc -p tsconfig.json"
+    "typecheck": "tsc -p tsconfig.json && tsc -p app/tsconfig.json",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
   },
   "devDependencies": {
     "@types/node": "^24.19.5",

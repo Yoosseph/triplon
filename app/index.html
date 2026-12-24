@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>%PRODUCT_NAME%: %TAGLINE%</title>
+    <meta name="description" content="%TAGLINE%. Answer a few questions and copy a finished prompt into your own AI agent." />
+  </head>
+  <body>
+    <a class="skip-link" href="#prompt">Skip to your prompt</a>
+    <header class="site-header">
+      <h1 class="site-header__name">%PRODUCT_NAME%</h1>
+      <p class="site-header__tagline">%TAGLINE%</p>
+    </header>
+    <main class="layout">
+      <section class="trip" aria-labelledby="trip-title">
+        <h2 id="trip-title">Your trip</h2>
+        <p class="trip__privacy">Your answers stay in this browser. They are not sent anywhere.</p>
+        <noscript><p>This page needs JavaScript to build your prompt.</p></noscript>
+        <form id="form" class="form" novalidate autocomplete="off"></form>
+        <button id="reset" class="button button--quiet" type="button">Clear all answers</button>
+      </section>
+      <section id="prompt" class="prompt" aria-labelledby="prompt-title" tabindex="-1">
+        <h2 id="prompt-title">Your prompt</h2>
+        <p class="prompt__intro">Copy it and paste it into your AI agent.</p>
+        <div id="problems" class="problems" role="group" aria-labelledby="problems-title" tabindex="-1" hidden>
+          <h3 id="problems-title" class="problems__title"></h3>
+          <ul id="problems-list" class="problems__list"></ul>
+        </div>
+        <div class="prompt__actions">
+          <button id="copy" class="button button--primary" type="button">Copy prompt</button>
+          <button id="download" class="button" type="button">Download as .md</button>
+        </div>
+        <p id="status" class="prompt__status" role="status"></p>
+        <pre id="preview" class="prompt__preview" role="region" aria-label="Prompt preview" tabindex="0"></pre>
+      </section>
+    </main>
+    <script type="module" src="/main.ts"></script>
+  </body>
+</html>
