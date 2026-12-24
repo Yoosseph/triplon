@@ -432,7 +432,7 @@ sites:
     scope: global
     rank: 14
     notes: "Traveller reviews with hotel prices from booking partners, and bookable tours and activities."
-    countries_served: [SE, NO, DK, DE, GB, FR, IT, ES, NL, BE, CH, AT, IE, PT, GR, TR]
+    countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, BE, CH, AT, IE, PT, GR, TR]
     local_domains:
       SE: https://www.tripadvisor.se/
       NO: https://no.tripadvisor.com/
