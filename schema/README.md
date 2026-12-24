@@ -74,6 +74,7 @@ A site that opens in a normal browser but shows a bot check to an automated requ
 
 - Unique `order`, option values, site ranks, site addresses and airport codes. A local site must not also be in `_global.yaml`.
 - No tracking parameters in site addresses.
+- No links, instructions to the agent or requests to be favoured in site names, notes, country names, airport names or `serves`. This catches only obvious cases, in English. A person must still review every note.
 - The country file name matches `country`, and each country code is used once.
 - A country's `currency` is an option of the `currency` placeholder.
 - `default` is one of the options and within `min` and `max`.

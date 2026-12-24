@@ -6,6 +6,7 @@ import { checkAnswers } from '../assembler/answers.ts'
 import type { Country, GlobalSite, Knowledge, Placeholder, Site } from '../assembler/types.ts'
 import { listFolder, listSources, PLACEHOLDERS, readText, readYaml, repoRoot, TEMPLATE, type SourceKind } from './knowledge.ts'
 import { findTracking, hostOf, siteKey } from './links.ts'
+import { findSteering } from './wording.ts'
 
 export interface Problem {
   file: string
@@ -108,10 +109,17 @@ function checkSites(file: string, sites: Site[], today: string, report: Report):
   reportRepeats(sites.map((site) => siteKey(site.url)), (key) => report(file, `site ${key} is listed more than once`))
   reportRepeats(sites.map((site) => site.name.toLowerCase()), (name) => report(file, `site name "${name}" is used more than once`))
   for (const site of sites) {
+    checkWording(file, 'site name', site.name, report)
+    checkWording(file, `${site.name} notes`, site.notes, report)
     checkLink(file, site.name, site.url, true, report)
     for (const link of site.evidence ?? []) checkLink(file, `${site.name} evidence`, link, false, report)
     if (site.last_verified > today) report(file, `${site.name}: last_verified is in the future`)
   }
+}
+
+function checkWording(file: string, what: string, text: string, report: Report): void {
+  const steering = findSteering(text)
+  if (steering) report(file, `${what}: ${steering}. Write neutral facts only`)
 }
 
 function checkLink(file: string, what: string, link: string, strict: boolean, report: Report): void {
@@ -147,7 +155,10 @@ function checkCountries(countries: Loaded<Country>[], globalSites: GlobalSite[],
       if (globalName) report(file, `${site.name} is already a global site (${globalName}), so leave it out here`)
     }
     reportRepeats(data.airports.map((airport) => airport.iata), (iata) => report(file, `airport ${iata} is listed more than once`))
+    checkWording(file, 'country', data.country, report)
     for (const airport of data.airports) {
+      checkWording(file, `${airport.iata} name`, airport.name, report)
+      checkWording(file, `${airport.iata} serves`, airport.serves, report)
       for (const link of airport.evidence ?? []) checkLink(file, `${airport.iata} evidence`, link, false, report)
     }
   }
