@@ -1,0 +1,211 @@
+country: Ireland
+code: IE
+currency: EUR
+languages: [en, ga]
+airports:
+  - iata: DUB
+    name: Dublin Airport
+    country: IE
+    serves: Dublin region; the country's busiest airport
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_the_Republic_of_Ireland
+      - https://en.wikipedia.org/wiki/Dublin_Airport
+  - iata: ORK
+    name: Cork Airport
+    country: IE
+    serves: Cork and the south
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_the_Republic_of_Ireland
+      - https://www.corkairport.com/corporate/about-us
+  - iata: SNN
+    name: Shannon Airport
+    country: IE
+    serves: Clare, Limerick and the Mid-West
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_the_Republic_of_Ireland
+      - https://en.wikipedia.org/wiki/Shannon_Airport
+  - iata: NOC
+    name: Ireland West Airport Knock
+    country: IE
+    serves: The west, north-west and midlands
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_the_Republic_of_Ireland
+      - https://www.irelandwestairport.com/corporate/about-us
+  - iata: BFS
+    name: Belfast International Airport
+    country: GB
+    serves: Border counties, Donegal and Sligo
+    evidence:
+      - https://www.irishtimes.com/business/commercial-property/record-numbers-of-passengers-from-republic-use-belfast-airport-1.3356333
+      - https://www.irishtimes.com/business/transport-and-tourism/belfast-airport-aims-bexit-campaign-at-travellers-from-republic-1.3116613
+  - iata: KIR
+    name: Kerry Airport
+    country: IE
+    serves: County Kerry
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_the_Republic_of_Ireland
+      - https://en.wikipedia.org/wiki/Kerry_Airport
+  - iata: LDY
+    name: City of Derry Airport
+    country: GB
+    serves: County Donegal
+    evidence:
+      - https://www.donegaldaily.com/2016/09/28/council-to-request-financial-support-for-derry-airport
+      - https://en.wikipedia.org/wiki/City_of_Derry_Airport
+  - iata: CFN
+    name: Donegal Airport
+    country: IE
+    serves: West and north-west County Donegal
+    evidence:
+      - https://en.wikipedia.org/wiki/Donegal_Airport
+      - https://www.nationaltransport.ie/wp-content/uploads/2023/12/NTA_Regional-Airports-Passenger-Survey-2023-Final-Web.pdf
+sites:
+  - name: loveholidays
+    url: https://www.loveholidays.ie/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Online agency selling flight and hotel packages. Results show per-person prices with flights included. Foreign visitors may see region prompt."
+    evidence:
+      - https://www.loveholidays.ie/holidays/
+      - https://www.iaa.ie/travel-trade/consumer/booking-a-holiday---am-i-protected-
+      - https://www.semrush.com/trending-websites/ie/travel-and-tourism
+      - https://www.travelextra.ie/loveholidays-celebrates-ten-years-in-ireland/
+    status: verified
+    last_verified: 2026-12-24
+  - name: TUI Ireland
+    url: https://www.tuiholidays.ie/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Tour operator selling packages, flights, hotels and cruises from Dublin, Cork, Shannon and Ireland West. Shows from-prices."
+    evidence:
+      - https://www.tuiholidays.ie/
+      - https://www.tuiholidays.ie/f/deals
+      - https://www.iaa.ie/travel-trade/consumer/booking-a-holiday---am-i-protected-
+      - https://www.irishtimes.com/business/2026/02/06/tui-holidays-withdrew-planes-from-dublin-amid-3m-loss-at-irish-unit
+    status: verified
+    last_verified: 2026-12-24
+  - name: Click&Go
+    url: https://www.clickandgo.com/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Irish online agency selling flight and hotel packages and cruises. Also runs Holidays with Aer Lingus. Shows per-person prices."
+    evidence:
+      - https://www.clickandgo.com/
+      - https://www.iaa.ie/travel-trade/consumer/booking-a-holiday---am-i-protected-
+      - https://itaa.ie/about-us/search-for-travel-agents/
+      - https://www.travelextra.ie/?p=108926
+    status: verified
+    last_verified: 2026-12-24
+  - name: Sunway
+    url: https://www.sunway.ie/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Irish tour operator selling sun, Lapland, long-haul and cruise holidays. Offers show departure date, nights and per-person price."
+    evidence:
+      - https://www.sunway.ie/
+      - https://www.iaa.ie/travel-trade/consumer/booking-a-holiday---am-i-protected-
+      - https://itaa.ie/about-us/search-for-travel-agents/
+      - https://www.travelextra.ie/here-are-the-winners-of-the-irish-travel-industry-awards-2026/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Cassidy Travel
+    url: https://www.cassidytravel.ie/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Travel agency selling flight and hotel, multi-centre, ski, cruise and sports packages. Shows per-person from-prices; Belfast departures searchable."
+    evidence:
+      - https://www.cassidytravel.ie/
+      - https://www.iaa.ie/travel-trade/consumer/booking-a-holiday---am-i-protected-
+      - https://itaa.ie/about-us/search-for-travel-agents/
+      - https://www.travelextra.ie/here-are-the-winners-of-the-irish-travel-industry-awards-2026/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Aer Lingus
+    url: https://www.aerlingus.com/en-ie/
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Irish airline flying from Dublin, Cork and Shannon. Displayed fares include taxes; bags and extras may cost more."
+    evidence:
+      - https://www.aerlingus.com/en-ie/
+      - https://www.iaa.ie/travel-trade/consumer/booking-a-holiday---am-i-protected-
+      - https://www.semrush.com/trending-websites/ie/travel-and-tourism
+    status: verified
+    last_verified: 2026-12-24
+  - name: Tour America
+    url: https://www.touramerica.ie/
+    type: package
+    scope: local
+    rank: 7
+    notes: "Agency specialising in USA, Canada and cruise holidays. Deals show per-person prices with flights and baggage included."
+    evidence:
+      - https://www.touramerica.ie/
+      - https://www.touramerica.ie/deals
+      - https://www.iaa.ie/travel-trade/consumer/booking-a-holiday---am-i-protected-
+      - https://itaa.ie/about-us/search-for-travel-agents/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Travel Department
+    url: https://www.traveldepartment.ie/
+    type: package
+    scope: local
+    rank: 8
+    notes: "Guided group holidays including flights, accommodation, transfers and tours. Shows from-prices per person. Departures from Dublin, Shannon and Cork."
+    evidence:
+      - https://www.traveldepartment.ie/
+      - https://www.iaa.ie/travel-trade/consumer/booking-a-holiday---am-i-protected-
+      - https://itaa.ie/about-us/search-for-travel-agents/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Topflight
+    url: https://www.topflight.ie/
+    type: package
+    scope: local
+    rank: 9
+    notes: "Irish operator of ski and Italian summer holidays from Dublin, Cork and Belfast. Offers list inclusions and from-prices."
+    evidence:
+      - https://www.topflight.ie/
+      - https://www.topflight.ie/holidays/special-offers/ski-deals
+      - https://www.iaa.ie/travel-trade/consumer/booking-a-holiday---am-i-protected-
+    status: verified
+    last_verified: 2026-12-24
+  - name: Trailfinders Ireland
+    url: https://www.trailfinders.ie/
+    type: package
+    scope: local
+    rank: 10
+    notes: "Agency selling tailormade long-haul trips, tours and fly-drives. Offers show from-prices; some list extra charges payable locally."
+    evidence:
+      - https://www.trailfinders.ie/special-offers
+      - https://www.iaa.ie/travel-trade/consumer/booking-a-holiday---am-i-protected-
+      - https://itaa.ie/about-us/search-for-travel-agents/
+    status: verified
+    last_verified: 2026-12-24
+  - name: On the Beach Ireland
+    url: https://www.onthebeach.ie/
+    type: package
+    scope: local
+    rank: 11
+    notes: "Online agency selling beach holidays and city breaks. Site showed a bot verification page, so prices were not checked."
+    evidence:
+      - https://www.travelextra.ie/on-the-beach-reports-resilient-bookings-growth/
+      - https://www.iaa.ie/travel-trade/consumer/booking-a-holiday---am-i-protected-
+    status: blocked
+    last_verified: 2026-12-24
+  - name: Best4Travel
+    url: https://www.best4travel.ie/
+    type: package
+    scope: local
+    rank: 12
+    notes: "Irish travel agency with several branches. Site blocked access during checking, so prices were not checked."
+    evidence:
+      - https://www.iaa.ie/travel-trade/consumer/booking-a-holiday---am-i-protected-
+      - https://itaa.ie/about-us/search-for-travel-agents/
+      - https://www.travelextra.ie/here-are-the-winners-of-the-irish-travel-industry-awards-2026/
+    status: blocked
+    last_verified: 2026-12-24
