@@ -1,0 +1,202 @@
+country: Hungary
+code: HU
+currency: HUF
+languages: [hu]
+
+# After Budapest, the order is a judgement: no count of Hungarian users per airport was found.
+airports:
+  - iata: BUD
+    name: Budapest Ferenc Liszt International Airport
+    country: HU
+    serves: Budapest and most of Hungary
+    evidence:
+      - https://www.portfolio.hu/en/business/20260121/nearly-20-million-passengers-passed-through-budapest-airport-in-2025-812448
+      - https://www.economx.hu/gazdasag/magyar-turistak-nyaralas-repuloter-becs-pozsony/
+  - iata: VIE
+    name: Vienna International Airport (Schwechat)
+    country: AT
+    serves: Western Hungary
+    evidence:
+      - https://infostart.hu/belfold/2026/07/27/ferihegy-mar-nem-eleg-a-magyaroknak
+      - https://www.economx.hu/gazdasag/magyar-turistak-nyaralas-repuloter-becs-pozsony/
+  - iata: BTS
+    name: Bratislava Airport
+    country: SK
+    serves: Western Hungary
+    evidence:
+      - https://infostart.hu/belfold/2026/07/27/ferihegy-mar-nem-eleg-a-magyaroknak
+      - https://www.economx.hu/gazdasag/magyar-turistak-nyaralas-repuloter-becs-pozsony/
+  - iata: DEB
+    name: Debrecen International Airport
+    country: HU
+    serves: Debrecen and eastern Hungary
+    evidence:
+      - https://en.wikipedia.org/wiki/Debrecen_International_Airport
+      - https://www.economx.hu/gazdasag/magyar-turistak-nyaralas-repuloter-becs-pozsony/
+      - https://www.orextravel.hu/pages/repulesi-informaciok
+  - iata: SOB
+    name: Hévíz–Balaton Airport (Sármellék)
+    country: HU
+    serves: Lake Balaton and Zala county
+    evidence:
+      - https://en.wikipedia.org/wiki/H%C3%A9v%C3%ADz%E2%80%93Balaton_Airport
+      - https://infostart.hu/belfold/2026/07/27/ferihegy-mar-nem-eleg-a-magyaroknak
+      - https://www.economx.hu/gazdasag/magyar-turistak-nyaralas-repuloter-becs-pozsony/
+
+sites:
+  - name: Kartago Tours
+    url: https://www.kartagotours.hu/
+    type: package
+    scope: local
+    rank: 1
+    notes: Charter packages. Offer lists show dates, flight times, included baggage and adult price in forints.
+    evidence:
+      - https://www.kartagotours.hu/egyiptom
+      - https://nepszava.hu/3333429_toplista-utazasi-irodak-turizmus-arbevetel
+      - https://mkeh.gov.hu/index.php?name=OE-eLibrary&file=download&keret=N&showheader=N&id=76571
+      - https://muisz.com/hu/muisz-tag-kereso/
+    status: verified
+    last_verified: 2026-12-24
+  - name: IBUSZ
+    url: https://www.ibusz.hu/
+    type: package
+    scope: local
+    rank: 2
+    notes: Packages by air and other tours. Offer lists show dates, board, departure city and price in forints.
+    evidence:
+      - https://www.ibusz.hu/lastminute-ajanlatok
+      - https://www.ibusz.hu/kulfoldi-utazasok/torokorszag
+      - https://nepszava.hu/3333429_toplista-utazasi-irodak-turizmus-arbevetel
+      - https://mkeh.gov.hu/index.php?name=OE-eLibrary&file=download&keret=N&showheader=N&id=76571
+      - https://muisz.com/hu/muisz-tag-kereso/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Invia.hu
+    url: https://www.invia.hu/
+    type: package
+    scope: local
+    rank: 3
+    notes: Sells packages from nearly 100 tour operators. Lists show dates, board and starting price per person in forints.
+    evidence:
+      - https://www.invia.hu/
+      - https://www.invia.hu/utazasok/last-minute/
+      - https://www.semrush.com/website/invia.hu/overview/
+      - https://mkeh.gov.hu/index.php?name=OE-eLibrary&file=download&keret=N&showheader=N&id=76571
+    status: verified
+    last_verified: 2026-12-24
+  - name: Itaka Hungary
+    url: https://www.itaka.hu/
+    type: package
+    scope: local
+    rank: 4
+    notes: Package holidays. Lists show dates, departure airport, board and price per person in forints.
+    evidence:
+      - https://www.itaka.hu/last-minute/
+      - https://nepszava.hu/3333429_toplista-utazasi-irodak-turizmus-arbevetel
+      - https://mkeh.gov.hu/index.php?name=OE-eLibrary&file=download&keret=N&showheader=N&id=76571
+      - https://muisz.com/hu/muisz-tag-kereso/
+    status: verified
+    last_verified: 2026-12-24
+  - name: TUI Hungary
+    url: https://www.tui.hu/
+    type: package
+    scope: local
+    rank: 5
+    notes: Packages from Budapest, Debrecen, and Austrian and German airports. Offers show nights and price in forints.
+    evidence:
+      - https://www.tui.hu/utazas?airports=BUD&regionSlug=torokorszag
+      - https://www.tui.hu/hotel/torokorszag/side-alanya/hawaii-suite-beach-hotel?airports=BUD
+      - https://www.tui.hu/impresszum
+      - https://mkeh.gov.hu/index.php?name=OE-eLibrary&file=download&keret=N&showheader=N&id=76571
+      - https://muisz.com/hu/muisz-tag-kereso/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Szallas.hu
+    url: https://szallas.hu/
+    type: hotels
+    scope: local
+    rank: 6
+    notes: Hotels, apartments and guesthouses. Prices are in forints for the guests and nights shown.
+    evidence:
+      - https://szallas.hu/budapest
+      - https://www.similarweb.com/top-websites/hungary/travel-and-tourism/
+      - https://www.semrush.com/trending-websites/hu/travel-and-tourism
+      - https://mkeh.gov.hu/index.php?name=OE-eLibrary&file=download&keret=N&showheader=N&id=76571
+    status: verified
+    last_verified: 2026-12-24
+  - name: Orex Travel
+    url: https://www.orextravel.hu/
+    type: package
+    scope: local
+    rank: 7
+    notes: Packages to Turkey, Egypt and Bulgaria from Budapest and Debrecen. Search shows dated offers in forints.
+    evidence:
+      - https://www.orextravel.hu/pages/repulesi-informaciok
+      - https://search.orextravel.hu/search_tour?TOWNFROMINC=1770&STATEINC=10&CHECKIN_BEG=20270111&NIGHTS_FROM=7&CHECKIN_END=20270118&NIGHTS_TILL=7&ADULT=2&CURRENCY=10&CHILD=0&TOWNS_ANY=1&STARS_ANY=1&HOTELS_ANY=1&MEALS_ANY=1&ROOMS_ANY=1&FILTER=1&PRICEPAGE=1&DOLOAD=1
+      - https://nepszava.hu/3333429_toplista-utazasi-irodak-turizmus-arbevetel
+      - https://mkeh.gov.hu/index.php?name=OE-eLibrary&file=download&keret=N&showheader=N&id=76571
+      - https://muisz.com/hu/muisz-tag-kereso/
+    status: verified
+    last_verified: 2026-12-24
+  - name: OTP Travel
+    url: https://www.otptravel.hu/
+    type: package
+    scope: local
+    rank: 8
+    notes: Mainly group tours with Hungarian guides, plus beach holidays and cruises. Prices are per person in forints.
+    evidence:
+      - https://www.otptravel.hu/
+      - https://nepszava.hu/3333429_toplista-utazasi-irodak-turizmus-arbevetel
+      - https://mkeh.gov.hu/index.php?name=OE-eLibrary&file=download&keret=N&showheader=N&id=76571
+      - https://muisz.com/hu/muisz-tag-kereso/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Repjegy.hu
+    url: https://www.repjegy.hu/
+    type: flights
+    scope: local
+    rank: 9
+    notes: Flights, hotels and car hire. The home page shows starting fares in forints by destination and month.
+    evidence:
+      - https://www.repjegy.hu/
+      - https://www.repjegy.hu/impresszum
+      - https://mkeh.gov.hu/index.php?name=OE-eLibrary&file=download&keret=N&showheader=N&id=76571
+      - https://muisz.com/hu/muisz-tag-kereso/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Vista
+    url: https://vista.hu/
+    type: package
+    scope: local
+    rank: 10
+    notes: Tours, beach holidays, cruises and flights. Offers show starting price per person in forints.
+    evidence:
+      - https://vista.hu/
+      - https://mkeh.gov.hu/index.php?name=OE-eLibrary&file=download&keret=N&showheader=N&id=76571
+      - https://muisz.com/hu/muisz-tag-kereso/
+    status: verified
+    last_verified: 2026-12-24
+  - name: maiUtazás.hu
+    url: https://www.maiutazas.hu/
+    type: deals
+    scope: local
+    rank: 11
+    notes: Discounted hotel stays, mainly in Hungary. Prices are in forints for two people and stated nights.
+    evidence:
+      - https://www.maiutazas.hu/
+      - https://www.semrush.com/trending-websites/hu/travel-and-tourism
+      - https://mkeh.gov.hu/index.php?name=OE-eLibrary&file=download&keret=N&showheader=N&id=76571
+    status: verified
+    last_verified: 2026-12-24
+  - name: Utazómajom
+    url: https://utazomajom.hu/
+    type: deals
+    scope: local
+    rank: 12
+    notes: Publishes flight and trip deals with prices in forints. Booking happens on other sites.
+    evidence:
+      - https://utazomajom.hu/
+      - https://utazomajom.hu/ajanlatok/retur-repulojegy-rovaniemi-ajanlat/
+      - https://utazomajom.hu/impresszum/
+    status: verified
+    last_verified: 2026-12-24
