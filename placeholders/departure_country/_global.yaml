@@ -15,6 +15,7 @@ sites:
       - https://www.rustourismnews.com/2024/01/22/booking-com-rejects-belarusian-bank-cards/
       - https://devby.io/be/news/bronirovanie-is-rb-v-2026-1779703597
     status: verified
+    bot_check: true
     last_verified: 2026-12-24
 
   - name: KAYAK
@@ -55,6 +56,7 @@ sites:
       - https://www.kayak.com/flights/MOW-IST/2027-06-05/2027-06-12
       - https://www.kayak.com/flights/MSQ-IST/2027-06-05/2027-06-12
     status: verified
+    bot_check: true
     last_verified: 2026-12-24
 
   - name: Expedia
@@ -84,6 +86,7 @@ sites:
       - https://www.expedia.ie/holidays
       - https://www.similarweb.com/top-websites/category/travel-and-tourism
     status: verified
+    bot_check: true
     last_verified: 2026-12-24
 
   - name: lastminute.com
@@ -128,6 +131,7 @@ sites:
       - https://www.lastminute.com/
       - https://www.lastminute.ie/holidays/last-minute-holidays
     status: verified
+    bot_check: true
     last_verified: 2026-12-24
 
   - name: eSky
@@ -136,7 +140,7 @@ sites:
     scope: global
     rank: 5
     notes: "Flight and hotel packages, flights and hotels. Polish tour operator. The Turkish site shows no packages."
-    countries_served: [SE, FI, GB, FR, ES, NL, AT, IE, PT, PL, CZ, HU, GR, LV, LT, SK, SI, HR, BG, RS, BA, MD, CY, TR]
+    countries_served: [SE, FI, GB, FR, ES, NL, AT, IE, PT, PL, CZ, RO, HU, GR, LV, LT, SK, SI, HR, BG, RS, BA, MD, CY, TR]
     local_domains:
       SE: https://www.esky.se/
       FI: https://www.esky.fi/
@@ -149,6 +153,7 @@ sites:
       PT: https://www.esky.pt/
       PL: https://www.esky.pl/
       CZ: https://www.esky.cz/
+      RO: https://www.esky.ro/
       HU: https://www.esky.hu/
       GR: https://www.esky.gr/
       SK: https://www.esky.sk/
@@ -159,6 +164,7 @@ sites:
       MD: https://www.esky.md/
       TR: https://www.esky.com.tr/
     evidence:
+      - https://www.esky.ro/
       - https://www.esky.eu/flight+hotel
       - https://www.esky.eu/regulations
       - https://www.esky.eu/about-us/start
@@ -203,6 +209,7 @@ sites:
       - https://www.skyscanner.net/transport/flights/mosc/ist/270605/270612/
       - https://www.skyscanner.net/transport/flights/msq/ist/270605/270612/
     status: verified
+    bot_check: true
     last_verified: 2026-12-24
 
   - name: Google Flights
@@ -370,6 +377,7 @@ sites:
       - https://www.momondo.se/
       - https://www.tourdom.ru/news/eshche-odin-inostrannyy-poiskovik-perestal-pokazyvat-aviabilety-v-rossii.html
     status: verified
+    bot_check: true
     last_verified: 2026-12-24
 
   - name: Tripadvisor
@@ -399,6 +407,7 @@ sites:
       - https://www.tripadvisor.com/Hotels-g189413-Crete-Hotels.html
       - https://www.similarweb.com/top-websites/category/travel-and-tourism
     status: verified
+    bot_check: true
     last_verified: 2026-12-24
 
   - name: HolidayPirates
@@ -407,8 +416,9 @@ sites:
     scope: global
     rank: 13
     notes: "Dated travel deals with prices per person. Booking happens on partner sites."
-    countries_served: [GB, FR, IT, ES, NL, CH, AT, PL]
+    countries_served: [DE, GB, FR, IT, ES, NL, CH, AT, PL]
     local_domains:
+      DE: https://www.urlaubspiraten.de/
       FR: https://www.voyagespirates.fr/
       IT: https://www.piratinviaggio.it/
       ES: https://www.viajerospiratas.es/
@@ -418,6 +428,7 @@ sites:
       PL: https://www.wakacyjnipiraci.pl/
     evidence:
       - https://www.holidaypirates.com/
+      - https://www.urlaubspiraten.de/rechtliches/impressum
     status: verified
     last_verified: 2026-12-24
 
@@ -426,7 +437,7 @@ sites:
     type: flights
     scope: global
     rank: 14
-    notes: "Flights, hotels and holiday packages. The travel page showed a bot check and was not opened."
+    notes: "Flights, hotels and holiday packages. The lowest prices need a paid Prime membership; the price without it is higher."
     countries_served: [DE, GB, FR, IT, ES, NL, CH, PT, CZ, RO, HU, GR, TR]
     local_domains:
       DE: https://www.edreams.de/
@@ -444,5 +455,7 @@ sites:
       TR: https://www.edreams.com.tr/
     evidence:
       - https://www.edreams.com/
-    status: blocked
+      - https://www.edreams.com/flights/
+    status: verified
+    bot_check: true
     last_verified: 2026-12-24
