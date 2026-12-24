@@ -154,6 +154,7 @@ sites:
       - https://www.semrush.com/trending-websites/no/travel-and-tourism
       - https://reisegarantifondet.no/medlemmer/
     status: verified
+    bot_check: true
     last_verified: 2026-12-24
   - name: Apollo
     url: https://www.apollo.no/
@@ -167,6 +168,7 @@ sites:
       - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/18-noruega-estructura-sector-turistico-2026.pdf
       - https://reisegarantifondet.no/medlemmer/
     status: verified
+    bot_check: true
     last_verified: 2026-12-24
   - name: Ticket
     url: https://www.ticket.no/
@@ -206,12 +208,28 @@ sites:
       - https://data.brreg.no/enhetsregisteret/api/enheter/965920358
       - https://reisegarantifondet.no/medlemmer/
     status: verified
+    bot_check: true
+    last_verified: 2026-12-24
+  - name: SAS Holidays
+    url: https://sasholidays.flysas.com/no
+    type: package
+    scope: local
+    rank: 8
+    notes: "Packages with SAS flights and hotels, organised by TripX Travel AB. Prices per person; Swedish travel guarantee."
+    evidence:
+      - https://sasholidays.flysas.com/no/reisetips?price=3000,4999
+      - https://sasholidays.flysas.com/no/reisegaranti
+      - https://www.sasgroup.net/newsroom/press-releases/2025/sas-launches-sas-holidays-a-brand-new-all-in-one-travel-product/
+      - https://www.finn.no/reise/restplasser
+      - https://www.kammarkollegiet.se/engelska/start/all-services/travel-guarantees/sdg/search-travel-guarantees?query=TripX
+    status: verified
+    bot_check: true
     last_verified: 2026-12-24
   - name: Solfaktor
     url: https://www.solfaktor.no/
     type: package
     scope: local
-    rank: 8
+    rank: 9
     notes: "Online operator combining scheduled flights and hotels, with flexible trip length. Same group as Escape Travel and Ticket."
     evidence:
       - https://www.solfaktor.no/
@@ -221,11 +239,26 @@ sites:
       - https://reisegarantifondet.no/medlemmer/
     status: verified
     last_verified: 2026-12-24
+  - name: TripX
+    url: https://www.tripx.no/
+    type: package
+    scope: local
+    rank: 10
+    notes: "Swedish online operator combining flights and hotels. Offers show per-person prices including flights; Swedish travel guarantee."
+    evidence:
+      - https://www.tripx.no/
+      - https://www.tripx.no/om-oss
+      - https://www.tripx.no/reisegaranti
+      - https://www.finn.no/reise/restplasser
+      - https://www.kammarkollegiet.se/engelska/start/all-services/travel-guarantees/sdg/search-travel-guarantees?query=TripX
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-24
   - name: Escape Travel
     url: https://escape.no/
     type: package
     scope: local
-    rank: 9
+    rank: 11
     notes: "Operator of guided tours, river cruises, active and long-haul trips. Tour calendar shows from-prices and availability."
     evidence:
       - https://escape.no/reiser
@@ -238,41 +271,31 @@ sites:
     url: https://www.travelmarket.no/
     type: comparison
     scope: local
-    rank: 10
+    rank: 12
     notes: "Danish-owned comparison of flights, packages, last-minute trips and hotels. Booking happens on the seller's site."
     evidence:
       - https://www.travelmarket.no/
       - https://www.travelmarket.no/om-travelmarket.htm
       - https://www.smartepenger.no/101-reise/556-restplasser
     status: verified
+    bot_check: true
     last_verified: 2026-12-24
   - name: Nazar
     url: https://www.nazar.no/
     type: package
     scope: local
-    rank: 11
+    rank: 13
     notes: "Operator of mainly all-inclusive packages, chiefly to Turkey. Last-minute list shows prices per adult."
     evidence:
       - https://www.nazar.no/restplasser
       - https://reisegarantifondet.no/medlemmer/
     status: verified
     last_verified: 2026-12-24
-  - name: Flyreiser.no
-    url: https://www.flyreiser.no/
-    type: comparison
-    scope: local
-    rank: 12
-    notes: "Flight price comparison across airlines and travel agencies. Booking happens on the seller's site. Sister site of Flygresor.se."
-    evidence:
-      - https://www.flyreiser.no/
-      - https://www.flyreiser.no/informasjon
-    status: verified
-    last_verified: 2026-12-24
   - name: Reiseguiden
     url: https://www.reiseguiden.no/
     type: comparison
     scope: local
-    rank: 13
+    rank: 14
     notes: "Compares charter, last-minute, weekend and flight offers. Prices visible; current Norwegian company registration not confirmed."
     evidence:
       - https://www.reiseguiden.no/
@@ -283,9 +306,10 @@ sites:
     url: https://no.mytrip.com/
     type: flights
     scope: local
-    rank: 14
+    rank: 15
     notes: "Online flight agency run by Marco Polo Travel AS. Test search failed, so no price was seen."
     evidence:
       - https://no.mytrip.com/
     status: unverified
+    bot_check: true
     last_verified: 2026-12-24
