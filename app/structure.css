@@ -1,4 +1,4 @@
-/* Only what the page needs to function. The look belongs in app/design/. */
+/* Only what the page needs to function. The look is in app/design/. */
 
 [hidden] {
   display: none !important;
@@ -13,9 +13,7 @@
   white-space: nowrap;
 }
 
-/* Without a height limit the currency list would push the rest of the form off the screen. */
 .combobox__list {
-  max-height: 16rem;
   overflow-y: auto;
 }
 

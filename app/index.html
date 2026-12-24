@@ -5,36 +5,66 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>%PRODUCT_NAME%: %TAGLINE%</title>
     <meta name="description" content="%TAGLINE%. Answer a few questions and copy a finished prompt into your own AI agent." />
+    <meta name="theme-color" content="#f1e4cd" />
+    <link rel="icon" type="image/svg+xml" href="/design/icon.svg" />
   </head>
-  <body>
-    <a class="skip-link" href="#prompt">Skip to your prompt</a>
-    <header class="site-header">
-      <h1 class="site-header__name">%PRODUCT_NAME%</h1>
-      <p class="site-header__tagline">%TAGLINE%</p>
-    </header>
-    <main class="layout">
-      <section class="trip" aria-labelledby="trip-title">
-        <h2 id="trip-title">Your trip</h2>
-        <p class="trip__privacy">Your answers stay in this browser. They are not sent anywhere.</p>
-        <noscript><p>This page needs JavaScript to build your prompt.</p></noscript>
-        <form id="form" class="form" novalidate autocomplete="off"></form>
-        <button id="reset" class="button button--quiet" type="button">Clear all answers</button>
-      </section>
-      <section id="prompt" class="prompt" aria-labelledby="prompt-title" tabindex="-1">
-        <h2 id="prompt-title">Your prompt</h2>
-        <p class="prompt__intro">Copy it and paste it into your AI agent.</p>
-        <div id="problems" class="problems" role="group" aria-labelledby="problems-title" tabindex="-1" hidden>
-          <h3 id="problems-title" class="problems__title"></h3>
-          <ul id="problems-list" class="problems__list"></ul>
-        </div>
-        <div class="prompt__actions">
-          <button id="copy" class="button button--primary" type="button">Copy prompt</button>
-          <button id="download" class="button" type="button">Download as .md</button>
-        </div>
-        <p id="status" class="prompt__status" role="status"></p>
-        <pre id="preview" class="prompt__preview" role="region" aria-label="Prompt preview" tabindex="0"></pre>
-      </section>
+  <body data-view="start">
+    <div class="gallery" aria-hidden="true">
+      <div id="table" class="gallery__table"></div>
+    </div>
+
+    <main class="stage">
+      <div class="card">
+        <h1 id="name" class="card__name">%PRODUCT_NAME%</h1>
+
+        <section id="start">
+          <p class="start__line">%LINE%</p>
+          <noscript><p>This page needs JavaScript to build your prompt.</p></noscript>
+          <button id="begin" class="button button--primary" type="button">Plan a trip</button>
+        </section>
+
+        <form id="builder" novalidate autocomplete="off" hidden>
+          <div class="progress"><div id="progress" class="progress__done"></div></div>
+          <div id="questions" class="questions" role="group" tabindex="-1"></div>
+          <div class="nav">
+            <button id="back" class="button button--quiet" type="button">Back</button>
+            <button id="next" class="button button--primary" type="submit">Next</button>
+          </div>
+          <p id="privacy" class="privacy">Your answers stay in this browser.</p>
+          <details id="so-far" class="so-far">
+            <summary>See your prompt so far</summary>
+            <pre id="preview" class="prompt__preview" role="region" aria-label="Your prompt so far" tabindex="0"></pre>
+          </details>
+        </form>
+
+        <section id="result" aria-labelledby="result-title" tabindex="-1" hidden>
+          <h2 id="result-title">Your prompt is ready</h2>
+          <p class="result__intro">Copy it and paste it into your AI agent.</p>
+          <div class="prompt__actions">
+            <button id="copy" class="button button--primary" type="button">Copy prompt</button>
+            <button id="download" class="button" type="button">Download as .md</button>
+          </div>
+          <p id="status" class="prompt__status" role="status"></p>
+          <pre id="prompt" class="prompt__preview" role="region" aria-label="Your prompt" tabindex="0"></pre>
+          <div class="nav">
+            <button id="change" class="button button--quiet" type="button">Change answers</button>
+            <button id="reset" class="button button--quiet" type="button">Start again</button>
+          </div>
+        </section>
+      </div>
     </main>
+
+    <div class="corner">
+      <button id="still" class="button" type="button">Pause photos</button>
+      <button id="open-credits" class="button" type="button">Photo credits</button>
+    </div>
+
+    <dialog id="credits" class="credits" aria-labelledby="credits-title">
+      <h2 id="credits-title">Photo credits</h2>
+      <p class="credits__note">The photos are resized, cropped, and slightly brightened and warmed.</p>
+      <ul id="credits-list" class="credits__list"></ul>
+      <form method="dialog"><button class="button">Close</button></form>
+    </dialog>
     <script type="module" src="/main.ts"></script>
   </body>
 </html>

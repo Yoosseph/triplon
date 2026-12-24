@@ -4,13 +4,13 @@ import { createQuestion, type QuestionView } from './question.ts'
 import { today } from './simple.ts'
 
 export interface Form {
-  /** Marks every question that still has a problem, and returns them in form order. */
-  showProblems(): Problem[]
+  /** Marks every question that still has a problem, and returns them in form order. Looks only inside `part` if given. */
+  showProblems(part?: Element): Problem[]
 }
 
 export interface Problem {
-  question: string
-  message: string
+  /** The question it belongs to. */
+  element: HTMLElement
   focus(): void
 }
 
@@ -73,21 +73,17 @@ export function createForm(container: HTMLElement, knowledge: Knowledge, answers
     syncChildren(container, [...topLevel])
   }
 
-  container.addEventListener('submit', (event) => event.preventDefault())
   update()
 
   return {
-    showProblems() {
+    showProblems(part = container) {
       const problems = checkAnswers(knowledge, answers, today())
-      for (const name of Object.keys(problems)) checked.add(name)
+      const found = listQuestions(knowledge, answers)
+        .filter(({ name }) => Object.hasOwn(problems, name) && part.contains(views.get(name)!.element))
+        .map(({ name }) => name)
+      for (const name of found) checked.add(name)
       update()
-      return listQuestions(knowledge, answers)
-        .filter(({ name }) => Object.hasOwn(problems, name))
-        .map(({ name, placeholder }) => ({
-          question: placeholder.question,
-          message: problems[name]!,
-          focus: () => views.get(name)?.focus(),
-        }))
+      return found.map((name) => ({ element: views.get(name)!.element, focus: views.get(name)!.focus }))
     },
   }
 }
