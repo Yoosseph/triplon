@@ -1,0 +1,448 @@
+sites:
+  - name: Booking.com
+    url: https://www.booking.com/
+    type: hotels
+    scope: global
+    rank: 1
+    notes: "Hotels and apartments; also sells flights and car hire. Residents of Turkey cannot book stays inside Turkey."
+    countries_served: all
+    unavailable_in: [RU, BY]
+    evidence:
+      - https://www.booking.com/content/terms.html
+      - https://www.booking.com/content/about.html
+      - https://www.similarweb.com/top-websites/category/travel-and-tourism
+      - https://www.hurriyetdailynews.com/booking-com-set-for-return-after-9-years-225021
+      - https://www.rustourismnews.com/2024/01/22/booking-com-rejects-belarusian-bank-cards/
+      - https://devby.io/be/news/bronirovanie-is-rb-v-2026-1779703597
+    status: verified
+    last_verified: 2026-12-24
+
+  - name: KAYAK
+    url: https://www.kayak.com/
+    type: comparison
+    scope: global
+    rank: 2
+    notes: "Compares flights, hotels and car hire, plus packages in some countries. Booking happens on partner sites. Baggage may cost extra."
+    countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, BE, CH, AT, IE, PL, PT, CZ, RO, GR, UA, TR, XK, AL, MK, AM, GE, AZ, MD, BA, ME, RS, IS, MT, SI, HR, BG, CY, HU]
+    unavailable_in: [RU, BY]
+    local_domains:
+      SE: https://www.kayak.se/
+      NO: https://www.kayak.no/
+      DK: https://www.kayak.dk/
+      FI: https://www.fi.kayak.com/
+      DE: https://www.kayak.de/
+      GB: https://www.kayak.co.uk/
+      FR: https://www.kayak.fr/
+      IT: https://www.kayak.it/
+      ES: https://www.kayak.es/
+      NL: https://www.kayak.nl/
+      BE: https://www.be.kayak.com/
+      CH: https://www.kayak.ch/
+      AT: https://www.at.kayak.com/
+      IE: https://www.kayak.ie/
+      PT: https://www.kayak.pt/
+      PL: https://www.kayak.pl/
+      CZ: https://www.cz.kayak.com/
+      RO: https://www.ro.kayak.com/
+      GR: https://www.gr.kayak.com/
+      UA: https://www.ua.kayak.com/
+      TR: https://www.kayak.com.tr/
+    evidence:
+      - https://www.kayak.com/
+      - https://www.kayak.co.uk/holidays
+      - https://www.similarweb.com/top-websites/category/travel-and-tourism
+      - https://www.kayak.com/flights/PRN-IST/2027-06-05/2027-06-12
+      - https://www.kayak.com/flights/MOW-IST/2027-06-05/2027-06-12
+      - https://www.kayak.com/flights/MSQ-IST/2027-06-05/2027-06-12
+    status: verified
+    last_verified: 2026-12-24
+
+  - name: Expedia
+    url: https://www.expedia.com/
+    type: package
+    scope: global
+    rank: 3
+    notes: "Flight and hotel packages, hotels, flights and car hire. Package holidays on the UK site have ATOL protection."
+    countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, BE, CH, AT, IE]
+    local_domains:
+      SE: https://www.expedia.se/
+      NO: https://www.expedia.no/
+      DK: https://www.expedia.dk/
+      FI: https://www.expedia.fi/
+      DE: https://www.expedia.de/
+      GB: https://www.expedia.co.uk/
+      FR: https://www.expedia.fr/
+      IT: https://www.expedia.it/
+      ES: https://www.expedia.es/
+      NL: https://www.expedia.nl/
+      BE: https://www.expedia.be/
+      CH: https://www.expedia.ch/
+      AT: https://www.expedia.at/
+      IE: https://www.expedia.ie/
+    evidence:
+      - https://www.expedia.co.uk/Holidays
+      - https://www.expedia.ie/holidays
+      - https://www.similarweb.com/top-websites/category/travel-and-tourism
+    status: verified
+    last_verified: 2026-12-24
+
+  - name: lastminute.com
+    url: https://www.lastminute.com/
+    type: package
+    scope: global
+    rank: 4
+    notes: "Flight and hotel packages, hotels and flights. Sold by BravoNext, a Swiss company with UK ATOL and ABTOT protection."
+    countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, BE, CH, AT, IE, PT, PL, CZ, RO, HU, GR, IS, LU, EE, LV, LT, SK, SI, HR, BG, CY, MT]
+    local_domains:
+      SE: https://se.lastminute.com/
+      NO: https://no.lastminute.com/
+      DK: https://dk.lastminute.com/
+      FI: https://fi.lastminute.com/
+      DE: https://www.lastminute.de/
+      FR: https://www.fr.lastminute.com/
+      IT: https://www.it.lastminute.com/
+      ES: https://www.es.lastminute.com/
+      NL: https://nl.lastminute.com/
+      BE: https://www.lastminute.be/
+      CH: https://ch.lastminute.com/
+      AT: https://at.lastminute.com/
+      IE: https://www.lastminute.ie/
+      PT: https://pt.lastminute.com/
+      PL: https://pl.lastminute.com/
+      CZ: https://cz.lastminute.com/
+      RO: https://ro.lastminute.com/
+      HU: https://hu.lastminute.com/
+      GR: https://gr.lastminute.com/
+      IS: https://is.lastminute.com/
+      LU: https://lu.lastminute.com/
+      EE: https://ee.lastminute.com/
+      LV: https://lv.lastminute.com/
+      LT: https://lt.lastminute.com/
+      SK: https://sk.lastminute.com/
+      SI: https://si.lastminute.com/
+      HR: https://hr.lastminute.com/
+      BG: https://bg.lastminute.com/
+      CY: https://cy.lastminute.com/
+      MT: https://mt.lastminute.com/
+    evidence:
+      - https://www.lastminute.com/
+      - https://www.lastminute.ie/holidays/last-minute-holidays
+    status: verified
+    last_verified: 2026-12-24
+
+  - name: eSky
+    url: https://www.esky.eu/
+    type: package
+    scope: global
+    rank: 5
+    notes: "Flight and hotel packages, flights and hotels. Polish tour operator. The Turkish site shows no packages."
+    countries_served: [SE, FI, GB, FR, ES, NL, AT, IE, PT, PL, CZ, HU, GR, LV, LT, SK, SI, HR, BG, RS, BA, MD, CY, TR]
+    local_domains:
+      SE: https://www.esky.se/
+      FI: https://www.esky.fi/
+      GB: https://www.esky.co.uk/
+      FR: https://www.esky.fr/
+      ES: https://www.esky.es/
+      NL: https://www.esky.nl/
+      AT: https://www.esky.at/
+      IE: https://www.esky.ie/
+      PT: https://www.esky.pt/
+      PL: https://www.esky.pl/
+      CZ: https://www.esky.cz/
+      HU: https://www.esky.hu/
+      GR: https://www.esky.gr/
+      SK: https://www.esky.sk/
+      HR: https://www.esky.hr/
+      BG: https://www.esky.bg/
+      RS: https://www.esky.rs/
+      BA: https://www.esky.ba/
+      MD: https://www.esky.md/
+      TR: https://www.esky.com.tr/
+    evidence:
+      - https://www.esky.eu/flight+hotel
+      - https://www.esky.eu/regulations
+      - https://www.esky.eu/about-us/start
+    status: verified
+    last_verified: 2026-12-24
+
+  - name: Skyscanner
+    url: https://www.skyscanner.net/
+    type: comparison
+    scope: global
+    rank: 6
+    notes: "Compares flights, hotels and car hire; packages in some countries. Booking happens on partner sites."
+    countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, CH, AT, IE, PT, PL, CZ, RO, HU, GR, SK, HR, XK, UA, TR]
+    unavailable_in: [RU, BY]
+    local_domains:
+      SE: https://www.skyscanner.se/
+      NO: https://www.skyscanner.no/
+      DK: https://www.skyscanner.dk/
+      FI: https://www.skyscanner.fi/
+      DE: https://www.skyscanner.de/
+      FR: https://www.skyscanner.fr/
+      IT: https://www.skyscanner.it/
+      ES: https://www.skyscanner.es/
+      NL: https://www.skyscanner.nl/
+      CH: https://www.skyscanner.ch/
+      AT: https://www.skyscanner.at/
+      IE: https://www.skyscanner.ie/
+      PT: https://www.skyscanner.pt/
+      PL: https://www.skyscanner.pl/
+      CZ: https://www.skyscanner.cz/
+      RO: https://www.skyscanner.ro/
+      HU: https://www.skyscanner.hu/
+      GR: https://gr.skyscanner.com/
+      SK: https://www.skyscanner.sk/
+      HR: https://www.skyscanner.hr/
+      UA: https://www.skyscanner.com.ua/
+      TR: https://www.skyscanner.com.tr/
+    evidence:
+      - https://www.skyscanner.net/
+      - https://www.skyscanner.net/destinations/package-holidays
+      - https://www.similarweb.com/top-websites/category/travel-and-tourism
+      - https://www.skyscanner.net/transport/flights/mosc/ist/270605/270612/
+      - https://www.skyscanner.net/transport/flights/msq/ist/270605/270612/
+    status: verified
+    last_verified: 2026-12-24
+
+  - name: Google Flights
+    url: https://www.google.com/travel/flights
+    type: comparison
+    scope: global
+    rank: 7
+    notes: "Compares flights, with taxes and fees included for one adult. Limited results on routes from Russia and Belarus."
+    countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, BE, CH, AT, IE, PT, PL, CZ, RO, HU, GR, IS, LU, EE, LV, LT, SK, SI, HR, BG, RS, BA, ME, MK, AL, MD, UA, CY, MT, TR, GE, AM, AZ, BY, RU, AD, LI, SM]
+    evidence:
+      - https://www.google.com/travel/flights?hl=en
+    status: verified
+    last_verified: 2026-12-24
+
+  - name: Trip.com
+    url: https://www.trip.com/
+    type: flights
+    scope: global
+    rank: 8
+    notes: "Flights, hotels, trains and flight and hotel packages. Operated by Trip.com Travel Singapore."
+    countries_served: [SE, DK, FI, DE, GB, FR, IT, ES, NL, AT, PT, PL, GR, XK, TR, BY, RU]
+    local_domains:
+      SE: https://se.trip.com/
+      DK: https://dk.trip.com/
+      FI: https://fi.trip.com/
+      DE: https://de.trip.com/
+      GB: https://uk.trip.com/
+      FR: https://fr.trip.com/
+      IT: https://it.trip.com/
+      ES: https://es.trip.com/
+      NL: https://nl.trip.com/
+      AT: https://at.trip.com/
+      PT: https://pt.trip.com/
+      PL: https://pl.trip.com/
+      GR: https://gr.trip.com/
+      TR: https://tr.trip.com/
+      RU: https://ru.trip.com/
+    evidence:
+      - https://www.trip.com/packages/
+      - https://www.similarweb.com/top-websites/category/travel-and-tourism
+      - https://uz.kursiv.media/en/2026-08-19/trip-com-russia-local-travel-agencies-threat/
+    status: verified
+    last_verified: 2026-12-24
+
+  - name: Airbnb
+    url: https://www.airbnb.com/
+    type: hotels
+    scope: global
+    rank: 9
+    notes: "Homes and apartments from private and business hosts. Search results show the total price of the stay."
+    countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, BE, CH, AT, IE, PT, PL, CZ, RO, HU, GR, IS, LU, EE, LV, LT, SI, RS, BA, ME, UA, MT, TR, AM, AZ]
+    unavailable_in: [RU, BY]
+    local_domains:
+      SE: https://www.airbnb.se/
+      NO: https://www.airbnb.no/
+      DK: https://www.airbnb.dk/
+      FI: https://www.airbnb.fi/
+      DE: https://www.airbnb.de/
+      GB: https://www.airbnb.co.uk/
+      FR: https://www.airbnb.fr/
+      IT: https://www.airbnb.it/
+      ES: https://www.airbnb.es/
+      NL: https://www.airbnb.nl/
+      BE: https://www.airbnb.be/
+      CH: https://www.airbnb.ch/
+      AT: https://www.airbnb.at/
+      IE: https://www.airbnb.ie/
+      PT: https://www.airbnb.pt/
+      PL: https://www.airbnb.pl/
+      CZ: https://www.airbnb.cz/
+      RO: https://www.airbnb.com.ro/
+      HU: https://www.airbnb.hu/
+      GR: https://www.airbnb.gr/
+      IS: https://www.airbnb.is/
+      LU: https://www.airbnb.lu/
+      EE: https://www.airbnb.com.ee/
+      LV: https://www.airbnb.lv/
+      LT: https://www.airbnb.lt/
+      SI: https://www.airbnb.si/
+      RS: https://www.airbnb.rs/
+      BA: https://www.airbnb.ba/
+      ME: https://www.airbnb.me/
+      UA: https://www.airbnb.com.ua/
+      MT: https://www.airbnb.com.mt/
+      TR: https://www.airbnb.com.tr/
+      AM: https://www.airbnb.am/
+      AZ: https://www.airbnb.az/
+    evidence:
+      - https://www.airbnb.com/s/Crete--Greece/homes
+      - https://www.airbnb.com/help/article/3211
+      - https://www.similarweb.com/top-websites/category/travel-and-tourism
+    status: verified
+    last_verified: 2026-12-24
+
+  - name: trivago
+    url: https://www.trivago.com/
+    type: comparison
+    scope: global
+    rank: 10
+    notes: "Compares hotel prices per night across booking sites. Booking happens on partner sites."
+    countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, BE, CH, AT, IE, PT, PL, CZ, RO, HU, GR, SK, SI, HR, BG, RS, TR]
+    local_domains:
+      SE: https://www.trivago.se/
+      NO: https://www.trivago.no/
+      DK: https://www.trivago.dk/
+      FI: https://www.trivago.fi/
+      DE: https://www.trivago.de/
+      GB: https://www.trivago.co.uk/
+      FR: https://www.trivago.fr/
+      IT: https://www.trivago.it/
+      ES: https://www.trivago.es/
+      NL: https://www.trivago.nl/
+      BE: https://www.trivago.be/
+      CH: https://www.trivago.ch/
+      AT: https://www.trivago.at/
+      IE: https://www.trivago.ie/
+      PT: https://www.trivago.pt/
+      PL: https://www.trivago.pl/
+      CZ: https://www.trivago.cz/
+      RO: https://www.trivago.ro/
+      HU: https://www.trivago.hu/
+      GR: https://www.trivago.gr/
+      SK: https://www.trivago.sk/
+      SI: https://www.trivago.si/
+      HR: https://www.trivago.hr/
+      BG: https://www.trivago.bg/
+      RS: https://www.trivago.rs/
+      TR: https://www.trivago.com.tr/
+    evidence:
+      - https://www.trivago.com/
+    status: verified
+    last_verified: 2026-12-24
+
+  - name: momondo
+    url: https://www.momondo.com/
+    type: comparison
+    scope: global
+    rank: 11
+    notes: "Compares flight prices across airlines and travel agencies. Booking happens on partner sites."
+    countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, BE, CH, AT, IE, PT, PL, CZ, RO, EE, UA, TR]
+    unavailable_in: [RU]
+    local_domains:
+      SE: https://www.momondo.se/
+      NO: https://www.momondo.no/
+      DK: https://www.momondo.dk/
+      FI: https://www.momondo.fi/
+      DE: https://www.momondo.de/
+      GB: https://www.momondo.co.uk/
+      FR: https://www.momondo.fr/
+      IT: https://www.momondo.it/
+      ES: https://www.momondo.es/
+      NL: https://www.momondo.nl/
+      BE: https://www.momondo.be/
+      CH: https://www.momondo.ch/
+      AT: https://www.momondo.at/
+      IE: https://www.momondo.ie/
+      PT: https://www.momondo.pt/
+      PL: https://www.momondo.pl/
+      CZ: https://www.momondo.cz/
+      RO: https://www.momondo.ro/
+      EE: https://www.momondo.ee/
+      UA: https://www.momondo.ua/
+      TR: https://www.momondo.com.tr/
+    evidence:
+      - https://www.momondo.se/
+      - https://www.tourdom.ru/news/eshche-odin-inostrannyy-poiskovik-perestal-pokazyvat-aviabilety-v-rossii.html
+    status: verified
+    last_verified: 2026-12-24
+
+  - name: Tripadvisor
+    url: https://www.tripadvisor.com/
+    type: comparison
+    scope: global
+    rank: 12
+    notes: "Traveller reviews with hotel prices from booking partners, and bookable tours and activities."
+    countries_served: [SE, NO, DK, DE, GB, FR, IT, ES, NL, BE, CH, AT, IE, PT, GR, TR]
+    local_domains:
+      SE: https://www.tripadvisor.se/
+      NO: https://no.tripadvisor.com/
+      DE: https://www.tripadvisor.de/
+      GB: https://www.tripadvisor.co.uk/
+      FR: https://www.tripadvisor.fr/
+      IT: https://www.tripadvisor.it/
+      NL: https://www.tripadvisor.nl/
+      BE: https://www.tripadvisor.be/
+      CH: https://www.tripadvisor.ch/
+      AT: https://www.tripadvisor.at/
+      IE: https://www.tripadvisor.ie/
+      PT: https://www.tripadvisor.pt/
+      GR: https://www.tripadvisor.com.gr/
+      TR: https://www.tripadvisor.com.tr/
+    evidence:
+      - https://www.tripadvisor.com/
+      - https://www.tripadvisor.com/Hotels-g189413-Crete-Hotels.html
+      - https://www.similarweb.com/top-websites/category/travel-and-tourism
+    status: verified
+    last_verified: 2026-12-24
+
+  - name: HolidayPirates
+    url: https://www.holidaypirates.com/
+    type: deals
+    scope: global
+    rank: 13
+    notes: "Dated travel deals with prices per person. Booking happens on partner sites."
+    countries_served: [GB, FR, IT, ES, NL, CH, AT, PL]
+    local_domains:
+      FR: https://www.voyagespirates.fr/
+      IT: https://www.piratinviaggio.it/
+      ES: https://www.viajerospiratas.es/
+      NL: https://www.vakantiepiraten.nl/
+      CH: https://www.ferienpiraten.ch/
+      AT: https://www.urlaubspiraten.at/
+      PL: https://www.wakacyjnipiraci.pl/
+    evidence:
+      - https://www.holidaypirates.com/
+    status: verified
+    last_verified: 2026-12-24
+
+  - name: eDreams
+    url: https://www.edreams.com/
+    type: flights
+    scope: global
+    rank: 14
+    notes: "Flights, hotels and holiday packages. The travel page showed a bot check and was not opened."
+    countries_served: [DE, GB, FR, IT, ES, NL, CH, PT, CZ, RO, HU, GR, TR]
+    local_domains:
+      DE: https://www.edreams.de/
+      GB: https://www.edreams.co.uk/
+      FR: https://www.edreams.fr/
+      IT: https://www.edreams.it/
+      ES: https://www.edreams.es/
+      NL: https://nl.edreams.com/
+      CH: https://www.edreams.ch/
+      PT: https://www.edreams.pt/
+      CZ: https://www.edreams.cz/
+      RO: https://ro.edreams.com/
+      HU: https://www.edreams.hu/
+      GR: https://www.edreams.gr/
+      TR: https://www.edreams.com.tr/
+    evidence:
+      - https://www.edreams.com/
+    status: blocked
+    last_verified: 2026-12-24
