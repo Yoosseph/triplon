@@ -63,6 +63,7 @@ sites:
       - https://www.revistabiz.ro/karpaten-si-christian-tour-in-fruntea-agentiilor-de-turism/
       - https://www.anat.ro/despre-anat/membri/lista-membrilor/4/
     status: verified
+    bot_check: true
     last_verified: 2026-12-24
   - name: Direct Booking
     url: https://www.directbooking.ro/
@@ -118,25 +119,11 @@ sites:
       - https://www.similarweb.com/top-websites/romania/travel-and-tourism/travel-and-tourism/
     status: verified
     last_verified: 2026-12-24
-  - name: eSky.ro
-    url: https://www.esky.ro/
-    type: flights
-    scope: local
-    rank: 6
-    notes: Flights and flight plus hotel packages. Flight results exclude a service fee, which is stated beside the price.
-    evidence:
-      - https://www.esky.ro/
-      - https://www.esky.ro/zbor+hotel/2-vacante
-      - https://www.esky.ro/termeni-si-conditii
-      - https://se.situr.gov.ro/OpenData/OpenDataList?type=listaAgentii
-      - https://www.similarweb.com/top-websites/romania/travel-and-tourism/travel-and-tourism/
-    status: verified
-    last_verified: 2026-12-24
   - name: TUI Romania
     url: https://www.tui.ro/
     type: package
     scope: local
-    rank: 7
+    rank: 6
     notes: Packages with flight, hotel and transfer. Prices are shown per person in euros.
     evidence:
       - https://www.tui.ro/vacante/egipt-zbor-direct
@@ -148,7 +135,7 @@ sites:
     url: https://www.coraltravel.ro/
     type: package
     scope: local
-    rank: 8
+    rank: 7
     notes: Charter packages, mainly to Turkey, Egypt and Greece. Shows both package total and price per person in euros.
     evidence:
       - https://www.coraltravel.ro/
@@ -159,7 +146,7 @@ sites:
     url: https://www.litoralulromanesc.ro/
     type: hotels
     scope: local
-    rank: 9
+    rank: 8
     notes: Hotels on the Romanian Black Sea coast. Prices are in lei for two adults per night.
     evidence:
       - https://www.litoralulromanesc.ro/
@@ -172,7 +159,7 @@ sites:
     url: https://travelminit.ro/
     type: hotels
     scope: local
-    rank: 10
+    rank: 9
     notes: Hotels and guesthouses in Romania and neighbouring countries. Prices are in lei per stay for the guests shown.
     evidence:
       - https://travelminit.ro/
@@ -184,29 +171,18 @@ sites:
     url: https://stiridinturism.ro/comparator
     type: comparison
     scope: local
-    rank: 11
+    rank: 10
     notes: Compares package offers from several Romanian agencies, with filters. Booking happens on each agency's own site.
     evidence:
       - https://stiridinturism.ro/comparator
       - https://www.revistabiz.ro/stiridinturism-lanseaza-un-comparator-cu-peste-2-400-de-oferte-de-vacanta-de-la-cinci-agentii-de-turism-din-romania/
     status: verified
     last_verified: 2026-12-24
-  - name: Aventurescu
-    url: https://aventurescu.ro/
-    type: deals
-    scope: local
-    rank: 12
-    notes: Publishes flight and hotel deals from Romanian cities, priced per person. Flight and hotel are booked separately elsewhere.
-    evidence:
-      - https://aventurescu.ro/despre-noi/
-      - https://aventurescu.ro/mallorca-cu-zbor-dus-intors-si-hotel-inclus/
-    status: verified
-    last_verified: 2026-12-24
   - name: Christian Tour
     url: https://www.christiantour.ro/
     type: package
     scope: local
-    rank: 13
+    rank: 11
     notes: Large licensed Romanian tour operator. The site showed a security check, so prices were not seen.
     evidence:
       - https://www.christiantour.ro/
