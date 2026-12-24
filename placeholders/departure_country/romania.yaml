@@ -1,0 +1,216 @@
+country: Romania
+code: RO
+currency: RON
+languages: [ro]
+
+# Romanian airports are ordered by 2025 passengers. The three foreign ones come last because no count of Romanian users was found.
+airports:
+  - iata: OTP
+    name: Bucharest Henri Coandă Airport (Otopeni)
+    country: RO
+    serves: Bucharest and southern Romania, with the widest choice of routes
+    evidence: &traffic
+      - https://mariuscomper.uk/aeroporturi-romania/
+      - https://boardingpass.ro/aeroporturi-romania-aproape-13-mil-de-pasageri-in-primele-sase-luni-din-2025/
+  - {iata: CLJ, name: Cluj-Napoca Avram Iancu Airport, country: RO, serves: Cluj-Napoca and Transylvania, evidence: *traffic}
+  - {iata: IAS, name: Iași Airport, country: RO, serves: Iași and north-eastern Romania, evidence: *traffic}
+  - {iata: TSR, name: Timișoara Traian Vuia Airport, country: RO, serves: Timișoara and western Romania, evidence: *traffic}
+  - {iata: SCV, name: Suceava Ștefan cel Mare Airport, country: RO, serves: Suceava and Bucovina, evidence: *traffic}
+  - {iata: SBZ, name: Sibiu Airport, country: RO, serves: Sibiu and southern Transylvania, evidence: *traffic}
+  - {iata: BBU, name: Bucharest Băneasa Aurel Vlaicu Airport, country: RO, serves: Bucharest, evidence: *traffic}
+  - {iata: CRA, name: Craiova Airport, country: RO, serves: Craiova and south-western Romania, evidence: *traffic}
+  - {iata: BCM, name: Bacău George Enescu Airport, country: RO, serves: Bacău and central Moldavia, evidence: *traffic}
+  - {iata: GHV, name: Brașov-Ghimbav Airport, country: RO, serves: Brașov and south-eastern Transylvania, evidence: *traffic}
+  - {iata: OMR, name: Oradea Airport, country: RO, serves: Oradea and Bihor county, evidence: *traffic}
+  - {iata: TGM, name: Târgu Mureș Transilvania Airport, country: RO, serves: Târgu Mureș and Mureș county, evidence: *traffic}
+  - {iata: CND, name: Constanța Mihail Kogălniceanu Airport, country: RO, serves: Constanța and the Black Sea coast, evidence: *traffic}
+  - {iata: BAY, name: Maramureș Airport (Baia Mare), country: RO, serves: Baia Mare and Maramureș county, evidence: *traffic}
+  - {iata: SUJ, name: Satu Mare Airport, country: RO, serves: Satu Mare county, evidence: *traffic}
+  - iata: BUD
+    name: Budapest Ferenc Liszt Airport
+    country: HU
+    serves: Western Romania, including Oradea
+    evidence:
+      - https://bihorinfo.ro/articol/oradea-aeroportul-budapesta-autocar-microbuz-tren-masina
+      - https://www.karpaten.ro/
+  - iata: DEB
+    name: Debrecen Airport
+    country: HU
+    serves: Oradea and north-western Romania
+    evidence:
+      - https://bihorinfo.ro/articol/oradea-aeroportul-budapesta-autocar-microbuz-tren-masina
+      - https://en.wikipedia.org/wiki/Debrecen_International_Airport
+      - https://www.karpaten.ro/
+  - iata: BEG
+    name: Belgrade Nikola Tesla Airport
+    country: RS
+    serves: Timișoara and Arad
+    evidence:
+      - https://direct-aeroport.ro/transfer-privat/timisoara-arad-belgrad/
+      - https://www.karpaten.ro/
+
+sites:
+  - name: Karpaten Turism
+    url: https://www.karpaten.ro/
+    type: package
+    scope: local
+    rank: 1
+    notes: Charter packages from 14 Romanian cities. Offer pages show price per person and total per stay, in euros.
+    evidence:
+      - https://www.karpaten.ro/oferta-cazare-vonresort-golden-coast-hotel-side-regiunea-antalya/
+      - https://se.situr.gov.ro/OpenData/OpenDataList?type=listaAgentii
+      - https://www.similarweb.com/top-websites/romania/travel-and-tourism/travel-and-tourism/
+      - https://www.revistabiz.ro/karpaten-si-christian-tour-in-fruntea-agentiilor-de-turism/
+      - https://www.anat.ro/despre-anat/membri/lista-membrilor/4/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Direct Booking
+    url: https://www.directbooking.ro/
+    type: package
+    scope: local
+    rank: 2
+    notes: Stays with charter flight, coach or no transport. Prices are usually per room; exact prices need travel dates.
+    evidence:
+      - https://www.directbooking.ro/
+      - https://www.directbooking.ro/charter.aspx
+      - https://www.directbooking.ro/about-us.aspx
+      - https://se.situr.gov.ro/OpenData/OpenDataList?type=listaAgentii
+      - https://www.similarweb.com/top-websites/romania/category/travel
+      - https://www.anat.ro/despre-anat/membri/lista-membrilor/2/
+    status: verified
+    last_verified: 2026-12-24
+  - name: DERTOUR Romania
+    url: https://www.dertour.ro/
+    type: package
+    scope: local
+    rank: 3
+    notes: Flight and hotel packages from 16 Romanian airports. Offer lists show dates, flight times and total price in euros.
+    evidence:
+      - https://www.dertour.ro/vacante-cu-zbor-charter
+      - https://www.dertour.ro/licente-si-documente-juridice
+      - https://se.situr.gov.ro/OpenData/OpenDataList?type=listaAgentii
+      - https://termene.ro/articole/topul-agentiilor-de-turism-si-tur-operatorilor
+      - https://www.anat.ro/despre-anat/membri/lista-membrilor/2/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Paralela 45
+    url: https://www.paralela45.ro/
+    type: package
+    scope: local
+    rank: 4
+    notes: Charter stays and guided tours, many with flight, transfer and luggage. Prices are per person in euros.
+    evidence:
+      - https://www.paralela45.ro/sejururi/turcia/antalya/
+      - https://se.situr.gov.ro/OpenData/OpenDataList?type=listaAgentii
+      - https://www.anat.ro/despre-anat/membri/lista-membrilor/5/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Vola.ro
+    url: https://www.vola.ro/
+    type: flights
+    scope: local
+    rank: 5
+    notes: Flights, hotels and flight plus hotel packages. Package prices are shown per person in euros.
+    evidence:
+      - https://www.vola.ro/vacante/
+      - https://www.vola.ro/informatiile-legale
+      - https://se.situr.gov.ro/OpenData/OpenDataList?type=listaAgentii
+      - https://www.similarweb.com/top-websites/romania/travel-and-tourism/travel-and-tourism/
+    status: verified
+    last_verified: 2026-12-24
+  - name: eSky.ro
+    url: https://www.esky.ro/
+    type: flights
+    scope: local
+    rank: 6
+    notes: Flights and flight plus hotel packages. Flight results exclude a service fee, which is stated beside the price.
+    evidence:
+      - https://www.esky.ro/
+      - https://www.esky.ro/zbor+hotel/2-vacante
+      - https://www.esky.ro/termeni-si-conditii
+      - https://se.situr.gov.ro/OpenData/OpenDataList?type=listaAgentii
+      - https://www.similarweb.com/top-websites/romania/travel-and-tourism/travel-and-tourism/
+    status: verified
+    last_verified: 2026-12-24
+  - name: TUI Romania
+    url: https://www.tui.ro/
+    type: package
+    scope: local
+    rank: 7
+    notes: Packages with flight, hotel and transfer. Prices are shown per person in euros.
+    evidence:
+      - https://www.tui.ro/vacante/egipt-zbor-direct
+      - https://se.situr.gov.ro/OpenData/OpenDataList?type=listaAgentii
+      - https://www.anat.ro/despre-anat/membri/lista-membrilor/7/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Coral Travel Romania
+    url: https://www.coraltravel.ro/
+    type: package
+    scope: local
+    rank: 8
+    notes: Charter packages, mainly to Turkey, Egypt and Greece. Shows both package total and price per person in euros.
+    evidence:
+      - https://www.coraltravel.ro/
+      - https://se.situr.gov.ro/OpenData/OpenDataList?type=listaAgentii
+    status: verified
+    last_verified: 2026-12-24
+  - name: LitoralulRomanesc.ro
+    url: https://www.litoralulromanesc.ro/
+    type: hotels
+    scope: local
+    rank: 9
+    notes: Hotels on the Romanian Black Sea coast. Prices are in lei for two adults per night.
+    evidence:
+      - https://www.litoralulromanesc.ro/
+      - https://se.situr.gov.ro/OpenData/OpenDataList?type=listaAgentii
+      - https://www.similarweb.com/top-websites/romania/travel-and-tourism/travel-and-tourism/
+      - https://www.anat.ro/despre-anat/membri/lista-membrilor/4/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Travelminit.ro
+    url: https://travelminit.ro/
+    type: hotels
+    scope: local
+    rank: 10
+    notes: Hotels and guesthouses in Romania and neighbouring countries. Prices are in lei per stay for the guests shown.
+    evidence:
+      - https://travelminit.ro/
+      - https://se.situr.gov.ro/OpenData/OpenDataList?type=listaAgentii
+      - https://www.similarweb.com/top-websites/romania/travel-and-tourism/accommodation-and-hotels/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Știri din Turism comparator
+    url: https://stiridinturism.ro/comparator
+    type: comparison
+    scope: local
+    rank: 11
+    notes: Compares package offers from several Romanian agencies, with filters. Booking happens on each agency's own site.
+    evidence:
+      - https://stiridinturism.ro/comparator
+      - https://www.revistabiz.ro/stiridinturism-lanseaza-un-comparator-cu-peste-2-400-de-oferte-de-vacanta-de-la-cinci-agentii-de-turism-din-romania/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Aventurescu
+    url: https://aventurescu.ro/
+    type: deals
+    scope: local
+    rank: 12
+    notes: Publishes flight and hotel deals from Romanian cities, priced per person. Flight and hotel are booked separately elsewhere.
+    evidence:
+      - https://aventurescu.ro/despre-noi/
+      - https://aventurescu.ro/mallorca-cu-zbor-dus-intors-si-hotel-inclus/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Christian Tour
+    url: https://www.christiantour.ro/
+    type: package
+    scope: local
+    rank: 13
+    notes: Large licensed Romanian tour operator. The site showed a security check, so prices were not seen.
+    evidence:
+      - https://www.christiantour.ro/
+      - https://se.situr.gov.ro/OpenData/OpenDataList?type=listaAgentii
+      - https://www.revistabiz.ro/karpaten-si-christian-tour-in-fruntea-agentiilor-de-turism/
+    status: blocked
+    last_verified: 2026-12-24
