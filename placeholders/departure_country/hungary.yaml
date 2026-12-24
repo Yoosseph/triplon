@@ -96,6 +96,7 @@ sites:
       - https://mkeh.gov.hu/index.php?name=OE-eLibrary&file=download&keret=N&showheader=N&id=76571
       - https://muisz.com/hu/muisz-tag-kereso/
     status: verified
+    bot_check: true
     last_verified: 2026-12-24
   - name: TUI Hungary
     url: https://www.tui.hu/
@@ -123,6 +124,7 @@ sites:
       - https://www.semrush.com/trending-websites/hu/travel-and-tourism
       - https://mkeh.gov.hu/index.php?name=OE-eLibrary&file=download&keret=N&showheader=N&id=76571
     status: verified
+    bot_check: true
     last_verified: 2026-12-24
   - name: Orex Travel
     url: https://www.orextravel.hu/
@@ -187,6 +189,7 @@ sites:
       - https://www.semrush.com/trending-websites/hu/travel-and-tourism
       - https://mkeh.gov.hu/index.php?name=OE-eLibrary&file=download&keret=N&showheader=N&id=76571
     status: verified
+    bot_check: true
     last_verified: 2026-12-24
   - name: Utazómajom
     url: https://utazomajom.hu/
