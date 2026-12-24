@@ -1,0 +1,282 @@
+country: Greece
+code: GR
+currency: EUR
+languages: [el]
+airports:
+  - iata: ATH
+    name: Athens International Airport
+    country: GR
+    serves: Athens, Attica and connections from the rest of the country
+    evidence:
+      - https://en.wikipedia.org/wiki/Athens_International_Airport
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Greece
+  - iata: SKG
+    name: Thessaloniki Airport
+    country: GR
+    serves: Thessaloniki, Chalkidiki and northern Greece
+    evidence:
+      - https://en.wikipedia.org/wiki/Thessaloniki_Airport
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Greece
+  - iata: HER
+    name: Heraklion International Airport
+    country: GR
+    serves: Heraklion and Crete
+    evidence:
+      - https://en.wikipedia.org/wiki/Heraklion_International_Airport
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Greece
+  - iata: RHO
+    name: Rhodes International Airport
+    country: GR
+    serves: Rhodes
+    evidence:
+      - https://en.wikipedia.org/wiki/Rhodes_International_Airport
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Greece
+  - iata: CHQ
+    name: Chania International Airport
+    country: GR
+    serves: Chania and western Crete
+    evidence:
+      - https://en.wikipedia.org/wiki/Chania_International_Airport
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Greece
+  - iata: SOF
+    name: Sofia Airport
+    country: BG
+    serves: Thessaloniki and northern Greece, reached by road
+    evidence:
+      - https://www.naftemporiki.gr/finance/economy/1956482/toyristikoi-praktores-tis-voreias-elladas-stelnoyn-toys-pelates-toys-sto-aerodromio-tis-sofias/
+      - https://en.wikipedia.org/wiki/Sofia_Airport
+  - iata: JTR
+    name: Santorini International Airport
+    country: GR
+    serves: Santorini
+    evidence:
+      - https://en.wikipedia.org/wiki/Santorini_(Thira)_International_Airport
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Greece
+  - iata: CFU
+    name: Corfu International Airport
+    country: GR
+    serves: Corfu
+    evidence:
+      - https://en.wikipedia.org/wiki/Corfu_International_Airport
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Greece
+  - iata: MJT
+    name: Mytilene International Airport
+    country: GR
+    serves: Lesbos
+    evidence:
+      - https://en.wikipedia.org/wiki/Mytilene_International_Airport
+  - iata: KGS
+    name: Kos International Airport
+    country: GR
+    serves: Kos
+    evidence:
+      - https://en.wikipedia.org/wiki/Kos_International_Airport
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Greece
+  - iata: AXD
+    name: Alexandroupolis Airport
+    country: GR
+    serves: Alexandroupoli and north-eastern Greece
+    evidence:
+      - https://en.wikipedia.org/wiki/Alexandroupolis_Airport
+  - iata: KVA
+    name: Kavala International Airport
+    country: GR
+    serves: Kavala and nearby Eastern Macedonia and Thrace
+    evidence:
+      - https://en.wikipedia.org/wiki/Kavala_International_Airport
+  - iata: SMI
+    name: Samos International Airport
+    country: GR
+    serves: Samos
+    evidence:
+      - https://en.wikipedia.org/wiki/Samos_International_Airport
+  - iata: IOA
+    name: Ioannina National Airport
+    country: GR
+    serves: Ioannina area
+    evidence:
+      - https://en.wikipedia.org/wiki/Ioannina_National_Airport
+sites:
+  - name: Versus Travel
+    url: https://www.versustravel.eu/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Escorted group and individual packages from Athens and Thessaloniki. Listings can show prices before taxes; trip pages include taxes."
+    evidence:
+      - https://www.versustravel.eu/travels?promo=1
+      - https://www.versustravel.eu/travel/madriti-me-toledo-4573
+      - https://www.versustravel.eu/Page/terms-of-use
+      - https://www.gtp.gr/el/directory/versustravel
+      - https://www.similarweb.com/website/versustravel.eu/
+      - https://www.semrush.com/website/versustravel.eu/overview/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Cosmorama Travel
+    url: https://cosmorama-travel.gr/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Group tours, individual trips and cruises. Trip pages list base price, taxes and total per person for each departure."
+    evidence:
+      - https://cosmorama-travel.gr/
+      - https://cosmorama-travel.gr/%CF%84%CE%B1%CE%BE%CE%AF%CE%B4%CE%B9%CE%B1/%CF%80%CE%B1%CF%81%CE%AF%CF%83%CE%B9-%CE%BB%CE%BF%CF%8D%CE%B2%CF%81%CE%BF-%CE%B2%CE%B5%CF%81%CF%83%CE%B1%CE%BB%CE%BB%CE%AF%CE%B5%CF%82-%CE%BD%CF%84%CE%AF%CF%83%CE%BD%CE%B5%CF%8B%CE%BB%CE%B1%CE%BD%CF%84/
+      - https://www.gtp.gr/directory/cosmorama
+      - https://www.similarweb.com/website/cosmorama-travel.gr/
+      - https://www.semrush.com/website/versustravel.eu/overview/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Aegean Airlines
+    url: https://el.aegeanair.com/
+    type: flights
+    scope: local
+    rank: 3
+    notes: "Largest Greek airline. Sells flights, plus flight and hotel packages on a separate page with from-prices per person."
+    evidence:
+      - https://el.aegeanair.com/
+      - https://el.travelpackages.aegeanair.com/
+      - https://www.similarweb.com/website/aegeanair.com/
+      - https://en.wikipedia.org/wiki/Aegean_Airlines
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-24
+  - name: Manessis Travel
+    url: https://www.manessistravel.gr/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Group tours, individual trips, cruises and Greek hotels. Listings show final from-prices per person; some departures cost extra outside Athens."
+    evidence:
+      - https://www.manessistravel.gr/paketa-diakopon
+      - https://www.manessistravel.gr/paketa-diakopon/25i-martiou-se-kopegxagi-stokholmi
+      - https://www.manessistravel.gr/page/genikoi--oroi-symmetochis
+      - https://www.gtp.gr/directory/manessistravel
+      - https://www.similarweb.com/website/manessistravel.gr/
+      - https://www.protothema.gr/economy/article/1931415/prostima-32-ekat-euro-apo-tin-epitropi-adagonismou-se-11-taxidiotika-praktoreia-gia-kartel-stis-sholikes-ekdromes/AMP/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Grecos Travel
+    url: https://www.grecos.gr/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Air and coach group tours from Athens and Thessaloniki. Shows from-prices per person; holiday supplements may be extra."
+    evidence:
+      - https://www.grecos.gr/
+      - https://www.grecos.gr/kupros-5-imeres-aeroporikws-apo-athina-%E2%80%A3-xristougenna---prwtoxronia---theofaneia--g/trips/38492/
+      - https://www.grecos.gr/genikoi-oroi-summetoxis/articles/37/
+      - https://www.similarweb.com/website/grecos.gr/
+      - https://www.semrush.com/website/grecos.gr/overview/
+    status: verified
+    last_verified: 2026-12-24
+  - name: SKY express
+    url: https://www.skyexpress.gr/el
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Greek airline with domestic and international flights. Shows lowest fares by route and month; hotels can be searched separately."
+    evidence:
+      - https://www.skyexpress.gr/el
+      - https://www.similarweb.com/website/skyexpress.gr/
+      - https://www.semrush.com/trending-websites/gr/travel-and-tourism
+      - https://en.wikipedia.org/wiki/Sky_Express_(Greece)
+    status: verified
+    last_verified: 2026-12-24
+  - name: Joy Tours
+    url: https://joytours.gr/
+    type: package
+    scope: local
+    rank: 7
+    notes: "Group and individual tours, cruises and long-haul trips, including the United States. Shows from-prices per trip."
+    evidence:
+      - https://joytours.gr/
+      - https://joytours.gr/tour/nea-yorkh/
+      - https://joytours.gr/about-us/
+      - https://www.gtp.gr/directory/joy-toursathens
+      - https://www.similarweb.com/website/joytours.gr/
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-24
+  - name: airtickets
+    url: https://www.airtickets.gr/
+    type: comparison
+    scope: local
+    rank: 8
+    notes: "Compares flight prices from several travel agencies; booking happens on the seller's site. Hotel search uses Booking.com."
+    evidence:
+      - https://www.airtickets.gr/
+      - https://www.airtickets.gr/genikoi-oroi-chrisis/
+      - https://en.wikipedia.org/wiki/Tripsta_S.A.
+      - https://www.similarweb.com/website/airtickets.gr/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Ekdromi.gr
+    url: https://www.ekdromi.gr/
+    type: hotels
+    scope: local
+    rank: 9
+    notes: "Hotel offers mainly in Greece, usually priced for two adults. Holiday packages combine accommodation with extras."
+    evidence:
+      - https://www.ekdromi.gr/
+      - https://www.ekdromi.gr/prosfores
+      - https://www.ekdromi.gr/paketa-diakopon
+      - https://www.similarweb.com/website/ekdromi.gr/
+      - https://www.semrush.com/website/ekdromi.gr/overview/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Airshop
+    url: https://www.airshop.gr/
+    type: flights
+    scope: local
+    rank: 10
+    notes: "Flight agency based in Thessaloniki. Shows fares with travel dates from Athens, Thessaloniki and other Greek airports."
+    evidence:
+      - https://www.airshop.gr/
+      - https://www.similarweb.com/website/airshop.gr/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Mentor Travel
+    url: https://www.mentortravel.gr/
+    type: package
+    scope: local
+    rank: 11
+    notes: "Thessaloniki agency selling air and coach tours. Air tour prices include airport taxes; listings show departure dates."
+    evidence:
+      - https://www.mentortravel.gr/
+      - https://www.mentortravel.gr/poioi-eimaste
+      - https://www.similarweb.com/website/mentortravel.gr/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Mytrip
+    url: https://gr.mytrip.com/
+    type: flights
+    scope: local
+    rank: 12
+    notes: "Online flight agency. The former Pamediakopes.gr address redirects here. Flight prices could not be checked."
+    evidence:
+      - https://gr.mytrip.com/
+      - https://www.similarweb.com/website/gr.mytrip.com/
+    status: unverified
+    last_verified: 2026-12-24
+  - name: Zorpidis Travel
+    url: https://www.zorpidis.gr/
+    type: package
+    scope: local
+    rank: 13
+    notes: "Thessaloniki tour operator with air and coach trips. The site listed no available packages or prices when checked."
+    evidence:
+      - https://www.zorpidis.gr/
+      - https://www.zorpidis.gr/el/Article/C88BA25E.aspx
+      - https://www.similarweb.com/website/zorpidis.gr/
+    status: unverified
+    last_verified: 2026-12-24
+  - name: Pyramis Travel
+    url: https://www.pyramistravel.gr/
+    type: package
+    scope: local
+    rank: 14
+    notes: "A security check blocked access, so products and prices could not be checked."
+    evidence:
+      - https://www.similarweb.com/website/pyramistravel.gr/
+    status: blocked
+    last_verified: 2026-12-24
