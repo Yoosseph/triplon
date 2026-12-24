@@ -1,0 +1,291 @@
+country: Norway
+code: NO
+currency: NOK
+languages: [nb, nn]
+airports:
+  - iata: OSL
+    name: Oslo Airport, Gardermoen
+    country: NO
+    serves: Oslo region and eastern Norway
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_the_Nordic_countries
+      - https://en.wikipedia.org/wiki/Oslo_Airport,_Gardermoen
+  - iata: BGO
+    name: Bergen Airport, Flesland
+    country: NO
+    serves: Bergen and surrounding western Norway
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_the_Nordic_countries
+      - https://en.wikipedia.org/wiki/Bergen_Airport,_Flesland
+  - iata: TRD
+    name: Trondheim Airport, Værnes
+    country: NO
+    serves: Trondheim and Trøndelag
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_the_Nordic_countries
+      - https://en.wikipedia.org/wiki/Trondheim_Airport,_V%C3%A6rnes
+  - iata: SVG
+    name: Stavanger Airport, Sola
+    country: NO
+    serves: Stavanger, Sandnes and Rogaland
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_the_Nordic_countries
+      - https://en.wikipedia.org/wiki/Stavanger_Airport,_Sola
+  - iata: TOS
+    name: Tromsø Airport
+    country: NO
+    serves: Tromsø and surrounding Troms
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_the_Nordic_countries
+      - https://en.wikipedia.org/wiki/Troms%C3%B8_Airport
+  - iata: BOO
+    name: Bodø Airport
+    country: NO
+    serves: Bodø and surrounding Nordland
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_the_Nordic_countries
+      - https://en.wikipedia.org/wiki/Bod%C3%B8_Airport
+  - iata: TRF
+    name: Sandefjord Airport, Torp
+    country: NO
+    serves: Vestfold and the greater Oslo region
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_the_Nordic_countries
+      - https://en.wikipedia.org/wiki/Sandefjord_Airport,_Torp
+      - https://www.tui.no/tilbud/restplass/
+  - iata: AES
+    name: Ålesund Airport, Vigra
+    country: NO
+    serves: Ålesund and surrounding Sunnmøre
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_the_Nordic_countries
+      - https://en.wikipedia.org/wiki/%C3%85lesund_Airport,_Vigra
+  - iata: EVE
+    name: Harstad/Narvik Airport, Evenes
+    country: NO
+    serves: Harstad and Narvik
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_the_Nordic_countries
+      - https://en.wikipedia.org/wiki/Harstad/Narvik_Airport,_Evenes
+  - iata: KRS
+    name: Kristiansand Airport, Kjevik
+    country: NO
+    serves: Kristiansand and southern Norway
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_the_Nordic_countries
+      - https://en.wikipedia.org/wiki/Kristiansand_Airport,_Kjevik
+  - iata: HAU
+    name: Haugesund Airport, Karmøy
+    country: NO
+    serves: Haugesund area
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_the_Nordic_countries
+      - https://en.wikipedia.org/wiki/Haugesund_Airport,_Karm%C3%B8y
+      - https://www.tui.no/tilbud/restplasser-fra-haugesund/
+  - iata: ALF
+    name: Alta Airport
+    country: NO
+    serves: Alta and western Finnmark
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_the_Nordic_countries
+      - https://en.wikipedia.org/wiki/Alta_Airport
+      - https://www.apollo.no/restplasser
+  - iata: KSU
+    name: Kristiansund Airport, Kvernberget
+    country: NO
+    serves: Kristiansund and surrounding Nordmøre
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_the_Nordic_countries
+      - https://en.wikipedia.org/wiki/Kristiansund_Airport,_Kvernberget
+      - https://www.apollo.no/restplasser
+  - iata: MOL
+    name: Molde Airport, Årø
+    country: NO
+    serves: Molde area
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_the_Nordic_countries
+      - https://en.wikipedia.org/wiki/Molde_Airport,_%C3%85r%C3%B8
+      - https://www.apollo.no/restplasser
+  - iata: KKN
+    name: Kirkenes Airport, Høybuktmoen
+    country: NO
+    serves: Kirkenes and eastern Finnmark
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_the_Nordic_countries
+      - https://en.wikipedia.org/wiki/Kirkenes_Airport,_H%C3%B8ybuktmoen
+sites:
+  - name: Ving
+    url: https://www.ving.no/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Tour operator selling charter packages, city breaks and flights. Last-minute listings show total and per-person prices."
+    evidence:
+      - https://www.ving.no/restplasser
+      - https://www.ving.no/om-ving
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/18-noruega-estructura-sector-turistico-2026.pdf
+      - https://reisegarantifondet.no/medlemmer/
+    status: verified
+    last_verified: 2026-12-24
+  - name: FINN reise
+    url: https://www.finn.no/reise/
+    type: comparison
+    scope: local
+    rank: 2
+    notes: "Compares flights, hotels and packages from many suppliers. Booking happens on the supplier's site. Part of Vend."
+    evidence:
+      - https://www.finn.no/reise/restplasser
+      - https://www.finn.no/reise/flybilletter
+      - https://www.finn.no/reise/info/
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/18-noruega-estructura-sector-turistico-2026.pdf
+      - https://data.brreg.no/enhetsregisteret/api/enheter/933739384
+    status: verified
+    last_verified: 2026-12-24
+  - name: TUI
+    url: https://www.tui.no/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Tour operator selling charter packages and flights from many Norwegian airports. Offers show from-prices for two people."
+    evidence:
+      - https://www.tui.no/
+      - https://www.tui.no/tilbud/restplass/
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/18-noruega-estructura-sector-turistico-2026.pdf
+      - https://www.semrush.com/trending-websites/no/travel-and-tourism
+      - https://reisegarantifondet.no/medlemmer/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Apollo
+    url: https://www.apollo.no/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Tour operator selling charter, city and active packages and flights. Last-minute calendar shows prices by departure date."
+    evidence:
+      - https://www.apollo.no/restplasser
+      - https://www.apollo.no/om-apollo
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/18-noruega-estructura-sector-turistico-2026.pdf
+      - https://reisegarantifondet.no/medlemmer/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Ticket
+    url: https://www.ticket.no/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Travel agency selling packages from several operators, including Ving, TUI and Apollo, plus flights, hotels and cruises."
+    evidence:
+      - https://www.ticket.no/restplasser
+      - https://www.ticket.no/om-ticket
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/18-noruega-estructura-sector-turistico-2026.pdf
+      - https://reisegarantifondet.no/medlemmer/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Restplass.no
+    url: https://www.restplass.no/
+    type: comparison
+    scope: local
+    rank: 6
+    notes: "Searches packages, last-minute trips, flights and hotels from several sellers. Prices are per adult; booking happens elsewhere."
+    evidence:
+      - https://www.restplass.no/
+      - https://www.restplass.no/artikler/kontakt
+      - https://www.smartepenger.no/101-reise/556-restplasser
+      - https://data.brreg.no/enhetsregisteret/api/enheter/994818694
+    status: verified
+    last_verified: 2026-12-24
+  - name: Norwegian
+    url: https://www.norwegian.com/no/
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Norwegian airline selling flights and flight plus hotel. Home page shows one-way from-prices from Norwegian airports."
+    evidence:
+      - https://www.norwegian.com/no/
+      - https://www.semrush.com/trending-websites/no/travel-and-tourism
+      - https://data.brreg.no/enhetsregisteret/api/enheter/965920358
+      - https://reisegarantifondet.no/medlemmer/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Solfaktor
+    url: https://www.solfaktor.no/
+    type: package
+    scope: local
+    rank: 8
+    notes: "Online operator combining scheduled flights and hotels, with flexible trip length. Same group as Escape Travel and Ticket."
+    evidence:
+      - https://www.solfaktor.no/
+      - https://www.solfaktor.no/kundeservice/om-oss
+      - https://escape.no/om-escape-travel/
+      - https://www.smartepenger.no/101-reise/556-restplasser
+      - https://reisegarantifondet.no/medlemmer/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Escape Travel
+    url: https://escape.no/
+    type: package
+    scope: local
+    rank: 9
+    notes: "Operator of guided tours, river cruises, active and long-haul trips. Tour calendar shows from-prices and availability."
+    evidence:
+      - https://escape.no/reiser
+      - https://escape.no/om-escape-travel/
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/18-noruega-estructura-sector-turistico-2026.pdf
+      - https://reisegarantifondet.no/medlemmer/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Travelmarket
+    url: https://www.travelmarket.no/
+    type: comparison
+    scope: local
+    rank: 10
+    notes: "Danish-owned comparison of flights, packages, last-minute trips and hotels. Booking happens on the seller's site."
+    evidence:
+      - https://www.travelmarket.no/
+      - https://www.travelmarket.no/om-travelmarket.htm
+      - https://www.smartepenger.no/101-reise/556-restplasser
+    status: verified
+    last_verified: 2026-12-24
+  - name: Nazar
+    url: https://www.nazar.no/
+    type: package
+    scope: local
+    rank: 11
+    notes: "Operator of mainly all-inclusive packages, chiefly to Turkey. Last-minute list shows prices per adult."
+    evidence:
+      - https://www.nazar.no/restplasser
+      - https://reisegarantifondet.no/medlemmer/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Flyreiser.no
+    url: https://www.flyreiser.no/
+    type: comparison
+    scope: local
+    rank: 12
+    notes: "Flight price comparison across airlines and travel agencies. Booking happens on the seller's site. Sister site of Flygresor.se."
+    evidence:
+      - https://www.flyreiser.no/
+      - https://www.flyreiser.no/informasjon
+    status: verified
+    last_verified: 2026-12-24
+  - name: Reiseguiden
+    url: https://www.reiseguiden.no/
+    type: comparison
+    scope: local
+    rank: 13
+    notes: "Compares charter, last-minute, weekend and flight offers. Prices visible; current Norwegian company registration not confirmed."
+    evidence:
+      - https://www.reiseguiden.no/
+      - https://www.smartepenger.no/101-reise/556-restplasser
+    status: unverified
+    last_verified: 2026-12-24
+  - name: Mytrip
+    url: https://no.mytrip.com/
+    type: flights
+    scope: local
+    rank: 14
+    notes: "Online flight agency run by Marco Polo Travel AS. Test search failed, so no price was seen."
+    evidence:
+      - https://no.mytrip.com/
+    status: unverified
+    last_verified: 2026-12-24
