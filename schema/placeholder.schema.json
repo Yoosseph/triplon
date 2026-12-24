@@ -44,6 +44,16 @@
     },
     "multiline": { "description": "text only: show a larger box.", "type": "boolean" },
     "searchable": { "description": "select and multi_select only: let the user type to filter.", "type": "boolean" },
+    "labels": {
+      "description": "number_range only: names of the two fields, such as Fewest nights and Most nights (optional).",
+      "type": "object",
+      "required": ["min", "max"],
+      "additionalProperties": false,
+      "properties": {
+        "min": { "$ref": "common.schema.json#/$defs/line" },
+        "max": { "$ref": "common.schema.json#/$defs/line" }
+      }
+    },
     "options": {
       "description": "select and multi_select only.",
       "type": "array",
@@ -60,6 +70,10 @@
           },
           "label": {
             "description": "What the user sees, such as Svenska.",
+            "$ref": "common.schema.json#/$defs/line"
+          },
+          "help": {
+            "description": "Short explanation shown with this option.",
             "$ref": "common.schema.json#/$defs/line"
           },
           "prompt": {
@@ -166,7 +180,8 @@
           },
           "validation": { "propertyNames": { "enum": ["min", "max", "message"] } }
         }
-      }
+      },
+      "else": { "properties": { "labels": false } }
     },
     {
       "if": { "properties": { "input": { "const": "date_period" } } },

@@ -1,10 +1,21 @@
 import path from 'node:path'
 import type { Plugin } from 'vite'
+import type { Knowledge } from '../assembler/types.ts'
 import { loadKnowledge, PLACEHOLDERS, repoRoot, TEMPLATE } from './knowledge.ts'
 import { formatProblem, validateRepo } from './validate.ts'
 
 const ID = 'virtual:knowledge'
 const RESOLVED_ID = `\0${ID}`
+
+/** Evidence is for reviewers. Neither the form nor the prompt uses it. */
+function withoutEvidence(knowledge: Knowledge): Knowledge {
+  const strip = <T extends { evidence?: string[] }>(items: T[]) => items.map((item) => ({ ...item, evidence: undefined }))
+  return {
+    ...knowledge,
+    globalSites: strip(knowledge.globalSites),
+    countries: knowledge.countries.map((country) => ({ ...country, airports: strip(country.airports), sites: strip(country.sites) })),
+  }
+}
 
 /** Provides template/ and placeholders/ to the app as `virtual:knowledge`. A build fails if they are not valid. */
 export function knowledgePlugin(root: string = repoRoot): Plugin {
@@ -25,7 +36,7 @@ export function knowledgePlugin(root: string = repoRoot): Plugin {
         if (this.environment.mode === 'build') this.error(report)
         this.warn(report)
       }
-      return `export default ${JSON.stringify(loadKnowledge(root))}`
+      return `export default ${JSON.stringify(withoutEvidence(loadKnowledge(root)))}`
     },
     configureServer(server) {
       server.watcher.add(watched)

@@ -109,7 +109,7 @@ function checkSites(file: string, sites: Site[], today: string, report: Report):
   reportRepeats(sites.map((site) => site.name.toLowerCase()), (name) => report(file, `site name "${name}" is used more than once`))
   for (const site of sites) {
     checkLink(file, site.name, site.url, true, report)
-    for (const link of site.evidence) checkLink(file, `${site.name} evidence`, link, false, report)
+    for (const link of site.evidence ?? []) checkLink(file, `${site.name} evidence`, link, false, report)
     if (site.last_verified > today) report(file, `${site.name}: last_verified is in the future`)
   }
 }
@@ -148,7 +148,7 @@ function checkCountries(countries: Loaded<Country>[], globalSites: GlobalSite[],
     }
     reportRepeats(data.airports.map((airport) => airport.iata), (iata) => report(file, `airport ${iata} is listed more than once`))
     for (const airport of data.airports) {
-      for (const link of airport.evidence) checkLink(file, `${airport.iata} evidence`, link, false, report)
+      for (const link of airport.evidence ?? []) checkLink(file, `${airport.iata} evidence`, link, false, report)
     }
   }
 }

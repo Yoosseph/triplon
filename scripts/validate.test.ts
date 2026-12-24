@@ -50,6 +50,13 @@ test('bot_check is allowed in both kinds of file', () => {
   assert.deepEqual(validateRepo(writeRepo(knowledge), TODAY), [])
 })
 
+test('option help and number_range labels are allowed', () => {
+  const knowledge = testKnowledge()
+  knowledge.placeholders.language!.options![0]!.help = 'The most tested language.'
+  knowledge.placeholders.trip_length!.labels = { min: 'Fewest nights', max: 'Most nights (optional)' }
+  assert.deepEqual(validateRepo(writeRepo(knowledge), TODAY), [])
+})
+
 test('a new country file is picked up by the build without other changes', async () => {
   const norway = { ...testKnowledge().countries[0]!, country: 'Norway', code: 'NO', currency: 'EUR' }
   const root = writeRepo(testKnowledge(), {
@@ -59,7 +66,10 @@ test('a new country file is picked up by the build without other changes', async
   const buildApp = () =>
     build({ root, configFile: false, logLevel: 'silent', plugins: [knowledgePlugin(root)], build: { write: false, rollupOptions: { input: path.join(root, 'main.js') } } })
 
-  assert.match(JSON.stringify(await buildApp()), /Norway/)
+  const output = JSON.stringify(await buildApp())
+  assert.match(output, /Norway/)
+  assert.match(output, /local1\.example/)
+  assert.doesNotMatch(output, /evidence|example\.org\/source/)
 
   fs.appendFileSync(path.join(root, COUNTRIES, 'norway.yaml'), 'stars: 5\n')
   await assert.rejects(buildApp(), /norway\.yaml: .*stars/)
@@ -84,6 +94,8 @@ test('problems are reported', async (t) => {
     ['duplicate airport', (k) => { k.countries[0]!.airports.push(k.countries[0]!.airports[0]!) }, 'sweden.yaml', /airport CPH/],
     ['currency that is not offered', (k) => { k.countries[0]!.currency = 'NOK' }, 'sweden.yaml', /NOK is not an option/],
     ['served and unavailable', (k) => { k.globalSites[0] = globalSite(1, { countries_served: ['SE'], unavailable_in: ['SE'] }) }, '_global.yaml', /both served and unavailable/],
+    ['labels on another input', (k) => { k.placeholders.budget!.labels = { min: 'Low', max: 'High' } }, 'budget/_index.yaml', /labels cannot be used here/],
+    ['only one label', (k) => { k.placeholders.trip_length!.labels = { min: 'Low' } as never }, 'trip_length/_index.yaml', /labels .*max/],
     ['same order', (k) => { k.placeholders.dates!.order = 10 }, '_index.yaml', /order 10/],
     ['split group', (k) => { k.placeholders.extras!.group = 'money' }, 'extras/_index.yaml', /split up/],
     ['default that is not an option', (k) => { k.placeholders.language!.default = 'xx' }, 'language/_index.yaml', /default/],

@@ -34,6 +34,7 @@ export type Answers = Record<string, Answer | null | undefined>
 export interface Option {
   value: string
   label: string
+  help?: string
   prompt?: string
   file?: string
 }
@@ -49,6 +50,8 @@ export interface Placeholder {
   ask_when?: { placeholder: string; equals: string }
   multiline?: boolean
   searchable?: boolean
+  /** Names of the two number_range fields. */
+  labels?: { min: string; max: string }
   options?: Option[]
   options_from?: 'country_files'
   default?: Answer
@@ -63,7 +66,8 @@ export interface Airport {
   name: string
   country: string
   serves: string
-  evidence: string[]
+  /** Required in the files, but left out of what the browser gets. */
+  evidence?: string[]
 }
 
 export interface Site {
@@ -73,7 +77,8 @@ export interface Site {
   scope: 'local' | 'global'
   rank: number
   notes: string
-  evidence: string[]
+  /** Required in the files, but left out of what the browser gets. */
+  evidence?: string[]
   status: 'verified' | 'blocked' | 'unverified'
   /** Opened in a normal browser, but challenged or refused an automated request. */
   bot_check?: boolean
