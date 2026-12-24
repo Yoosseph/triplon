@@ -1,0 +1,256 @@
+country: Czechia
+code: CZ
+currency: CZK
+languages: [cs]
+
+# Prague is first and Vienna second, as the foreign airport sources name most. Czech regional airports follow by 2025 passengers.
+# The other foreign airports come last because no count of Czech users was found.
+airports:
+  - iata: PRG
+    name: Václav Havel Airport Prague
+    country: CZ
+    serves: Prague and all of Czechia, with the widest choice of routes
+    evidence:
+      - https://www.prg.aero/en/return-record-numbers-prague-airport-handles-close-178-million-passengers-2025
+      - https://www.novinky.cz/clanek/ekonomika-ostrava-brno-pardubice-regionalnim-letistim-pribyva-cestujicich-i-s-pomoci-dotaci-40504328
+  - iata: VIE
+    name: Vienna Airport
+    country: AT
+    serves: South Moravia, Zlín and Olomouc regions
+    evidence:
+      - https://ekonomickydenik.cz/proc-cesi-letaji-z-vidne-a-varsavy-prazske-letiste-ztezka-dotahuje-zahranicni-konkurenty/
+      - https://www.cestujlevne.com/letiste/viden
+      - https://www.ceskenoviny.cz/zpravy/2495222
+  - iata: BRQ
+    name: Brno-Tuřany Airport
+    country: CZ
+    serves: Brno and South Moravia
+    evidence: &regional
+      - https://www.novinky.cz/clanek/ekonomika-letiste-v-cesku-loni-pokorila-rekord-40563111
+      - https://www.cestujlevne.com/zajezdy
+  - {iata: OSR, name: Leoš Janáček Airport Ostrava, country: CZ, serves: Ostrava and northern Moravia, evidence: *regional}
+  - {iata: PED, name: Pardubice Airport, country: CZ, serves: Pardubice and eastern Bohemia, evidence: *regional}
+  - {iata: JCL, name: České Budějovice Airport, country: CZ, serves: České Budějovice and South Bohemia, evidence: *regional}
+  - {iata: KLV, name: Karlovy Vary Airport, country: CZ, serves: Karlovy Vary and western Bohemia, evidence: *regional}
+  - iata: KTW
+    name: Katowice Airport
+    country: PL
+    serves: Moravian-Silesian region, including Ostrava
+    evidence:
+      - https://www.cestujlevne.com/letiste/katovice
+      - https://www.novinky.cz/clanek/ekonomika-ostrava-brno-pardubice-regionalnim-letistim-pribyva-cestujicich-i-s-pomoci-dotaci-40504328
+      - https://forbes.cz/drahe-letenky-jako-novy-standard-proc-se-vyplati-letat-z-okolnich-zemi/
+  - iata: BTS
+    name: Bratislava Airport
+    country: SK
+    serves: Moravia
+    evidence: [https://www.denik.cz/cestovani/letiste-bratislava/]
+  - iata: MUC
+    name: Munich Airport
+    country: DE
+    serves: Prague and the area around it
+    evidence:
+      - https://www.ceskenoviny.cz/zpravy/2495222
+      - https://forbes.cz/drahe-letenky-jako-novy-standard-proc-se-vyplati-letat-z-okolnich-zemi/
+  - iata: NUE
+    name: Nuremberg Airport
+    country: DE
+    serves: Western Bohemia and Prague
+    evidence:
+      - https://www.cestujlevne.com/letiste/norimberk
+      - https://forbes.cz/drahe-letenky-jako-novy-standard-proc-se-vyplati-letat-z-okolnich-zemi/
+  - iata: DRS
+    name: Dresden Airport
+    country: DE
+    serves: Travellers from Czechia generally; the sources name no region
+    evidence:
+      - https://www.novinky.cz/clanek/ekonomika-ostrava-brno-pardubice-regionalnim-letistim-pribyva-cestujicich-i-s-pomoci-dotaci-40504328
+      - https://ekonomickydenik.cz/proc-cesi-letaji-z-vidne-a-varsavy-prazske-letiste-ztezka-dotahuje-zahranicni-konkurenty/
+
+sites:
+  - name: Invia.cz
+    url: https://www.invia.cz/
+    type: package
+    scope: local
+    rank: 1
+    notes: Agency selling packages from more than 120 tour operators. Lists show price per person; offer pages show group price.
+    evidence:
+      - https://www.invia.cz/dovolena/last-minute/
+      - https://www.invia.cz/obchodni-podminky/
+      - https://www.similarweb.com/top-websites/czech-republic/travel-and-tourism/
+      - https://nl.semrush.com/trending-websites/cz/travel-and-tourism
+      - https://www.ackcr.cz/clenove/?submit=1
+    status: verified
+    last_verified: 2026-12-24
+  - name: Fischer
+    url: https://www.fischer.cz/
+    type: package
+    scope: local
+    rank: 2
+    notes: Tour operator run by DERTOUR CZ. Lists show departure date, airport, nights and price per adult.
+    evidence:
+      - https://www.fischer.cz/egypt
+      - https://www.fischer.cz/
+      - https://www.seznamzpravy.cz/clanek/ekonomika-byznys-rozhovory-milion-lidi-na-dovolenych-za-20-miliard-nejvetsi-cestovka-hlasi-rekord-297214
+      - &mmr https://mmr.gov.cz/cs/ministerstvo/cestovni-ruch/seznam-cestovnich-kancelari/seznam-cestovnich-kancelari-(1)
+    status: verified
+    last_verified: 2026-12-24
+  - name: Blue Style
+    url: https://www.blue-style.cz/
+    type: package
+    scope: local
+    rank: 3
+    notes: Tour operator. Lists show starting prices with departure airport and board; hotel pages show the total price.
+    evidence:
+      - https://www.blue-style.cz/egypt/hurghada/
+      - https://www.blue-style.cz/egypt/hurghada/hotel-pickalbatros-dana-beach-resort/
+      - https://forbes.cz/jednickou-mezi-cestovkami-blue-style-loni-zvysila-trzby-o-vice-nez-ctvrtinu/
+      - *mmr
+    status: verified
+    last_verified: 2026-12-24
+  # Čedok publishes an ERGO insolvency certificate valid to 31 October 2027, but the ministry list, opened 2026-12-24, shows no document submitted.
+  - name: Čedok
+    url: https://www.cedok.cz/
+    type: package
+    scope: local
+    rank: 4
+    notes: Tour operator. Lists show price per person with dates and airport; offer pages show the total price.
+    evidence:
+      - https://www.cedok.cz/last-minute/egypt/
+      - https://www.cedok.cz/zakonne-pojisteni/
+      - https://forbes.cz/rekordni-rok-cedoku-pry-tady-trpime-ale-tak-to-neni-rika-jeho-sef/
+      - https://ahrefstop.com/websites/czech-republic/travel-and-transportation
+      - *mmr
+      - https://www.ackcr.cz/clenove/?submit=1
+    status: verified
+    last_verified: 2026-12-24
+  - name: EXIM tours
+    url: https://www.eximtours.cz/
+    type: package
+    scope: local
+    rank: 5
+    notes: Tour operator run by DERTOUR CZ, like Fischer. Last-minute lists show date, nights, airport and price per person.
+    evidence:
+      - https://www.eximtours.cz/last-minute
+      - https://www.eximtours.cz/
+      - https://www.seznamzpravy.cz/clanek/ekonomika-byznys-rozhovory-milion-lidi-na-dovolenych-za-20-miliard-nejvetsi-cestovka-hlasi-rekord-297214
+      - *mmr
+    status: verified
+    last_verified: 2026-12-24
+  - name: TUI Czechia
+    url: https://www.tui.cz/
+    type: package
+    scope: local
+    rank: 6
+    notes: Packages with flights from Czech airports, covered by TUI Poland's insolvency guarantee. Shows price per person and total.
+    evidence:
+      - https://www.tui.cz/dovolena/egypt/nabidky-last-minute
+      - https://www.tui.cz/o-tui-poland/pojisteni-proti-upadku
+      - https://www.mediaguru.cz/tui-rozviji-svuj-lokalni-marketingovy-tym-i-komunikaci
+    status: verified
+    last_verified: 2026-12-24
+  - name: Letuška.cz
+    url: https://www.letuska.cz/
+    type: flights
+    scope: local
+    rank: 7
+    notes: Flight seller run by ASIANA. Offer lists show prices in koruna by route, from Prague and Vienna.
+    evidence:
+      - https://www.letuska.cz/akce/letenky-do-usa-a-kanady-s177
+      - https://www.letuska.cz/vseobecne-obchodni-podminky
+      - https://ct24.ceskatelevize.cz/clanek/ekonomika/brnenska-firma-kiwi-com-ma-uspech-s-hledanim-nejlevnejsich-kombinaci-letu-utrzila-osm-miliard-99512
+      - *mmr
+    status: verified
+    last_verified: 2026-12-24
+  - name: Cestujlevne.com
+    url: https://www.cestujlevne.com/
+    type: comparison
+    scope: local
+    rank: 8
+    notes: Compares packages from operators including Čedok, Fischer and TUI. Also publishes flight deals. Prices are per person.
+    evidence:
+      - https://www.cestujlevne.com/zajezdy
+      - https://www.cestujlevne.com/obchodni-podminky
+      - https://www.cestujlevne.com/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Dovolena.cz (STUDENT AGENCY)
+    url: https://dovolena.cz/
+    type: package
+    scope: local
+    rank: 9
+    notes: Agency selling packages from more than 300 tour operators. Destination pages show starting prices in koruna.
+    evidence:
+      - https://dovolena.cz/last-minute-egypt
+      - https://dovolena.cz/
+      - https://dovolena.cz/pojisteni-proti-upadku
+      - *mmr
+    status: verified
+    last_verified: 2026-12-24
+  - name: Pelikan.cz
+    url: https://www.pelikan.cz/
+    type: flights
+    scope: local
+    rank: 10
+    notes: Flights and flight plus hotel stays from Prague, Vienna and Bratislava. Run by Slovak company pelicantravel.com.
+    evidence:
+      - https://www.pelikan.cz/cs
+      - https://www.pelikan.cz/cs/vseobecne-obchodni-podminky
+      - https://www.ceskenoviny.cz/zpravy/2495222
+    status: verified
+    last_verified: 2026-12-24
+  - name: Alexandria
+    url: https://www.alexandria.cz/
+    type: package
+    scope: local
+    rank: 11
+    notes: Tour operator selling beach packages. The home page shows dates, nights and prices per person.
+    evidence:
+      - https://www.alexandria.cz/
+      - https://www.ackcr.cz/clenove/?submit=1
+      - *mmr
+    status: verified
+    last_verified: 2026-12-24
+  - name: Zaletsi.cz
+    url: https://zaletsi.cz/
+    type: deals
+    scope: local
+    rank: 12
+    notes: Publishes dated flight and package deals, mostly from Prague, with prices in koruna. Also sells flights itself.
+    evidence:
+      - https://zaletsi.cz/
+      - https://zaletsi.cz/zajezdy/
+      - https://zaletsi.cz/kontakt/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Travelking
+    url: https://travelking.cz/
+    type: hotels
+    scope: local
+    rank: 13
+    notes: Hotel stays in Czechia, Slovakia, Hungary and elsewhere. Prices are per stay for two people.
+    evidence:
+      - https://travelking.cz/
+      - https://travelking.cz/contact
+    status: verified
+    last_verified: 2026-12-24
+  - name: Slevomat
+    url: https://www.slevomat.cz/
+    type: deals
+    scope: local
+    rank: 14
+    notes: Third most visited travel site in Czechia per Semrush, November 2026. Showed a human check, so prices were not seen.
+    evidence:
+      - https://www.slevomat.cz/
+      - https://nl.semrush.com/trending-websites/cz/travel-and-tourism
+    status: blocked
+    last_verified: 2026-12-24
+  - name: Zájezdy.cz
+    url: https://www.zajezdy.cz/
+    type: package
+    scope: local
+    rank: 15
+    notes: Holiday site. It showed a browser check, so offers and prices were not seen.
+    evidence: [https://www.zajezdy.cz/]
+    status: blocked
+    last_verified: 2026-12-24
