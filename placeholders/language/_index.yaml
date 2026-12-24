@@ -11,7 +11,7 @@ validation:
 sentence: "Write the answer in {{value}}."
 # ISO 639-1 codes (Library of Congress list). label is the language's own name and prompt its English name,
 # so search should match both. Names are from Unicode CLDR 48, or MediaWiki where CLDR has none.
-# For oj, mh and ng no own name could be confirmed, so the English name is used. Chinese is split by script. Left out: ae, cu and pi (ancient languages) and no (use nb or nn).
+# For kj, lu, oj, mh and ng no own name could be confirmed, so the English name is used. Chinese is split by script. Left out: ae, cu and pi (ancient languages) and no (use nb or nn).
 options:
   - {value: ab, label: Аԥсшәа, prompt: Abkhazian}
   - {value: aa, label: Qafár af, prompt: Afar}
@@ -98,7 +98,7 @@ options:
   - {value: kv, label: Коми, prompt: Komi}
   - {value: kg, label: Kongo, prompt: Kongo}
   - {value: ko, label: 한국어, prompt: Korean}
-  - {value: kj, label: Kwanyama, prompt: Kuanyama}
+  - {value: kj, label: Kuanyama, prompt: Kuanyama}
   - {value: ku, label: Kurdî, prompt: Kurdish}
   - {value: ky, label: Кыргызча, prompt: Kyrgyz}
   - {value: lo, label: ລາວ, prompt: Lao}
@@ -107,7 +107,7 @@ options:
   - {value: li, label: Limburgs, prompt: Limburgish}
   - {value: ln, label: Lingála, prompt: Lingala}
   - {value: lt, label: Lietuvių, prompt: Lithuanian}
-  - {value: lu, label: Tshiluba, prompt: Luba-Katanga}
+  - {value: lu, label: Luba-Katanga, prompt: Luba-Katanga}
   - {value: lb, label: Lëtzebuergesch, prompt: Luxembourgish}
   - {value: mk, label: Македонски, prompt: Macedonian}
   - {value: mg, label: Malagasy, prompt: Malagasy}
