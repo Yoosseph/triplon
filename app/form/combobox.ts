@@ -1,4 +1,5 @@
 import type { Option, Question } from '../../assembler/index.ts'
+import { product } from '../config.ts'
 import { el } from '../dom.ts'
 import type { Control } from './control.ts'
 import { normalize, search } from './search.ts'
@@ -7,7 +8,7 @@ import { normalize, search } from './search.ts'
  * A select the user can type in, following the ARIA combobox pattern with a list popup:
  * https://www.w3.org/WAI/ARIA/apg/patterns/combobox/
  */
-export function comboboxControl({ placeholder, options }: Question, id: string): Control {
+export function comboboxControl({ name, placeholder, options }: Question, id: string): Control {
   const input = el('input', {
     id,
     class: 'input combobox__input',
@@ -23,6 +24,9 @@ export function comboboxControl({ placeholder, options }: Question, id: string):
   })
   const list = el('ul', { id: `${id}-list`, class: 'combobox__list', role: 'listbox', 'aria-label': placeholder.question, hidden: true })
   const count = el('span', { class: 'visually-hidden', role: 'status' })
+
+  /** Shown when nothing matches. It stays after the input loses focus, so that its link can be reached. */
+  const missing = name === 'departure_country' ? missingCountry() : null
 
   let selected: Option | null = null
   let shown: Option[] = []
@@ -40,6 +44,7 @@ export function comboboxControl({ placeholder, options }: Question, id: string):
     list.hidden = shown.length === 0
     input.setAttribute('aria-expanded', String(isOpen()))
     count.textContent = shown.length === 0 ? 'No matches' : `${shown.length} ${shown.length === 1 ? 'match' : 'matches'}`
+    if (missing) missing.hidden = shown.length > 0
     activate(-1)
   }
 
@@ -120,7 +125,7 @@ export function comboboxControl({ placeholder, options }: Question, id: string):
   })
 
   return {
-    element: el('div', { class: 'combobox' }, input, list, count),
+    element: el('div', { class: 'combobox' }, input, list, count, ...(missing ? [missing] : [])),
     labelFor: id,
     read: () => selected?.value ?? null,
     write(answer) {
@@ -128,4 +133,9 @@ export function comboboxControl({ placeholder, options }: Question, id: string):
       showSelected()
     },
   }
+}
+
+function missingCountry(): HTMLElement {
+  const link = el('a', { href: product.contributing, target: '_blank', rel: 'noopener' }, 'See how to add it')
+  return el('p', { class: 'combobox__missing', hidden: true }, 'This country is not covered yet. ', link, '.')
 }
