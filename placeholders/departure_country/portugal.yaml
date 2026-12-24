@@ -1,0 +1,226 @@
+country: Portugal
+code: PT
+currency: EUR
+languages: [pt]
+airports:
+  - iata: LIS
+    name: Lisbon Humberto Delgado Airport
+    country: PT
+    serves: Lisbon metropolitan area
+    evidence:
+      - https://eco.sapo.pt/2026/04/14/aeroportos-do-porto-e-funchal-crescem-mais-que-lisboa-passageiros-franceses-caem-11-em-dois-meses/
+      - https://en.wikipedia.org/wiki/Lisbon_Airport
+  - iata: OPO
+    name: Porto Francisco Sá Carneiro Airport
+    country: PT
+    serves: Porto, Braga, Guimarães and northern Portugal
+    evidence:
+      - https://eco.sapo.pt/2026/04/14/aeroportos-do-porto-e-funchal-crescem-mais-que-lisboa-passageiros-franceses-caem-11-em-dois-meses/
+      - https://en.wikipedia.org/wiki/Porto_Airport
+  - iata: FAO
+    name: Faro Gago Coutinho Airport
+    country: PT
+    serves: Algarve
+    evidence:
+      - https://eco.sapo.pt/2026/04/14/aeroportos-do-porto-e-funchal-crescem-mais-que-lisboa-passageiros-franceses-caem-11-em-dois-meses/
+      - https://en.wikipedia.org/wiki/Faro_Airport
+  - iata: FNC
+    name: Madeira Cristiano Ronaldo Airport
+    country: PT
+    serves: Funchal and Madeira
+    evidence:
+      - https://eco.sapo.pt/2026/04/14/aeroportos-do-porto-e-funchal-crescem-mais-que-lisboa-passageiros-franceses-caem-11-em-dois-meses/
+      - https://en.wikipedia.org/wiki/Madeira_Airport
+  - iata: PDL
+    name: Ponta Delgada João Paulo II Airport
+    country: PT
+    serves: São Miguel, Azores
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Portugal
+      - https://en.wikipedia.org/wiki/Jo%C3%A3o_Paulo_II_Airport
+  - iata: TER
+    name: Lajes Airport
+    country: PT
+    serves: Terceira, Azores
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Portugal
+      - https://en.wikipedia.org/wiki/Lajes_Airport
+  - iata: HOR
+    name: Horta Airport
+    country: PT
+    serves: Faial, Azores
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Portugal
+      - https://en.wikipedia.org/wiki/Horta_Airport
+  - iata: PXO
+    name: Porto Santo Airport
+    country: PT
+    serves: Porto Santo, Madeira archipelago
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Portugal
+      - https://en.wikipedia.org/wiki/Porto_Santo_Airport
+  - iata: PIX
+    name: Pico Airport
+    country: PT
+    serves: Pico, Azores
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Portugal
+      - https://en.wikipedia.org/wiki/Pico_Airport
+sites:
+  - name: Agência Abreu
+    url: https://www.abreu.pt/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Travel agency and tour operator selling packages, flights and hotels. Lists from-prices per person in double rooms."
+    evidence:
+      - https://www.abreu.pt/
+      - https://www.abreu.pt/ferias_verao
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/21-portugal-estructura-sector-turistico-2026.pdf
+      - https://rnt.turismodeportugal.pt/RNT/RNAVT.aspx?nr=1702
+    status: verified
+    last_verified: 2026-12-24
+  - name: Top Atlântico
+    url: https://www.topatlantico.pt/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Travel agency owned by Wamos Portugal. Package results list inclusions and price per person in double rooms."
+    evidence:
+      - https://www.topatlantico.pt/
+      - https://www.topatlantico.pt/ferias-verao
+      - https://www.topatlantico.pt/info/quem-somos
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/21-portugal-estructura-sector-turistico-2026.pdf
+      - https://rnt.turismodeportugal.pt/RNT/RNAVT.aspx?nr=1833
+    status: verified
+    last_verified: 2026-12-24
+  - name: Logitravel
+    url: https://www.logitravel.pt/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Online agency selling flight and hotel packages, circuits, cruises and hotels. Offers show dates, board and from-prices."
+    evidence:
+      - https://www.logitravel.pt/
+      - https://www.logitravel.pt/promocoes/inverno/
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/21-portugal-estructura-sector-turistico-2026.pdf
+      - https://rnt.turismodeportugal.pt/RNT/RNAVT.aspx?nr=3507
+    status: verified
+    last_verified: 2026-12-24
+  - name: B travel
+    url: https://www.btravel.pt/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Ávoris agency network selling packages, circuits and hotels with from-prices. Spanish departure airports are also offered."
+    evidence:
+      - https://www.btravel.pt/
+      - https://www.btravel.pt/offers/ultima-hora
+      - https://www.btravel.pt/caraibas/viajes-gran-canaria
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/21-portugal-estructura-sector-turistico-2026.pdf
+      - https://rnt.turismodeportugal.pt/RNT/RNAVT.aspx?nr=2281
+    status: verified
+    last_verified: 2026-12-24
+  - name: Viagens El Corte Inglés
+    url: https://www.viagenselcorteingles.pt/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Travel agency selling packages, circuits, cruises and hotels. Offers show nights, inclusions and from-prices."
+    evidence:
+      - https://www.viagenselcorteingles.pt/
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/21-portugal-estructura-sector-turistico-2026.pdf
+      - https://portaldaqueixa.com/brands/hoteis-viagens-e-turismo/agencias-de-viagens
+      - https://rnt.turismodeportugal.pt/RNT/RNAVT.aspx?nr=2084
+    status: verified
+    last_verified: 2026-12-24
+  - name: Netviagens
+    url: https://www.netviagens.pt/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Online agency in the same group as Top Atlântico. Sells packages, flights and hotels with from-prices per person."
+    evidence:
+      - https://www.netviagens.pt/
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/21-portugal-estructura-sector-turistico-2026.pdf
+      - https://portaldaqueixa.com/brands/hoteis-viagens-e-turismo/agencias-de-viagens
+      - https://rnt.turismodeportugal.pt/RNT/RNAVT.aspx?nr=1819
+    status: verified
+    last_verified: 2026-12-24
+  - name: Travelwings
+    url: https://www.travelwings.pt/
+    type: package
+    scope: local
+    rank: 7
+    notes: "Online agency selling packages, circuits, flights and hotels. Offers show duration, from-price and included services."
+    evidence:
+      - https://www.travelwings.pt/
+      - https://www.travelwings.pt/pascoa
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/21-portugal-estructura-sector-turistico-2026.pdf
+      - https://rnt.turismodeportugal.pt/RNT/RNAVT.aspx?nr=2981
+    status: verified
+    last_verified: 2026-12-24
+  - name: Rickytravel
+    url: https://www.rickytravel.com/pt
+    type: package
+    scope: local
+    rank: 8
+    notes: "Online agency selling hotels, mainly in Portugal and Spain, plus packages from TUI, Solférias, Soltour and other operators."
+    evidence:
+      - https://www.rickytravel.com/pt
+      - https://viagens.rickytravel.com/
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/21-portugal-estructura-sector-turistico-2026.pdf
+      - https://portaldaqueixa.com/brands/rickytravel/about
+      - https://rnt.turismodeportugal.pt/RNT/RNAVT.aspx?nr=3194
+    status: verified
+    last_verified: 2026-12-24
+  - name: Pinto Lopes Viagens
+    url: https://www.pintolopesviagens.com/
+    type: package
+    scope: local
+    rank: 9
+    notes: "Tour operator selling its own cultural group tours with Portuguese-speaking guides. Listings show dates and prices."
+    evidence:
+      - https://www.pintolopesviagens.com/
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/21-portugal-estructura-sector-turistico-2026.pdf
+      - https://rnt.turismodeportugal.pt/RNT/RNAVT.aspx?nr=2070
+    status: verified
+    last_verified: 2026-12-24
+  - name: TAP Air Portugal
+    url: https://www.flytap.com/pt_pt/
+    type: flights
+    scope: local
+    rank: 10
+    notes: "Portuguese airline. Shows return fares by route and dates; optional services can cost extra."
+    evidence:
+      - https://www.flytap.com/pt_pt/
+      - https://www.semrush.com/trending-websites/pt/travel-and-tourism
+      - https://www.semrush.com/website/flytap.com/overview/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Bestravel
+    url: https://www.bestravel.pt/
+    type: package
+    scope: local
+    rank: 11
+    notes: "Franchise agency network of the Newtour group. Sells packages and hotels; featured offers show from-prices per adult."
+    evidence:
+      - https://www.bestravel.pt/
+      - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/21-portugal-estructura-sector-turistico-2026.pdf
+      - https://rnt.turismodeportugal.pt/RNT/RNAVT.aspx?nr=2577
+    status: verified
+    last_verified: 2026-12-24
+  - name: Odisseias
+    url: https://www.odisseias.com/
+    type: deals
+    scope: local
+    rank: 12
+    notes: "Sells discounted hotel stays, gift vouchers and experiences, mainly in Portugal. Part of Smartbox Group."
+    evidence:
+      - https://www.odisseias.com/
+      - https://www.odisseias.com/experiencias/hoteis-e-viagens
+      - https://www.odisseias.com/termos-condicoes
+      - https://www.semrush.com/trending-websites/pt/travel-and-tourism
+      - https://rnt.turismodeportugal.pt/RNT/RNAVT.aspx?nr=2780
+    status: verified
+    last_verified: 2026-12-24
