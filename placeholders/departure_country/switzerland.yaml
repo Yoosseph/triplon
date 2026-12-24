@@ -1,0 +1,207 @@
+country: Switzerland
+code: CH
+currency: CHF
+languages: [de, fr, it]
+airports:
+  - iata: ZRH
+    name: Zurich Airport
+    country: CH
+    serves: Zurich, Lucerne and much of German-speaking Switzerland
+    evidence:
+      - https://www.flughafen-zuerich.ch/en/business/airlines-and-handling/aviation-development/market
+      - https://www.swissinfo.ch/eng/tourism-trends/new-record-number-of-passengers-at-swiss-airports/91125066
+  - iata: GVA
+    name: Geneva Airport
+    country: CH
+    serves: Geneva, Vaud, Valais, Fribourg and Neuchâtel
+    evidence:
+      - https://www.gva.ch/content/dam/gva-aem/documents/airport/publications/010926_FinalReport_GenevaAirport_INFRAS_french.pdf
+      - https://milesopedia.fr/aeroports/geneve/
+      - https://en.wikipedia.org/wiki/Geneva_Airport
+      - https://www.swissinfo.ch/eng/tourism-trends/new-record-number-of-passengers-at-swiss-airports/91125066
+  - iata: BSL
+    name: EuroAirport Basel Mulhouse Freiburg
+    country: FR
+    serves: Basel and northwestern Switzerland
+    evidence:
+      - https://en.wikipedia.org/wiki/EuroAirport_Basel_Mulhouse_Freiburg
+      - https://netzwerk-suedbaden.de/?p=10965
+      - https://www.swissinfo.ch/eng/tourism-trends/new-record-number-of-passengers-at-swiss-airports/91125066
+  - iata: MXP
+    name: Milan Malpensa Airport
+    country: IT
+    serves: Ticino
+    evidence:
+      - https://www.tio.ch/ticino/attualita/1581681/aeroporti-voli-milano-malpensa-passeggeri
+      - https://www.kuoni.ch/
+  - iata: ACH
+    name: St. Gallen-Altenrhein Airport
+    country: CH
+    serves: St. Gallen, Thurgau and Appenzell, mainly seasonal holiday flights
+    evidence:
+      - https://aviation.direct/high-life-reisen-mit-umgekrempeltem-charterprogramm-ab-altenrhein
+      - https://en.wikipedia.org/wiki/St._Gallen%E2%80%93Altenrhein_Airport
+  - iata: BRN
+    name: Bern Airport
+    country: CH
+    serves: Bern region, mainly seasonal holiday flights
+    evidence:
+      - https://www.aerotelegraph.com/airlines/wie-helvetic-bern-zum-sommerflughafen-mit-einer-exklusivitaet-macht/543bkbb
+      - https://en.wikipedia.org/wiki/Bern_Airport
+  - iata: FDH
+    name: Friedrichshafen Airport
+    country: DE
+    serves: Eastern Switzerland near Lake Constance
+    evidence:
+      - https://aviation.direct/?p=91194
+      - https://www.itscoop.ch/
+sites:
+  - name: HolidayCheck
+    url: https://www.holidaycheck.ch/
+    type: comparison
+    scope: local
+    rank: 1
+    notes: "Compares package and hotel prices from several operators, with hotel reviews. Prices in CHF. Run by HolidayCheck AG, Bottighofen."
+    evidence:
+      - https://www.holidaycheck.ch/
+      - https://www.holidaycheck.ch/impressum
+      - https://ahrefstop.com/websites/holidaycheck.ch
+    status: verified
+    last_verified: 2026-12-24
+  - name: Hotelplan
+    url: https://www.hotelplan.ch/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Flight and hotel packages with dated per-person prices. In German and French. Owned by DERTOUR Suisse since 2025."
+    evidence:
+      - https://www.hotelplan.ch/ferien/suchen
+      - https://garantiefonds.ch/teilnehmer/teilnehmer-am-garantiefonds
+      - https://ahrefstop.com/websites/holidaycheck.ch
+      - https://www.srf.ch/news/wirtschaft/umbruch-auf-dem-reisemarkt-migros-verkauft-hotelplan-gruppe-an-dertour
+      - https://www.bluewin.ch/de/news/wirtschaft/dertour-suisse-kommt-bei-integration-von-hotelplan-voran-li.3234515
+    status: verified
+    last_verified: 2026-12-24
+  - name: TUI Suisse
+    url: https://www.tui.ch/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Packages from Zurich, Basel, Geneva and Bern. Homepage shows from-prices. In German and French. Part of TUI Group."
+    evidence:
+      - https://www.tui.ch/de/
+      - https://www.tui.ch/de/impressum/
+      - https://garantiefonds.ch/teilnehmer/teilnehmer-am-garantiefonds
+      - https://ahrefstop.com/websites/holidaycheck.ch
+      - https://www.srf.ch/news/wirtschaft/umbruch-auf-dem-reisemarkt-migros-verkauft-hotelplan-gruppe-an-dertour
+    status: verified
+    last_verified: 2026-12-24
+  - name: Migros Ferien
+    url: https://www.migros-ferien.ch/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Beach and city packages with from-prices per destination. Brand of DERTOUR Suisse; secured by Swiss guarantee fund."
+    evidence:
+      - https://www.migros-ferien.ch/last-minute/t-9
+      - https://www.migros-ferien.ch/impressum
+      - https://ahrefstop.com/websites/holidaycheck.ch
+    status: verified
+    last_verified: 2026-12-24
+  - name: ITS Coop Travel
+    url: https://www.itscoop.ch/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Beach packages and tours. Shows total for two adults and per-person price. No booking fees. Swiss guarantee fund participant."
+    evidence:
+      - https://www.itscoop.ch/
+      - https://garantiefonds.ch/teilnehmer/teilnehmer-am-garantiefonds
+    status: verified
+    last_verified: 2026-12-24
+  - name: easyJet holidays Switzerland
+    url: https://www.easyjet.com/ch-fr/vacances
+    type: package
+    scope: local
+    rank: 6
+    notes: "Flight and hotel packages; beach trips include transfers. Per-person or total prices. Insolvency insurance through Liberty Mutual."
+    evidence:
+      - https://www.easyjet.com/ch-fr/vacances/promos-vacances-a-maroc
+      - https://www.easyjet.com/ch-fr/vacances/vacances-a-moins-de-chf-400
+      - https://www.easyjet.com/ch-fr/vacances/informations/protection-de-l%27insolvabilite
+      - https://www.semrush.com/trending-websites/ch/travel-and-tourism
+    status: verified
+    last_verified: 2026-12-24
+  - name: Helvetic Tours
+    url: https://www.helvetictours.ch/
+    type: package
+    scope: local
+    rank: 7
+    notes: "Sun packages from Zurich, Basel and Geneva with per-person prices. Brand of DERTOUR Suisse."
+    evidence:
+      - https://www.helvetictours.ch/
+      - https://www.helvetictours.ch/impressum
+      - https://www.dertour-suisse.com/
+      - https://garantiefonds.ch/teilnehmer/teilnehmer-am-garantiefonds
+    status: verified
+    last_verified: 2026-12-24
+  - name: lastminute.ch
+    url: https://www.lastminute.ch/
+    type: comparison
+    scope: local
+    rank: 8
+    notes: "Compares packages from operators including TUI, Kuoni and ITS Coop. German and French. Operated by DERTOUR Suisse."
+    evidence:
+      - https://www.lastminute.ch/
+      - https://www.lastminute.ch/impressum
+      - https://garantiefonds.ch/teilnehmer/teilnehmer-am-garantiefonds
+    status: verified
+    last_verified: 2026-12-24
+  - name: Kuoni
+    url: https://www.kuoni.ch/
+    type: package
+    scope: local
+    rank: 9
+    notes: "Round trips and packages with from-prices. Pages in German, French and Italian; Ticino branches. Part of DERTOUR Group."
+    evidence:
+      - https://www.kuoni.ch/
+      - https://www.kuoni.ch/it
+      - https://garantiefonds.ch/teilnehmer/teilnehmer-am-garantiefonds
+      - https://www.srf.ch/news/wirtschaft/umbruch-auf-dem-reisemarkt-migros-verkauft-hotelplan-gruppe-an-dertour
+    status: verified
+    last_verified: 2026-12-24
+  - name: Holidayguru
+    url: https://www.holidayguru.ch/
+    type: deals
+    scope: local
+    rank: 10
+    notes: "Deal posts with from-prices per person and Swiss departures. Posts link to booking pages. Operator based in Vienna."
+    evidence:
+      - https://www.holidayguru.ch/
+      - https://www.holidayguru.ch/impressum/
+      - https://www.holidayguru.ch/ueber-uns/
+    status: verified
+    last_verified: 2026-12-24
+  - name: Twerenbold Reisen
+    url: https://www.twerenbold.ch/
+    type: package
+    scope: local
+    rank: 11
+    notes: "Guided coach tours from German-speaking Switzerland. Trip pages list prices, inclusions and fees."
+    evidence:
+      - https://www.twerenbold.ch/
+      - https://www.twerenbold.ch/reise/silvester-in-venedig-isvene
+      - https://garantiefonds.ch/teilnehmer/teilnehmer-am-garantiefonds
+    status: verified
+    last_verified: 2026-12-24
+  - name: Buchard Voyages
+    url: https://www.buchard.ch/
+    type: package
+    scope: local
+    rank: 12
+    notes: "Coach tours, some with flights, for French-speaking Switzerland. Offices in Valais, Fribourg, Vaud and Neuchâtel. In French."
+    evidence:
+      - https://www.buchard.ch/
+      - https://garantiefonds.ch/teilnehmer/teilnehmer-am-garantiefonds
+    status: verified
+    last_verified: 2026-12-24
