@@ -70,6 +70,13 @@ airports:
     evidence:
       - https://www.transportstyrelsen.se/globalassets/global/publikationer-och-rapporter/luftfart/flygtrafikstatistik-2025.pdf
       - https://en.wikipedia.org/wiki/Visby_Airport
+  - iata: KRN
+    name: Kiruna Airport
+    country: SE
+    serves: Kiruna and northernmost Swedish Lapland
+    evidence:
+      - https://www.transportstyrelsen.se/globalassets/global/publikationer-och-rapporter/luftfart/flygtrafikstatistik-2025.pdf
+      - https://en.wikipedia.org/wiki/Kiruna_Airport
   - iata: OSD
     name: Åre Östersund Airport
     country: SE
@@ -181,7 +188,6 @@ sites:
     evidence:
       - https://www.solresor.se/
       - https://www.solresor.se/info/villkor
-      - https://www.dagensps.se/ps-studio/charterresan-vagrar-do-har-ar-sveriges-basta-researrangor/
       - https://www.kammarkollegiet.se/engelska/start/all-services/travel-guarantees/sdg/search-travel-guarantees?query=Solresor
     status: verified
     last_verified: 2026-12-24
@@ -216,7 +222,7 @@ sites:
     type: package
     scope: local
     rank: 11
-    notes: "All-inclusive package operator owned by TUI Group, mainly Turkey, Rhodes and Cyprus. Shows prices per adult."
+    notes: "Package operator owned by TUI Group, mostly all-inclusive, including Turkey and the Canary Islands. Shows prices per adult."
     evidence:
       - https://www.nazar.se/sista-minuten
       - https://www.nazar.se/om-nazar/om-oss
