@@ -65,13 +65,6 @@ airports:
     evidence:
       - https://www.vrt.be/vrtnws/nl/2026/08/10/vliegtuigtickets-boeken-betaalbaar/
       - https://www.dhnet.be/conso/vacances/2022/06/24/aeroport-de-charleroi-vs-lille-dusseldorf-luxembourg-ou-eindhoven-est-il-interessant-de-voler-depuis-un-aeroport-frontalier-comparatif-OWC6N7T23JHP7NDNASYW3SSIAE/
-  - iata: LGG
-    name: Liège Airport
-    country: BE
-    serves: Liège area; few passenger flights
-    evidence:
-      - https://www.dhnet.be/dernieres-depeches/2026/02/07/un-record-de-passagers-dans-les-aeroports-belges-en-2025-LRJT7QVNUZHPHNS7HXP5YYCHNA/
-      - https://en.wikipedia.org/wiki/Li%C3%A8ge_Airport
 sites:
   - name: TUI
     url: https://www.tui.be/
