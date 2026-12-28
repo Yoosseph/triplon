@@ -178,6 +178,27 @@ airports:
     evidence:
       - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Spain
       - https://en.wikipedia.org/wiki/Santander_Airport
+  - iata: RMU
+    name: Región de Murcia International Airport
+    country: ES
+    serves: Murcia and the Region of Murcia
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Spain
+      - https://en.wikipedia.org/wiki/Regi%C3%B3n_de_Murcia_International_Airport
+  - iata: XRY
+    name: Jerez Airport
+    country: ES
+    serves: Jerez de la Frontera, Cádiz and western Andalusia
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Spain
+      - https://en.wikipedia.org/wiki/Jerez_Airport
+  - iata: LEI
+    name: Almería Airport
+    country: ES
+    serves: Almería and eastern Andalusia
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Spain
+      - https://en.wikipedia.org/wiki/Almer%C3%ADa_Airport
   - iata: ZAZ
     name: Zaragoza Airport
     country: ES
@@ -206,10 +227,11 @@ sites:
     type: package
     scope: local
     rank: 2
-    notes: "Online agency selling flight and hotel packages, cruises, tours and hotels. Listings show from-prices, dates and departure airport."
+    notes: "Online agency for packages, cruises, tours and hotels. Same group as Viajes El Corte Inglés. Shows from-prices."
     evidence:
       - https://www.logitravel.com/viajes/europa/espana/tenerife/vuelo-hotel/
       - https://www.logitravel.com/legal/aviso-legal/
+      - https://www.democrata.es/economia/la-cnmc-valida-10-operaciones-en-octubre-y-el-corte-ingles-se-queda-con-todo-el-capital-de-su-filial-de-viajes/
       - https://ranking-empresas.eleconomista.es/sector-7911.html
       - https://es.semrush.com/website/logitravel.com/overview/
     status: verified
