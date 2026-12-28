@@ -85,9 +85,9 @@ sites:
     type: package
     scope: local
     rank: 3
-    notes: Flight and hotel packages from 16 Romanian airports. Offer lists show dates, flight times and total price in euros.
+    notes: Flight and hotel packages from 16 Romanian airports. Lists show per-adult prices in euros; offer pages show the total.
     evidence:
-      - https://www.dertour.ro/vacante-cu-zbor-charter
+      - https://www.dertour.ro/turcia/antalya
       - https://www.dertour.ro/licente-si-documente-juridice
       - https://se.situr.gov.ro/OpenData/OpenDataList?type=listaAgentii
       - https://termene.ro/articole/topul-agentiilor-de-turism-si-tur-operatorilor
