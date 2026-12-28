@@ -201,7 +201,7 @@ sites:
     type: package
     scope: local
     rank: 2
-    notes: "Tour operator selling clubs, stays and tours with flights. From-prices exclude booking fees. Sold by Karavel, like Promovacances."
+    notes: "Tour operator selling clubs, stays and tours with flights. From-prices exclude fuel surcharges and booking fees. Sold by Karavel."
     evidence:
       - https://www.fram.fr/
       - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/07-francia-estructura-sector-turistico-2026.pdf
@@ -214,7 +214,7 @@ sites:
     type: package
     scope: local
     rank: 3
-    notes: "Online agency for packages, tours and cruises, departing Paris and regional cities. From-prices exclude booking fees. Sold by Karavel."
+    notes: "Online agency for packages, tours and cruises from regional cities. From-prices exclude fuel surcharges and booking fees. Sold by Karavel."
     evidence:
       - https://www.promovacances.com/
       - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/07-francia-estructura-sector-turistico-2026.pdf
@@ -279,7 +279,7 @@ sites:
     type: package
     scope: local
     rank: 8
-    notes: "Online operator of sun and ski packages. Shows prices per person for dated departures and states no fuel surcharge."
+    notes: "Online operator of sun and ski packages. Dated per-person prices; a €15 booking fee applies per booking."
     evidence:
       - https://www.sunweb.fr/
       - https://www.sunweb.fr/vacances/last-minute
