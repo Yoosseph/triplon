@@ -122,7 +122,7 @@ sites:
     type: package
     scope: local
     rank: 7
-    notes: Travel agency selling packages from close to 60 tour operators. Offers show price per person and departure city.
+    notes: Travel agency selling packages from close to 60 tour operators. List prices per person may differ from offer totals.
     evidence:
       - https://www.travelplanet.pl/wakacje/super-last-minute/
       - https://pit.org.pl/czlonkowie/page/11/
@@ -171,10 +171,11 @@ sites:
     type: flights
     scope: local
     rank: 11
-    notes: Flight search and deals from Polish cities. Flight and hotel deals show price per person and total for two.
+    notes: Flight and flight-plus-hotel deals from Polish cities, booked through eSky. Shows price per person and total for two.
     evidence:
       - https://www.tanie-loty.com.pl/
       - https://www.tanie-loty.com.pl/okazje/lot-hotel/last-minute
+      - https://www.tanie-loty.com.pl/o-nas/kontakt
     status: verified
     bot_check: true
     last_verified: 2026-12-24
@@ -222,7 +223,7 @@ sites:
     notes: Polish tour operator. The site showed a security check in the browser, so prices were not seen.
     evidence:
       - https://www.nekera.pl/
-      - https://pit.org.pl/czlonkowie/page/2/
+      - https://www.bankier.pl/wiadomosc/Enter-Air-wiekszosciowym-udzialowcem-biura-podrozy-Nekera-9161633.html
     status: blocked
     last_verified: 2026-12-24
   - name: Anex Poland
