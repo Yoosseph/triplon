@@ -50,12 +50,12 @@ airports:
     evidence:
       - https://en.wikipedia.org/wiki/Bornholm_Airport
   - iata: KRP
-    name: Midtjyllands Airport, Karup
+    name: Midtjylland Karup Airport
     country: DK
     serves: Central and western Jutland
     evidence:
       - https://en.wikipedia.org/wiki/Midtjyllands_Airport
-      - https://karup-lufthavn.dk/
+      - https://krp.dk/
   - iata: SGD
     name: Sønderborg Airport
     country: DK
@@ -201,13 +201,13 @@ sites:
     status: verified
     last_verified: 2026-12-24
   - name: FDM Travel
-    url: https://fdmtravel.dk/
+    url: https://www.fdm-travel.dk/
     type: package
     scope: local
     rank: 12
     notes: "Travel agency specialising in self-drive holidays and road trips. Listings show from-prices, length and distance."
     evidence:
-      - https://fdmtravel.dk/
+      - https://www.fdm-travel.dk/
       - https://www.rejsegarantifonden.dk/medlem?s=FDM
     status: verified
     last_verified: 2026-12-24
