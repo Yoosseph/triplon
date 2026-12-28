@@ -135,7 +135,6 @@ sites:
     notes: "Compares flights, hotels and packages from many suppliers. Booking happens on the supplier's site. Part of Vend."
     evidence:
       - https://www.finn.no/reise/restplasser
-      - https://www.finn.no/reise/flybilletter
       - https://www.finn.no/reise/info/
       - https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/18-noruega-estructura-sector-turistico-2026.pdf
       - https://data.brreg.no/enhetsregisteret/api/enheter/933739384
