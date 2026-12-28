@@ -130,6 +130,13 @@ airports:
     evidence:
       - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Germany
       - https://en.wikipedia.org/wiki/Dresden_Airport
+  - iata: PAD
+    name: Paderborn Lippstadt Airport
+    country: DE
+    serves: Paderborn, Bielefeld and eastern Westphalia
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Germany
+      - https://en.wikipedia.org/wiki/Paderborn_Lippstadt_Airport
   - iata: SZG
     name: Salzburg Airport
     country: AT
@@ -188,7 +195,7 @@ sites:
     type: package
     scope: local
     rank: 3
-    notes: Agency for packages from more than 80 providers. Main prices are totals for two adults, usually including flights.
+    notes: Agency for packages from over 80 providers. Prices are totals for two adults and may deduct cashback.
     evidence:
       - https://www.ab-in-den-urlaub.de/
       - https://www.ab-in-den-urlaub.de/impressum
@@ -266,7 +273,7 @@ sites:
     notes: German leisure airline. Fares are per person and leg, including taxes when a return trip is booked.
     evidence:
       - https://www.condor.com/de/
-      - https://www.condor.com/de/fluege/spanien/palma-de-mallorca/
+      - https://www.condor.com/de/fluege/spanien/mallorca/
       - https://www.semrush.com/website/condor.com/overview/
     status: verified
     last_verified: 2026-12-24
@@ -289,7 +296,7 @@ sites:
     type: hotels
     scope: local
     rank: 11
-    notes: Holiday apartments and houses from private hosts. Shows totals for the whole stay. No flights.
+    notes: Holiday homes from private hosts, plus hotels. Shows totals for the whole stay. No flights.
     evidence:
       - https://www.traum-ferienwohnungen.de/
       - https://www.traum-ferienwohnungen.de/europa/deutschland/ostsee/
