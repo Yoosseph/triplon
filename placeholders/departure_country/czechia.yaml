@@ -89,7 +89,7 @@ sites:
     rank: 2
     notes: Tour operator run by DERTOUR CZ. Lists show departure date, airport, nights and price per adult.
     evidence:
-      - https://www.fischer.cz/egypt
+      - https://www.fischer.cz/last-minute
       - https://www.fischer.cz/
       - https://www.seznamzpravy.cz/clanek/ekonomika-byznys-rozhovory-milion-lidi-na-dovolenych-za-20-miliard-nejvetsi-cestovka-hlasi-rekord-297214
       - &mmr https://mmr.gov.cz/cs/ministerstvo/cestovni-ruch/seznam-cestovnich-kancelari/seznam-cestovnich-kancelari-(1)
@@ -204,7 +204,7 @@ sites:
     type: package
     scope: local
     rank: 11
-    notes: Tour operator selling beach packages. The home page shows dates, nights and prices per person.
+    notes: Tour operator selling beach packages. The home page shows starting prices in koruna.
     evidence:
       - https://www.alexandria.cz/
       - https://www.ackcr.cz/clenove/?submit=1
