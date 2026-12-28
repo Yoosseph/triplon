@@ -153,6 +153,7 @@ sites:
       - https://www.gtp.gr/directory/manessistravel
       - https://www.similarweb.com/website/manessistravel.gr/
       - https://www.protothema.gr/economy/article/1931415/prostima-32-ekat-euro-apo-tin-epitropi-adagonismou-se-11-taxidiotika-praktoreia-gia-kartel-stis-sholikes-ekdromes/AMP/
+      - https://www.epant.gr/enimerosi/deltia-typou/item/3702-apofasi-epi-tis-aftepaggeltis-erevnas-stin-agora-sxolikon-ekdromon-prostima-3-179-564-69.html
     status: verified
     last_verified: 2026-12-24
   - name: Grecos Travel
@@ -258,23 +259,11 @@ sites:
       - https://www.similarweb.com/website/gr.mytrip.com/
     status: unverified
     last_verified: 2026-12-24
-  - name: Zorpidis Travel
-    url: https://www.zorpidis.gr/
-    type: package
-    scope: local
-    rank: 13
-    notes: "Thessaloniki tour operator with air and coach trips. The site listed no available packages or prices when checked."
-    evidence:
-      - https://www.zorpidis.gr/
-      - https://www.zorpidis.gr/el/Article/C88BA25E.aspx
-      - https://www.similarweb.com/website/zorpidis.gr/
-    status: unverified
-    last_verified: 2026-12-24
   - name: Pyramis Travel
     url: https://www.pyramistravel.gr/
     type: package
     scope: local
-    rank: 14
+    rank: 13
     notes: "A security check blocked access, so products and prices could not be checked."
     evidence:
       - https://www.similarweb.com/website/pyramistravel.gr/
