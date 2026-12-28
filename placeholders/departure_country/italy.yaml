@@ -166,6 +166,13 @@ airports:
     evidence:
       - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Italy
       - https://en.wikipedia.org/wiki/List_of_airports_in_Italy
+  - iata: TPS
+    name: Trapani-Birgi Airport
+    country: IT
+    serves: Trapani and western Sicily
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Italy
+      - https://en.wikipedia.org/wiki/Trapani%E2%80%93Birgi_Airport
   - iata: PSR
     name: Abruzzo Airport
     country: IT
@@ -173,6 +180,13 @@ airports:
     evidence:
       - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Italy
       - https://en.wikipedia.org/wiki/List_of_airports_in_Italy
+  - iata: REG
+    name: Reggio Calabria Airport
+    country: IT
+    serves: Reggio Calabria and southern Calabria
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Italy
+      - https://en.wikipedia.org/wiki/Reggio_Calabria_Airport
   - iata: AOI
     name: Ancona Airport
     country: IT
@@ -263,10 +277,24 @@ sites:
     type: package
     scope: local
     rank: 6
-    notes: "Small-group tours led by a coordinator. Shows from-prices; flights to and from Italy are not included."
+    notes: "Small-group tours led by a coordinator. Shows from-prices; flights to and from Italy and a shared group kitty are extra."
     evidence:
       - https://www.weroad.it/
       - https://www.weroad.it/legal/pacchetto-turistico-condizioni-generali-weroad
+      - https://yougov.com/it-it/articoli/54442-viaggi-di-gruppo-in-italia-un-mercato-in-crescita
+    status: verified
+    last_verified: 2026-12-24
+  - name: SiVola
+    url: https://www.sivola.it/
+    type: package
+    scope: local
+    rank: 7
+    notes: "Coordinator-led group trips, mainly for ages 18 to 40. Dated from-prices include flights, with no shared group kitty."
+    evidence:
+      - https://www.sivola.it/
+      - https://www.sivola.it/viaggi/tokyo-safari
+      - https://www.sivola.it/docs/condizioni-generali-di-vendita-pacchetti-turistici
+      - https://www.qualitytravel.it/sivola-archivia-il-2025-con-69-milioni-di-ricavi-e-408-di-crescita/189395
       - https://yougov.com/it-it/articoli/54442-viaggi-di-gruppo-in-italia-un-mercato-in-crescita
     status: verified
     last_verified: 2026-12-24
@@ -274,7 +302,7 @@ sites:
     url: https://www.alpitour.it/
     type: package
     scope: local
-    rank: 7
+    rank: 8
     notes: "Tour operator selling flight and hotel packages and resort stays. Online booking was under maintenance when checked."
     evidence:
       - https://www.alpitour.it/
@@ -290,7 +318,7 @@ sites:
     url: https://www.edenviaggi.it/
     type: package
     scope: local
-    rank: 8
+    rank: 9
     notes: "Alpitour group tour operator selling flight and hotel packages. Online booking was under maintenance when checked."
     evidence:
       - https://www.edenviaggi.it/
