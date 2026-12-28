@@ -4,7 +4,7 @@ sites:
     type: hotels
     scope: global
     rank: 1
-    notes: "Hotels and apartments; also sells flights and car hire. Residents of Turkey cannot book stays inside Turkey."
+    notes: "Hotels and apartments; also sells flights and car hire."
     countries_served: all
     unavailable_in: [RU, BY]
     evidence:
@@ -139,7 +139,7 @@ sites:
     type: package
     scope: global
     rank: 5
-    notes: "Flight and hotel packages, flights and hotels. Polish tour operator. The Turkish site shows no packages."
+    notes: "Flight and hotel packages, flights and hotels. Polish tour operator."
     countries_served: [SE, FI, GB, FR, ES, NL, AT, IE, PT, PL, CZ, RO, HU, GR, LV, LT, SK, SI, HR, BG, RS, BA, MD, CY, TR]
     local_domains:
       SE: https://www.esky.se/
@@ -218,7 +218,7 @@ sites:
     type: comparison
     scope: global
     rank: 7
-    notes: "Compares flights, with taxes and fees included for one adult. Limited results on routes from Russia and Belarus."
+    notes: "Compares flights, with taxes and fees included for one adult."
     countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, BE, CH, AT, IE, PT, PL, CZ, RO, HU, GR, IS, LU, EE, LV, LT, SK, SI, HR, BG, RS, BA, ME, MK, AL, MD, UA, CY, MT, TR, GE, AM, AZ, BY, RU, AD, LI, SM]
     evidence:
       - https://www.google.com/travel/flights?hl=en
