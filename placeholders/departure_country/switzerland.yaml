@@ -61,7 +61,7 @@ sites:
     type: comparison
     scope: local
     rank: 1
-    notes: "Compares package and hotel prices from several operators, with hotel reviews. Prices in CHF. Run by HolidayCheck AG, Bottighofen."
+    notes: "Compares packages and hotels from many operators, with reviews. Prices in CHF; some offers charge in EUR."
     evidence:
       - https://www.holidaycheck.ch/
       - https://www.holidaycheck.ch/impressum
@@ -177,7 +177,7 @@ sites:
     type: deals
     scope: local
     rank: 10
-    notes: "Deal posts with from-prices per person and Swiss departures. Posts link to booking pages. Operator based in Vienna."
+    notes: "Deal posts with from-prices per person and Swiss departures. Links to booking pages. German company with Vienna branch."
     evidence:
       - https://www.holidayguru.ch/
       - https://www.holidayguru.ch/impressum/
