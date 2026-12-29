@@ -1,0 +1,185 @@
+country: South Korea
+code: KR
+currency: KRW
+languages: [ko]
+airports:
+  - iata: ICN
+    name: Incheon International Airport
+    country: KR
+    serves: Seoul, Incheon and international flights for the capital area
+    evidence:
+      - https://www.airport.kr/sites/ap_en/index.do
+      - https://en.wikipedia.org/wiki/List_of_airports_in_South_Korea
+  - iata: GMP
+    name: Gimpo International Airport
+    country: KR
+    serves: Seoul domestic and short-haul regional flights
+    evidence:
+      - https://www.airport.co.kr/gimpoeng/index.do
+      - https://en.wikipedia.org/wiki/List_of_airports_in_South_Korea
+  - iata: CJU
+    name: Jeju International Airport
+    country: KR
+    serves: Jeju Island
+    evidence:
+      - https://www.airport.co.kr/jejueng/index.do
+      - https://en.wikipedia.org/wiki/List_of_airports_in_South_Korea
+  - iata: PUS
+    name: Gimhae International Airport
+    country: KR
+    serves: Busan and South Gyeongsang
+    evidence:
+      - https://www.airport.co.kr/gimhaeeng/index.do
+      - https://en.wikipedia.org/wiki/List_of_airports_in_South_Korea
+  - iata: TAE
+    name: Daegu International Airport
+    country: KR
+    serves: Daegu and North Gyeongsang
+    evidence:
+      - https://www.airport.co.kr/daegueng/index.do
+      - https://en.wikipedia.org/wiki/List_of_airports_in_South_Korea
+  - iata: CJJ
+    name: Cheongju International Airport
+    country: KR
+    serves: Cheongju and North Chungcheong
+    evidence:
+      - https://www.airport.co.kr/cheongjueng/index.do
+      - https://en.wikipedia.org/wiki/List_of_airports_in_South_Korea
+  - iata: RSU
+    name: Yeosu Airport
+    country: KR
+    serves: Yeosu, Suncheon and eastern South Jeolla
+    evidence:
+      - https://www.airport.co.kr/yeosueng/index.do
+      - https://en.wikipedia.org/wiki/List_of_airports_in_South_Korea
+  - iata: KWJ
+    name: Gwangju Airport
+    country: KR
+    serves: Gwangju and South Jeolla
+    evidence:
+      - https://www.airport.co.kr/gwangjueng/index.do
+      - https://en.wikipedia.org/wiki/List_of_airports_in_South_Korea
+  - iata: USN
+    name: Ulsan Airport
+    country: KR
+    serves: Ulsan
+    evidence:
+      - https://www.airport.co.kr/ulsaneng/index.do
+      - https://en.wikipedia.org/wiki/List_of_airports_in_South_Korea
+  - iata: MWX
+    name: Muan International Airport
+    country: KR
+    serves: Muan, Mokpo and South Jeolla
+    evidence:
+      - https://www.airport.co.kr/muaneng/index.do
+      - https://en.wikipedia.org/wiki/List_of_airports_in_South_Korea
+sites:
+  - name: HanaTour
+    url: https://www.hanatour.com/v2/home
+    type: package
+    scope: local
+    rank: 1
+    notes: "Major South Korean travel agency selling international and domestic packages, flights, hotels and tours in KRW."
+    evidence:
+      - https://www.hanatour.com/v2/home
+      - https://www.hanatour.com/trp/pkg/CHPC0PKG0200M200?pkgCd=HHP100270331KEA
+    status: verified
+    last_verified: 2026-12-29
+  - name: ModeTour
+    url: https://www.modetour.com/
+    type: package
+    scope: local
+    rank: 2
+    notes: "South Korean tour operator selling international package tours, airtels, flights and hotels in KRW."
+    evidence:
+      - https://www.modetour.com/
+      - https://www.modetour.com/package/113256939
+    status: verified
+    last_verified: 2026-12-29
+  - name: NOL
+    url: https://nol.yanolja.com/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Unified Yanolja and Interpark platform for domestic and overseas stays, flights, packages and tickets in KRW."
+    evidence:
+      - https://nol.yanolja.com/
+      - https://nol.yanolja.com/stay/domestic/3013410
+    status: verified
+    last_verified: 2026-12-29
+  - name: Yeogi Eottae
+    url: https://www.yeogi.com/
+    type: hotels
+    scope: local
+    rank: 4
+    notes: "South Korean accommodation and travel booking platform selling hotels, pensions, flights and packages in KRW."
+    evidence:
+      - https://www.yeogi.com/
+      - https://www.yeogi.com/domestic-accommodations/48951
+    status: verified
+    last_verified: 2026-12-29
+  - name: MyRealTrip
+    url: https://www.myrealtrip.com/
+    type: package
+    scope: local
+    rank: 5
+    notes: "South Korean online travel agency selling flights, stays, packages, guided tours and tickets in KRW."
+    evidence:
+      - https://www.myrealtrip.com/
+      - https://experiences.myrealtrip.com/products/3804187
+    status: verified
+    last_verified: 2026-12-29
+  - name: Yellow Balloon Tour
+    url: https://www.ybtour.co.kr/
+    type: package
+    scope: local
+    rank: 6
+    notes: "South Korean direct-sales travel agency selling overseas and domestic packages, flights and hotels in KRW."
+    evidence:
+      - https://www.ybtour.co.kr/
+      - https://travel.ybtour.co.kr/pkg/detail?menu=PKG&dspSid=AAED000&goodsCd=JKP1668
+    status: verified
+    last_verified: 2026-12-29
+  - name: Very Good Tour
+    url: https://www.verygoodtour.com/
+    type: package
+    scope: local
+    rank: 7
+    notes: "South Korean tour operator selling international package tours, airtels, flights and hotels in KRW."
+    evidence:
+      - https://www.verygoodtour.com/
+      - https://www.verygoodtour.com/Product/PackageDetail?procode=APP0518-270116KE
+    status: verified
+    last_verified: 2026-12-29
+  - name: Korean Air
+    url: https://www.koreanair.com/
+    type: flights
+    scope: local
+    rank: 8
+    notes: "South Korea's flag carrier, integrated with Asiana Airlines, showing international and domestic fares in KRW."
+    evidence:
+      - https://www.koreanair.com/
+      - https://www.koreanair.com/flights/ko-kr/flights-to-japan
+    status: verified
+    last_verified: 2026-12-29
+  - name: Lotte Tour
+    url: https://www.lottetour.com/welcome
+    type: package
+    scope: local
+    rank: 9
+    notes: "South Korean tour operator selling package tours, cruises, domestic travel and flights in KRW."
+    evidence:
+      - https://www.lottetour.com/welcome
+      - https://www.lottetour.com/evtList/826/856/1038/1446?godId=67092
+    status: verified
+    last_verified: 2026-12-29
+  - name: Jeju Air
+    url: https://www.jejuair.net/ko/main/base/index.do
+    type: flights
+    scope: local
+    rank: 10
+    notes: "South Korean low-cost airline operating domestic and regional international routes with fares shown in KRW."
+    evidence:
+      - https://www.jejuair.net/ko/main/base/index.do
+    status: verified
+    last_verified: 2026-12-29
