@@ -1,0 +1,160 @@
+country: United States
+code: US
+currency: USD
+languages: [en]
+airports:
+  - iata: ATL
+    name: Hartsfield-Jackson Atlanta International Airport
+    country: US
+    serves: Atlanta and Georgia
+    evidence: &faa
+      - https://www.faa.gov/airports/planning_capacity/passenger_allcargo_stats/passenger
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_the_United_States
+  - {iata: DFW, name: Dallas/Fort Worth International Airport, country: US, serves: "Dallas, Fort Worth and North Texas", evidence: *faa}
+  - {iata: ORD, name: O'Hare International Airport, country: US, serves: Chicago and northern Illinois, evidence: *faa}
+  - {iata: DEN, name: Denver International Airport, country: US, serves: Denver and Colorado, evidence: *faa}
+  - {iata: LAX, name: Los Angeles International Airport, country: US, serves: Greater Los Angeles and Southern California, evidence: *faa}
+  - {iata: JFK, name: John F. Kennedy International Airport, country: US, serves: New York City metropolitan area, evidence: *faa}
+  - {iata: MCO, name: Orlando International Airport, country: US, serves: Orlando and central Florida, evidence: *faa}
+  - {iata: LAS, name: Harry Reid International Airport, country: US, serves: Las Vegas and southern Nevada, evidence: *faa}
+  - {iata: MIA, name: Miami International Airport, country: US, serves: Miami and South Florida, evidence: *faa}
+  - {iata: SFO, name: San Francisco International Airport, country: US, serves: San Francisco Bay Area, evidence: *faa}
+  - {iata: CLT, name: Charlotte Douglas International Airport, country: US, serves: Charlotte and the Carolinas, evidence: *faa}
+  - {iata: SEA, name: Seattle-Tacoma International Airport, country: US, serves: "Seattle, Tacoma and western Washington", evidence: *faa}
+  - {iata: PHX, name: Phoenix Sky Harbor International Airport, country: US, serves: Phoenix and Arizona, evidence: *faa}
+  - {iata: EWR, name: Newark Liberty International Airport, country: US, serves: "Newark, New Jersey and New York City", evidence: *faa}
+  - {iata: IAH, name: George Bush Intercontinental Airport, country: US, serves: Greater Houston and south-east Texas, evidence: *faa}
+  - {iata: BOS, name: Logan International Airport, country: US, serves: Boston and New England, evidence: *faa}
+  - {iata: MSP, name: Minneapolis-Saint Paul International Airport, country: US, serves: "Minneapolis, Saint Paul and Minnesota", evidence: *faa}
+  - {iata: DTW, name: Detroit Metropolitan Airport, country: US, serves: Detroit and south-eastern Michigan, evidence: *faa}
+  - {iata: LGA, name: LaGuardia Airport, country: US, serves: New York City metropolitan area, evidence: *faa}
+  - {iata: FLL, name: Fort Lauderdale-Hollywood International Airport, country: US, serves: Fort Lauderdale and South Florida, evidence: *faa}
+  - {iata: PHL, name: Philadelphia International Airport, country: US, serves: Philadelphia and the Delaware Valley, evidence: *faa}
+  - {iata: IAD, name: Dulles International Airport, country: US, serves: "Washington, D.C. and Northern Virginia", evidence: *faa}
+  - {iata: SLC, name: Salt Lake City International Airport, country: US, serves: Salt Lake City and Utah, evidence: *faa}
+  - {iata: SAN, name: San Diego International Airport, country: US, serves: San Diego area, evidence: *faa}
+  - {iata: BNA, name: Nashville International Airport, country: US, serves: Nashville and Middle Tennessee, evidence: *faa}
+  - {iata: BWI, name: Baltimore/Washington International Airport, country: US, serves: "Baltimore and Washington, D.C.", evidence: *faa}
+  - {iata: TPA, name: Tampa International Airport, country: US, serves: Tampa Bay area, evidence: *faa}
+  - {iata: DCA, name: Ronald Reagan Washington National Airport, country: US, serves: "Washington, D.C. and Northern Virginia", evidence: *faa}
+  - {iata: AUS, name: Austin-Bergstrom International Airport, country: US, serves: Austin and Central Texas, evidence: *faa}
+  - {iata: HNL, name: Daniel K. Inouye International Airport, country: US, serves: "Honolulu and Oahu, Hawaii", evidence: *faa}
+sites:
+  - name: Priceline
+    url: https://www.priceline.com/
+    type: package
+    scope: local
+    rank: 1
+    notes: "US online travel agency selling hotels, flights, packages and cruises in USD. Hotel prices include mandatory fees."
+    evidence:
+      - https://www.priceline.com/
+      - https://www.priceline.com/hotel-deals/en-us/P3000015284/hotels-in-las-vegas.ssp
+    status: verified
+    last_verified: 2026-12-29
+  - name: Apple Vacations
+    url: https://www.applevacations.com/
+    type: package
+    scope: local
+    rank: 2
+    notes: "US tour operator (ALG Vacations) selling all-inclusive Mexico, Caribbean and Hawaii flight-plus-hotel bundles per person in USD."
+    evidence:
+      - https://www.applevacations.com/
+      - https://www.applevacations.com/hotels/dreams-sands-cancun-resort-spa-all-inclusive?onsaleid=2983472&los=3&destinationcode=CU2&dynamicpackageid=AH01&traveldate=2027-01-25&mode=0
+      - https://www.applevacations.com/terms/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Getaways by Southwest
+    url: https://www.southwest.com/vacations/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Southwest Airlines vacation package platform selling flight, hotel and car bundles per guest in USD including estimated taxes."
+    evidence:
+      - https://www.southwest.com/vacations/
+      - https://www.southwest.com/vacations/deals/
+      - https://www.southwest.com/vacations/terms-and-conditions/
+    status: verified
+    last_verified: 2026-12-29
+  - name: JetBlue Vacations
+    url: https://www.jetbluevacations.com/
+    type: package
+    scope: local
+    rank: 4
+    notes: "JetBlue package platform selling flight-plus-hotel and cruise bundles in USD, showing per-person and total prices with taxes."
+    evidence:
+      - https://www.jetbluevacations.com/
+      - https://www.jetbluevacations.com/deals
+      - https://www.jetbluevacations.com/terms-conditions
+    status: verified
+    last_verified: 2026-12-29
+  - name: Vacation Express
+    url: https://www.vacationexpress.com/
+    type: package
+    scope: local
+    rank: 5
+    notes: "US tour operator selling all-inclusive Mexico and Caribbean flight-plus-hotel packages per person in USD, taxes included."
+    evidence:
+      - https://www.vacationexpress.com/
+      - https://www.vacationexpress.com/atlanta-cancun-vacation-deals/
+      - https://www.vacationexpress.com/terms/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Hopper
+    url: https://www.hopper.com/
+    type: hotels
+    scope: local
+    rank: 6
+    notes: "US booking platform for stays, flights and cars showing USD nightly averages and total stay prices with taxes."
+    evidence:
+      - https://www.hopper.com/
+      - https://www.hopper.com/legal/terms-and-conditions
+    status: verified
+    last_verified: 2026-12-29
+  - name: CheapOair
+    url: https://www.cheapoair.com/
+    type: flights
+    scope: local
+    rank: 7
+    notes: "US online agency (Fareportal) for flights, hotels and packages in USD. Separate service fees apply on airfares."
+    evidence:
+      - https://www.cheapoair.com/
+      - https://www.cheapoair.com/vacations/
+      - https://www.cheapoair.com/info/taxes-fees/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Going
+    url: https://going.com/
+    type: deals
+    scope: local
+    rank: 8
+    notes: "US flight-deal service publishing round-trip USD airfare deals from US airports. Booking happens directly with airlines."
+    evidence:
+      - https://going.com/
+      - https://going.com/flights
+      - https://going.com/terms-of-use/
+    status: verified
+    last_verified: 2026-12-29
+  - name: CruisesOnly
+    url: https://www.cruisesonly.com/
+    type: package
+    scope: local
+    rank: 9
+    notes: "US online cruise agency showing per-person USD fares including taxes, excluding a $25 per-booking processing fee."
+    evidence:
+      - https://www.cruisesonly.com/
+      - https://www.cruisesonly.com/results.do?p=MIA&sort_by=7
+      - https://www.cruisesonly.com/selleroftravel.do
+    status: verified
+    last_verified: 2026-12-29
+  - name: Travelzoo
+    url: https://www.travelzoo.com/?site=us
+    type: deals
+    scope: local
+    rank: 10
+    notes: "US travel deals publisher listing USD hotel, cruise and vacation offers; full Club deal details require paid membership."
+    evidence:
+      - https://www.travelzoo.com/?site=us
+      - https://www.travelzoo.com/collections/vacations/
+      - https://www.travelzoo.com/terms-and-conditions/
+    status: verified
+    last_verified: 2026-12-29
