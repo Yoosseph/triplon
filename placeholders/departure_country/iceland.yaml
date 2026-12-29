@@ -1,0 +1,137 @@
+country: Iceland
+code: IS
+currency: ISK
+languages: [is]
+airports:
+  - iata: KEF
+    name: Keflavík International Airport
+    country: IS
+    serves: Reykjavík, the Capital Region and international flights for all of Iceland
+    evidence:
+      - https://www.kefairport.com/
+      - https://www.kefairport.com/isavia
+  - iata: RKV
+    name: Reykjavík Airport
+    country: IS
+    serves: Reykjavík domestic flights and flights to Greenland and the Faroe Islands
+    evidence:
+      - https://www.innanlandsflugvellir.is/en/reykjavik-airport
+  - iata: AEY
+    name: Akureyri Airport
+    country: IS
+    serves: Akureyri and northern Iceland
+    evidence:
+      - https://www.innanlandsflugvellir.is/en/akureyri-airport/about-akureyri-airport
+  - iata: EGS
+    name: Egilsstaðir Airport
+    country: IS
+    serves: Egilsstaðir and eastern Iceland
+    evidence:
+      - https://www.innanlandsflugvellir.is/en/egilsstadir-airport/about-egilsstadir-airport
+  - iata: IFJ
+    name: Ísafjörður Airport
+    country: IS
+    serves: Ísafjörður and the Westfjords
+    evidence:
+      - https://www.innanlandsflugvellir.is/en/isafjordur-airport
+  - iata: HFN
+    name: Hornafjörður Airport
+    country: IS
+    serves: Höfn and south-eastern Iceland
+    evidence:
+      - https://www.innanlandsflugvellir.is/en/hornafjordur-airport
+  - iata: VEY
+    name: Vestmannaeyjar Airport
+    country: IS
+    serves: Vestmannaeyjar (Westman Islands)
+    evidence:
+      - https://www.innanlandsflugvellir.is/en/vestmannaeyjar-airport
+  - iata: HZK
+    name: Húsavík Airport
+    country: IS
+    serves: Húsavík and north-eastern Iceland
+    evidence:
+      - https://www.innanlandsflugvellir.is/en/husavik-airport
+sites:
+  - name: Heimsferðir
+    url: https://www.heimsferdir.is/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Icelandic tour operator selling package holidays and charter flights in ISK. Shows both per-person and total prices."
+    evidence:
+      - https://www.heimsferdir.is/
+      - https://www.ferdamalastofa.is/is/leyfi/utgefin-leyfi/ferdaskrifstofur-utgefin-leyfi
+      - https://skilmalar.fitravel.net/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Icelandair VITA
+    url: https://www.icelandair.com/is-is/pakkaferdir/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Iceland's flag carrier selling flights and licensed VITA package holidays in ISK. Package prices are per person."
+    evidence:
+      - https://www.icelandair.com/is-is/pakkaferdir/
+      - https://www.icelandair.com/is-is/flug/flug-til-kaupmannahafnar
+      - https://www.ferdamalastofa.is/is/leyfi/utgefin-leyfi/ferdaskrifstofur-utgefin-leyfi
+    status: verified
+    last_verified: 2026-12-29
+  - name: Úrval Útsýn
+    url: https://www.uu.is/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Icelandic travel agency selling sun packages, city breaks and ski trips in ISK. Same operator as Heimsferðir."
+    evidence:
+      - https://www.uu.is/
+      - https://www.uu.is/tilbod
+      - https://skilmalar.fitravel.net/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Sumarferðir
+    url: https://www.sumarferdir.is/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Icelandic sun package and charter operator showing per-person and total ISK prices. Same operator as Heimsferðir."
+    evidence:
+      - https://www.sumarferdir.is/
+      - https://skilmalar.fitravel.net/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Dohop
+    url: https://www.dohop.is/
+    type: comparison
+    scope: local
+    rank: 5
+    notes: "Icelandic flight comparison site showing per-person and total ISK prices across airlines and agencies. Booking happens elsewhere."
+    evidence:
+      - https://www.dohop.is/
+      - https://www.dohop.is/about/terms-and-conditions
+    status: verified
+    last_verified: 2026-12-29
+  - name: Bændaferðir
+    url: https://www.baendaferdir.is/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Licensed Icelandic tour operator selling guided international group tours, activity holidays and cruises. Prices per person in ISK."
+    evidence:
+      - https://www.baendaferdir.is/
+      - https://www.baendaferdir.is/baendaferdir/detail/2845/algarve-andalusia-marokko
+      - https://www.baendaferdir.is/um-baendaferdir/vottanir
+    status: verified
+    last_verified: 2026-12-29
+  - name: Tripical
+    url: https://tripical.is/
+    type: package
+    scope: local
+    rank: 7
+    notes: "Licensed Icelandic group travel agency organising departures abroad with per-person ISK pricing."
+    evidence:
+      - https://tripical.is/
+      - https://tripical.is/ferdir/vorferd-til-svartfjallalands-22-25-april-2027/
+      - https://www.ferdamalastofa.is/is/leyfi/utgefin-leyfi/ferdaskrifstofur-utgefin-leyfi
+    status: verified
+    last_verified: 2026-12-29
