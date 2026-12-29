@@ -1,0 +1,73 @@
+country: Malta
+code: MT
+currency: EUR
+languages: [mt, en]
+airports:
+  - iata: MLA
+    name: Malta International Airport
+    country: MT
+    serves: Malta and Gozo
+    evidence:
+      - https://maltairport.com/
+      - https://maltairport.com/flights/departures/
+sites:
+  - name: KM Malta Holidays
+    url: https://holidays.kmmaltairlines.com/mt/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Flight and hotel packages departing Malta International Airport, operated by TripX Travel AB. Shows per-person euro prices."
+    evidence:
+      - https://holidays.kmmaltairlines.com/mt/
+    status: verified
+    last_verified: 2026-12-29
+  - name: KM Malta Airlines
+    url: https://kmmaltairlines.com/en
+    type: flights
+    scope: local
+    rank: 2
+    notes: "Malta's national airline flying direct from Malta to European cities. Shows one-way economy fares in euros."
+    evidence:
+      - https://kmmaltairlines.com/en
+      - https://kmmaltairlines.com/en/flights
+    status: verified
+    last_verified: 2026-12-29
+  - name: Britannia Tours
+    url: https://bsl.com.mt/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Maltese tour operator (MTA AGT-22568) selling escorted group tours from Malta in euros, including insolvency fund cover."
+    evidence:
+      - https://bsl.com.mt/
+      - https://bsl.com.mt/tour-listing
+      - https://bsl.com.mt/tour-detail/BT000095
+      - https://www.mta.com.mt/licences/licences/?type=travel-agencies&q=Brittania&size=50
+    status: verified
+    last_verified: 2026-12-29
+  - name: ROCS Travel
+    url: https://www.rocsgrp.com/travel
+    type: package
+    scope: local
+    rank: 4
+    notes: "Maltese travel agency (MTA AGT-11503, Insolvency Fund Malta member) selling cruises and guided tours per person in euros."
+    evidence:
+      - https://www.rocsgrp.com/travel
+      - https://www.rocsgrp.com/travel/cruises
+      - https://www.rocsgrp.com/travel-terms-conditions
+      - https://www.mta.com.mt/licences/licences/?type=travel-agencies&q=ROCS&size=50
+    status: verified
+    last_verified: 2026-12-29
+  - name: SMSMondial
+    url: https://smsmondial.com.mt/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Maltese travel agency (MTA AGT-20075, Orange Travel Group) selling cruises and tours with euro prices."
+    evidence:
+      - https://smsmondial.com.mt/
+      - https://smsmondial.com.mt/cruises/
+      - https://smsmondial.com.mt/terms-conditions/
+      - https://www.mta.com.mt/licences/licences/?type=travel-agencies&q=SMS&size=50
+    status: verified
+    last_verified: 2026-12-29
