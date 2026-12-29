@@ -1,0 +1,181 @@
+country: Croatia
+code: HR
+currency: EUR
+languages: [hr]
+airports:
+  - iata: ZAG
+    name: Zagreb Franjo Tuđman Airport
+    country: HR
+    serves: Zagreb and northern Croatia
+    evidence:
+      - https://www.croatiaairlines.com/Our-destinations-in-Croatia
+      - https://www.goopti.com/hr/o-nama/nasi-partneri-u-zracnim-lukama
+  - iata: SPU
+    name: Split Airport
+    country: HR
+    serves: Split and central Dalmatia
+    evidence:
+      - https://www.split-airport.hr/
+      - https://www.croatiaairlines.com/Our-destinations-in-Croatia
+  - iata: DBV
+    name: Dubrovnik Airport
+    country: HR
+    serves: Dubrovnik and southern Dalmatia
+    evidence:
+      - https://www.croatiaairlines.com/Our-destinations-in-Croatia
+  - iata: ZAD
+    name: Zadar Airport
+    country: HR
+    serves: Zadar and northern Dalmatia
+    evidence:
+      - https://www.zadar-airport.hr/
+  - iata: PUY
+    name: Pula Airport
+    country: HR
+    serves: Pula and Istria
+    evidence:
+      - https://airport-pula.hr/
+  - iata: RJK
+    name: Rijeka International Airport
+    country: HR
+    serves: Rijeka, Kvarner and Krk
+    evidence:
+      - https://www.rijeka-airport.hr/
+  - iata: OSI
+    name: Osijek Airport
+    country: HR
+    serves: Osijek and Slavonia
+    evidence:
+      - https://osijek-airport.hr/
+  - iata: LJU
+    name: Ljubljana Jože Pučnik Airport
+    country: SI
+    serves: Zagreb and north-western Croatia, connected by direct shuttles
+    evidence:
+      - https://www.goopti.com/hr/linije
+      - https://putoholicari.net.hr/ljubljana-new-york-direktan-let-united-2027-131342/
+  - iata: TRS
+    name: Trieste Airport
+    country: IT
+    serves: Istria and Kvarner
+    evidence:
+      - https://www.goopti.com/hr/o-nama/nasi-partneri-u-zracnim-lukama
+      - https://putoholicari.net.hr/ryanair-trst-nove-linije-ljeto-2027-134249/
+  - iata: VCE
+    name: Venice Marco Polo Airport
+    country: IT
+    serves: Istria and western Croatia
+    evidence:
+      - https://www.goopti.com/hr/linije
+      - https://putoholicari.net.hr/top-cijene-za-new-york-134429/
+  - iata: TSF
+    name: Treviso Airport
+    country: IT
+    serves: Istria and western Croatia for low-cost flights
+    evidence:
+      - https://www.goopti.com/hr/linije
+  - iata: VIE
+    name: Vienna Airport
+    country: AT
+    serves: Northern Croatia and long-haul travellers
+    evidence:
+      - https://putoholicari.net.hr/turkish-airlines-akcija-za-tajland-iz-beca-povratne-aviokarte-vec-od-557e-130497/
+  - iata: BUD
+    name: Budapest Ferenc Liszt Airport
+    country: HU
+    serves: Slavonia and eastern Croatia
+    evidence:
+      - https://putoholicari.net.hr/jordan-ponovno-low-cost-iz-budimpeste-direktni-letovi-vec-od-2999-e-131998/
+sites:
+  - name: Palma Travel
+    url: https://www.palma-travel.hr/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Zagreb tour operator selling European, Mediterranean and long-haul packages. Shows per-person prices in euros."
+    evidence:
+      - https://www.palma-travel.hr/
+      - https://www.palma-travel.hr/ponuda/?type=trip&id=2059&rangeType=variable&persons=2
+      - https://www.palma-travel.hr/o-nama/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Integral Zagreb
+    url: https://www.integral-zagreb.hr/hr
+    type: package
+    scope: local
+    rank: 2
+    notes: "Zagreb travel agency selling European, Mediterranean, long-haul and cruise packages. Shows per-person prices in euros."
+    evidence:
+      - https://www.integral-zagreb.hr/hr
+      - https://www.integral-zagreb.hr/hr/rim-4-dana-avionom-1
+      - https://www.integral-zagreb.hr/hr/kontaktirajte-nas
+    status: verified
+    last_verified: 2026-12-29
+  - name: Mondo Travel
+    url: https://www.mondotravel.hr/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Zagreb travel agency selling European and long-haul tours, Mediterranean holidays and cruises. Shows per-person prices in euros."
+    evidence:
+      - https://www.mondotravel.hr/
+      - https://www.mondotravel.hr/putovanje-u-Pariz-avionom
+    status: verified
+    last_verified: 2026-12-29
+  - name: Adriagate
+    url: https://www.adriagate.com/Hrvatska-hr/Apartmani-Hrvatska
+    type: hotels
+    scope: local
+    rank: 4
+    notes: "Split-based agency for Croatian coastal apartments, villas and holiday homes. Shows daily stay prices in euros."
+    evidence:
+      - https://www.adriagate.com/Hrvatska-hr/Apartmani-Hrvatska
+      - https://www.adriagate.com/Hrvatska-hr/Apartmani-Rovinj
+      - https://www.adriagate.com/Croatia-en/About-us/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Crno Jaje
+    url: https://www.crnojaje.hr/Ponude/Putovanja
+    type: deals
+    scope: local
+    rank: 5
+    notes: "Croatian daily deals site selling discounted domestic and European hotel stays and travel packages in euros."
+    evidence:
+      - https://www.crnojaje.hr/Ponude/Putovanja
+      - https://www.crnojaje.hr/Deals/Details/70241
+    status: verified
+    last_verified: 2026-12-29
+  - name: Ponuda Dana
+    url: https://www.ponudadana.hr/putovanja/
+    type: deals
+    scope: local
+    rank: 6
+    notes: "Croatian group-buying site featuring discounted hotel stays, wellness breaks and short trips in euros."
+    evidence:
+      - https://www.ponudadana.hr/putovanja/
+      - https://www.ponudadana.hr/putovanja/zagrizi-putovanje-j-d-o-o/venecija
+    status: verified
+    last_verified: 2026-12-29
+  - name: Croatia Airlines
+    url: https://www.croatiaairlines.com/
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Croatia's national airline operating domestic and European routes. Shows from-prices in euros."
+    evidence:
+      - https://www.croatiaairlines.com/
+      - https://www.croatiaairlines.com/Our-destinations-in-Croatia
+      - https://www.croatiaairlines.com/company/company-information
+    status: verified
+    last_verified: 2026-12-29
+  - name: Putoholičari
+    url: https://putoholicari.net.hr/
+    type: deals
+    scope: local
+    rank: 8
+    notes: "Croatian travel deals site publishing cheap flights from Croatian and nearby airports in euros. Booking happens elsewhere."
+    evidence:
+      - https://putoholicari.net.hr/
+      - https://putoholicari.net.hr/malta-iz-zagreba-top-cijene-2-134298/
+    status: verified
+    last_verified: 2026-12-29
