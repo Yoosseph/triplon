@@ -24,7 +24,7 @@ sites:
     scope: global
     rank: 2
     notes: "Compares flights, hotels and car hire, plus packages in some countries. Booking happens on partner sites. Baggage may cost extra."
-    countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, BE, CH, AT, IE, PL, PT, CZ, RO, GR, UA, TR, XK, AL, MK, AM, GE, AZ, MD, BA, ME, RS, IS, MT, SI, HR, BG, CY, HU]
+    countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, BE, CH, AT, IE, PL, PT, CZ, RO, GR, UA, TR, XK, AL, MK, AM, GE, AZ, MD, BA, ME, RS, IS, MT, SI, HR, BG, CY, HU, US, CA, AU, NZ]
     unavailable_in: [RU, BY]
     local_domains:
       SE: https://www.kayak.se/
@@ -48,6 +48,9 @@ sites:
       GR: https://www.gr.kayak.com/
       UA: https://www.ua.kayak.com/
       TR: https://www.kayak.com.tr/
+      CA: https://www.ca.kayak.com/
+      AU: https://www.kayak.com.au/
+      NZ: https://www.nz.kayak.com/
     evidence:
       - https://www.kayak.com/
       - https://www.kayak.co.uk/holidays
@@ -65,7 +68,7 @@ sites:
     scope: global
     rank: 3
     notes: "Flight and hotel packages, hotels, flights and car hire. Package holidays on the UK site have ATOL protection."
-    countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, BE, CH, AT, IE]
+    countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, BE, CH, AT, IE, US, CA, AU, NZ]
     local_domains:
       SE: https://www.expedia.se/
       NO: https://www.expedia.no/
@@ -81,6 +84,9 @@ sites:
       CH: https://www.expedia.ch/
       AT: https://www.expedia.at/
       IE: https://www.expedia.ie/
+      CA: https://www.expedia.ca/
+      AU: https://www.expedia.com.au/
+      NZ: https://www.expedia.co.nz/
     evidence:
       - https://www.expedia.co.uk/Holidays
       - https://www.expedia.ie/holidays
@@ -178,7 +184,7 @@ sites:
     scope: global
     rank: 6
     notes: "Compares flights, hotels and car hire; packages in some countries. Booking happens on partner sites."
-    countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, CH, AT, IE, PT, PL, CZ, RO, HU, GR, SK, HR, XK, UA, TR]
+    countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, CH, AT, IE, PT, PL, CZ, RO, HU, GR, SK, HR, XK, UA, TR, US, CA, AU, NZ]
     unavailable_in: [RU, BY]
     local_domains:
       SE: https://www.skyscanner.se/
@@ -203,6 +209,10 @@ sites:
       HR: https://www.skyscanner.hr/
       UA: https://www.skyscanner.com.ua/
       TR: https://www.skyscanner.com.tr/
+      US: https://www.skyscanner.com/
+      CA: https://www.skyscanner.ca/
+      AU: https://www.skyscanner.com.au/
+      NZ: https://www.skyscanner.co.nz/
     evidence:
       - https://www.skyscanner.net/
       - https://www.skyscanner.net/destinations/package-holidays
@@ -219,7 +229,7 @@ sites:
     scope: global
     rank: 7
     notes: "Compares flights, with taxes and fees included for one adult."
-    countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, BE, CH, AT, IE, PT, PL, CZ, RO, HU, GR, IS, LU, EE, LV, LT, SK, SI, HR, BG, RS, BA, ME, MK, AL, MD, UA, CY, MT, TR, GE, AM, AZ, BY, RU, AD, LI, SM]
+    countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, BE, CH, AT, IE, PT, PL, CZ, RO, HU, GR, IS, LU, EE, LV, LT, SK, SI, HR, BG, RS, BA, ME, MK, AL, MD, UA, CY, MT, TR, GE, AM, AZ, BY, RU, AD, LI, MC, SM, US, CA, AU, NZ]
     evidence:
       - https://www.google.com/travel/flights?hl=en
     status: verified
@@ -306,7 +316,7 @@ sites:
     scope: global
     rank: 11
     notes: "Homes and apartments from private and business hosts. Search results show the total price of the stay."
-    countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, BE, CH, AT, IE, PT, PL, CZ, RO, HU, GR, IS, LU, EE, LV, LT, SI, RS, BA, ME, UA, MT, TR, AM, AZ]
+    countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, BE, CH, AT, IE, PT, PL, CZ, RO, HU, GR, IS, LU, EE, LV, LT, SI, RS, BA, ME, UA, MT, TR, AM, AZ, US, CA, AU, NZ]
     unavailable_in: [RU, BY]
     local_domains:
       SE: https://www.airbnb.se/
@@ -343,6 +353,9 @@ sites:
       TR: https://www.airbnb.com.tr/
       AM: https://www.airbnb.am/
       AZ: https://www.airbnb.az/
+      CA: https://www.airbnb.ca/
+      AU: https://www.airbnb.com.au/
+      NZ: https://www.airbnb.co.nz/
     evidence:
       - https://www.airbnb.com/s/Crete--Greece/homes
       - https://www.airbnb.com/help/article/3211
@@ -356,7 +369,7 @@ sites:
     scope: global
     rank: 12
     notes: "Compares hotel prices per night across booking sites. Booking happens on partner sites."
-    countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, BE, CH, AT, IE, PT, PL, CZ, RO, HU, GR, SK, SI, HR, BG, RS, TR]
+    countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, BE, CH, AT, IE, PT, PL, CZ, RO, HU, GR, SK, SI, HR, BG, RS, TR, US, CA, AU, NZ]
     local_domains:
       SE: https://www.trivago.se/
       NO: https://www.trivago.no/
@@ -384,6 +397,9 @@ sites:
       BG: https://www.trivago.bg/
       RS: https://www.trivago.rs/
       TR: https://www.trivago.com.tr/
+      CA: https://www.trivago.ca/
+      AU: https://www.trivago.com.au/
+      NZ: https://www.trivago.co.nz/
     evidence:
       - https://www.trivago.com/
     status: verified
@@ -432,7 +448,7 @@ sites:
     scope: global
     rank: 14
     notes: "Traveller reviews with hotel prices from booking partners, and bookable tours and activities."
-    countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, BE, CH, AT, IE, PT, GR, TR]
+    countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, BE, CH, AT, IE, PT, GR, TR, US, CA, AU, NZ]
     local_domains:
       SE: https://www.tripadvisor.se/
       NO: https://no.tripadvisor.com/
@@ -448,6 +464,9 @@ sites:
       PT: https://www.tripadvisor.pt/
       GR: https://www.tripadvisor.com.gr/
       TR: https://www.tripadvisor.com.tr/
+      CA: https://www.tripadvisor.ca/
+      AU: https://www.tripadvisor.com.au/
+      NZ: https://www.tripadvisor.co.nz/
     evidence:
       - https://www.tripadvisor.com/
       - https://www.tripadvisor.com/Hotels-g189413-Crete-Hotels.html
