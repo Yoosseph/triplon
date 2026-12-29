@@ -1,0 +1,135 @@
+country: Turkey
+code: TR
+currency: TRY
+languages: [tr]
+airports:
+  - iata: IST
+    name: Istanbul Airport
+    country: TR
+    serves: Istanbul (European side) and international flights across Turkey
+    evidence: &airports
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Turkey
+  - {iata: SAW, name: Sabiha Gökçen International Airport, country: TR, serves: Istanbul (Asian side) and Kocaeli, evidence: *airports}
+  - {iata: AYT, name: Antalya Airport, country: TR, serves: Antalya and the Mediterranean coast, evidence: *airports}
+  - {iata: ESB, name: Esenboğa International Airport, country: TR, serves: Ankara and Central Anatolia, evidence: *airports}
+  - {iata: ADB, name: Adnan Menderes Airport, country: TR, serves: İzmir and the Aegean region, evidence: *airports}
+  - {iata: DLM, name: Dalaman Airport, country: TR, serves: "Dalaman, Fethiye and Marmaris", evidence: *airports}
+  - iata: COV
+    name: Çukurova International Airport
+    country: TR
+    serves: Mersin and Adana (replaced Adana Şakirpaşa Airport)
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Turkey
+      - https://en.wikipedia.org/wiki/%C3%87ukurova_International_Airport
+  - {iata: BJV, name: Milas-Bodrum Airport, country: TR, serves: Bodrum and Milas, evidence: *airports}
+  - {iata: TZX, name: Trabzon Airport, country: TR, serves: Trabzon and the Eastern Black Sea region, evidence: *airports}
+  - {iata: GZT, name: Gaziantep Oğuzeli Airport, country: TR, serves: Gaziantep and south-eastern Anatolia, evidence: *airports}
+  - {iata: ASR, name: Kayseri Erkilet Airport, country: TR, serves: Kayseri and Cappadocia, evidence: *airports}
+  - {iata: DIY, name: Diyarbakır Airport, country: TR, serves: Diyarbakır and south-eastern Anatolia, evidence: *airports}
+sites:
+  - name: ETS Tur
+    url: https://www.etstur.com/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Major Turkish travel agency (TÜRSAB 2242) selling hotels, tours, flights and holiday packages in TRY."
+    evidence:
+      - https://www.etstur.com/
+      - https://www.etstur.com/Antalya-Otelleri
+    status: verified
+    last_verified: 2026-12-29
+  - name: Jolly Tur
+    url: https://www.jollytur.com/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Turkish tour operator (TÜRSAB 3001) selling domestic and international tours, hotels and packages in TRY."
+    evidence:
+      - https://www.jollytur.com/
+      - https://www.jollytur.com/royal-seginus-stone-grup?StartDate=2027.01.03&EndDate=2027.01.06
+    status: verified
+    last_verified: 2026-12-29
+  - name: TatilBudur
+    url: https://www.tatilbudur.com/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Turkish holiday agency (TÜRSAB 3073) selling domestic and international hotels, cultural tours and packages in TRY."
+    evidence:
+      - https://www.tatilbudur.com/
+      - https://www.tatilbudur.com/kultur-turlari/kapadokya-turlari
+    status: verified
+    last_verified: 2026-12-29
+  - name: Tatilsepeti
+    url: https://www.tatilsepeti.com/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Turkish holiday and hotel agency (TÜRSAB 3448, IATA) selling hotels, tours and packages in TRY."
+    evidence:
+      - https://www.tatilsepeti.com/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Setur
+    url: https://www.setur.com.tr/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Turkish travel agency (TÜRSAB 728) selling domestic and international hotels, cultural tours and flights in TRY."
+    evidence:
+      - https://www.setur.com.tr/
+      - https://www.setur.com.tr/yurtici-kultur-turlari
+    status: verified
+    last_verified: 2026-12-29
+  - name: Enuygun
+    url: https://www.enuygun.com/
+    type: comparison
+    scope: local
+    rank: 6
+    notes: "Turkish travel comparison and booking site (TÜRSAB 7153, IATA) for flights, hotels and buses in TRY."
+    evidence:
+      - https://www.enuygun.com/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Pegasus Airlines
+    url: https://www.flypgs.com/
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Major Turkish low-cost airline operating domestic and international routes. Shows fares in TRY on the Turkish locale."
+    evidence:
+      - https://www.flypgs.com/
+      - https://www.flypgs.com/sehirler/istanbul-izmir-ucak-bileti
+    status: verified
+    last_verified: 2026-12-29
+  - name: Obilet
+    url: https://www.obilet.com/
+    type: flights
+    scope: local
+    rank: 8
+    notes: "Turkish booking platform (TÜRSAB 9883, IATA) for flights, hotels, buses and ferries with TRY fares."
+    evidence:
+      - https://www.obilet.com/
+      - https://www.obilet.com/otobus-bileti/istanbul-ankara
+    status: verified
+    last_verified: 2026-12-29
+  - name: Turna.com
+    url: https://www.turna.com/
+    type: flights
+    scope: local
+    rank: 9
+    notes: "Turkish online travel agency (TÜRSAB 10357, IATA) for flights, hotels and buses priced in TRY."
+    evidence:
+      - https://www.turna.com/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Ucuzabilet.com
+    url: https://www.ucuzabilet.com/
+    type: flights
+    scope: local
+    rank: 10
+    notes: "Turkish flight booking site operated by ETS Tur (TÜRSAB 2242) showing domestic and international fares in TRY."
+    evidence:
+      - https://www.ucuzabilet.com/
+    status: verified
+    last_verified: 2026-12-29
