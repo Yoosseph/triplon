@@ -1,0 +1,102 @@
+country: Cyprus
+code: CY
+currency: EUR
+languages: [el, tr]
+airports:
+  - iata: LCA
+    name: Larnaca International Airport
+    country: CY
+    serves: Larnaca, Nicosia, Limassol and Ayia Napa
+    evidence:
+      - https://www.visitcyprus.com/useful-info/transportation/
+      - https://en.wikipedia.org/wiki/Larnaca_International_Airport
+  - iata: PFO
+    name: Paphos International Airport
+    country: CY
+    serves: Paphos and western Cyprus
+    evidence:
+      - https://www.visitcyprus.com/useful-info/transportation/
+      - https://en.wikipedia.org/wiki/Paphos_International_Airport
+sites:
+  - name: Top Kinisis Travel
+    url: https://www.topkinisis.com/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Cypriot travel agency and ACTA member selling holiday packages departing Larnaca. Shows per-person and total euro prices."
+    evidence:
+      - https://www.topkinisis.com/
+      - https://www.topkinisis.com/packages/835
+      - https://www.visitcyprus.com/travel-agencies/top-kinisis-travel-public-ltd/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Orthodoxou Travel
+    url: https://orthodoxoutravel.com/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Larnaca-based IATA and ACTA travel agency selling organised outbound holiday packages from Larnaca in euros."
+    evidence:
+      - https://orthodoxoutravel.com/
+      - https://orthodoxoutravel.com/package/alhsmonhth-pasxalinh-ekdromh-sthn-kerkyra
+      - https://www.visitcyprus.com/travel-agencies/orthodoxou-travel-and-tours-ltd/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Pluton Travel & Tours
+    url: https://www.plutontravel.com.cy/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Cypriot IATA and ACTA travel agency in Larnaca and Nicosia selling organised outbound packages in euros."
+    evidence:
+      - https://www.plutontravel.com.cy/
+      - https://www.plutontravel.com.cy/packages/new-york-easter-manhattan-organized-trip/
+      - https://www.visitcyprus.com/travel-agencies/pluton-travel-and-tours-ltd/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Xenos Travel
+    url: https://www.xenostravel.com.cy/
+    type: package
+    scope: local
+    rank: 4
+    notes: "ACTA-member Cypriot travel agency operated by L. Pashas Travel selling outbound holiday packages from Larnaca in euros."
+    evidence:
+      - https://www.xenostravel.com.cy/
+      - https://www.xenostravel.com.cy/Package/917
+      - https://www.visitcyprus.com/travel-agencies/l-p-xenos-travel-by-l-p-royal-holidays/
+    status: verified
+    last_verified: 2026-12-29
+  - name: BookCyprus
+    url: https://www.bookcyprus.com/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Cyprus accommodation and tour portal operated by IATA and ACTA member Aeolos Cyprus Travel. Prices in euros."
+    evidence:
+      - https://www.bookcyprus.com/
+      - https://www.bookcyprus.com/tours
+      - https://www.visitcyprus.com/travel-agencies/aeolos-cyprus-travel-ltd/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Cyprus Airways
+    url: https://www.cyprusairways.com/en/
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Cypriot airline operated by Charlie Airlines flying direct from Larnaca. Shows one-way fares in euros."
+    evidence:
+      - https://www.cyprusairways.com/en/
+      - https://www.cyprusairways.com/en/terms-and-conditions
+    status: verified
+    last_verified: 2026-12-29
+  - name: TUS Airways
+    url: https://www.tusairways.com/
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Larnaca-based scheduled and charter airline operating regional flights priced in euros."
+    evidence:
+      - https://www.tusairways.com/
+      - https://www.tusairways.com/about-us/company-profile/
+    status: verified
+    last_verified: 2026-12-29
