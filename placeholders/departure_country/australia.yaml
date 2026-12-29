@@ -1,0 +1,147 @@
+country: Australia
+code: AU
+currency: AUD
+languages: [en]
+airports:
+  - iata: SYD
+    name: Sydney Airport
+    country: AU
+    serves: Sydney and New South Wales
+    evidence: &traffic
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Australia
+      - https://www.bitre.gov.au/resource/aviation/airport-traffic-data
+  - {iata: MEL, name: Melbourne Airport, country: AU, serves: Melbourne and Victoria, evidence: *traffic}
+  - {iata: BNE, name: Brisbane Airport, country: AU, serves: Brisbane and south-east Queensland, evidence: *traffic}
+  - {iata: PER, name: Perth Airport, country: AU, serves: Perth and Western Australia, evidence: *traffic}
+  - {iata: ADL, name: Adelaide Airport, country: AU, serves: Adelaide and South Australia, evidence: *traffic}
+  - {iata: OOL, name: Gold Coast Airport, country: AU, serves: Gold Coast and northern New South Wales, evidence: *traffic}
+  - {iata: CNS, name: Cairns Airport, country: AU, serves: Cairns and Far North Queensland, evidence: *traffic}
+  - {iata: HBA, name: Hobart Airport, country: AU, serves: Hobart and southern Tasmania, evidence: *traffic}
+  - {iata: CBR, name: Canberra Airport, country: AU, serves: Canberra and the Australian Capital Territory, evidence: *traffic}
+  - {iata: DRW, name: Darwin International Airport, country: AU, serves: Darwin and the Northern Territory, evidence: *traffic}
+  - {iata: TSV, name: Townsville Airport, country: AU, serves: Townsville and North Queensland, evidence: *traffic}
+  - {iata: MCY, name: Sunshine Coast Airport, country: AU, serves: "Sunshine Coast, Queensland", evidence: *traffic}
+  - {iata: LST, name: Launceston Airport, country: AU, serves: Launceston and northern Tasmania, evidence: *traffic}
+  - {iata: NTL, name: Newcastle Airport, country: AU, serves: Newcastle and the Hunter Region, evidence: *traffic}
+  - iata: AVV
+    name: Avalon Airport
+    country: AU
+    serves: Geelong and western Melbourne
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_airports_in_Australia
+sites:
+  - name: Flight Centre
+    url: https://www.flightcentre.com.au/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Major Australian travel agency selling packages, flights and hotels. Shows per-person and total AUD prices; booking fees extra."
+    evidence:
+      - https://www.flightcentre.com.au/
+      - https://www.flightcentre.com.au/holidays
+    status: verified
+    last_verified: 2026-12-29
+  - name: Webjet
+    url: https://www.webjet.com.au/
+    type: flights
+    scope: local
+    rank: 2
+    notes: "Australian online agency for flights, hotels and packages. Flight prices exclude Webjet servicing and booking price guarantee fees."
+    evidence:
+      - https://www.webjet.com.au/
+      - https://www.webjet.com.au/packages/
+      - https://www.webjet.com.au/about/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Luxury Escapes
+    url: https://luxuryescapes.com/au
+    type: package
+    scope: local
+    rank: 3
+    notes: "Australian deal site for hotels, flight packages and tours. Hotels priced per room total; packages priced per person."
+    evidence:
+      - https://luxuryescapes.com/au
+      - https://luxuryescapes.com/au/offer/the-star-grand-hotel-sydney-nsw-australia/006RF00000iUehpYAC
+      - https://luxuryescapes.com/au/terms-and-conditions
+    status: verified
+    last_verified: 2026-12-29
+  - name: Qantas Holidays
+    url: https://www.qantas.com/en-au
+    type: package
+    scope: local
+    rank: 4
+    notes: "Australian airline and package platform. Flights are per adult; holiday bundles show total AUD prices for two travellers."
+    evidence:
+      - https://www.qantas.com/en-au
+      - https://www.qantas.com/en-au/book/flight-deals
+      - https://www.qantas.com/holidays
+    status: verified
+    last_verified: 2026-12-29
+  - name: My Holiday Centre
+    url: https://myholidaycentre.com.au/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Ignite Travel Group package brand selling flight and resort deals with extras. Prices are per person twin share."
+    evidence:
+      - https://myholidaycentre.com.au/
+      - https://myholidaycentre.com.au/package/the-haven-bali-seminyak-5nights-premier-pool-view-flights/
+      - https://myholidaycentre.com.au/terms-conditions/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Jetstar
+    url: https://www.jetstar.com/au/en/home
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Australian low-cost airline. One-way per-person AUD base fares exclude checked baggage and some payment fees."
+    evidence:
+      - https://www.jetstar.com/au/en/home
+      - https://www.jetstar.com/au/en/deals
+    status: verified
+    last_verified: 2026-12-29
+  - name: Virgin Australia
+    url: https://www.virginaustralia.com/au/en/
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Australian airline selling domestic and short-haul international flights. Economy Lite fares are shown one-way per person in AUD."
+    evidence:
+      - https://www.virginaustralia.com/au/en/
+      - https://www.virginaustralia.com/au/en/specials/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Helloworld Travel
+    url: https://www.helloworld.com.au/
+    type: package
+    scope: local
+    rank: 8
+    notes: "Australian travel agency network advertising holiday packages and tours in AUD, priced per person twin share."
+    evidence:
+      - https://www.helloworld.com.au/Discover/Deals.html
+      - https://www.helloworld.com.au/About-Helloworld.html
+    status: verified
+    last_verified: 2026-12-29
+  - name: Scoopon
+    url: https://scoopon.com.au/au
+    type: deals
+    scope: local
+    rank: 9
+    notes: "Australian travel deals site powered by Luxury Escapes. Hotels priced per room total; flights and cruises per person."
+    evidence:
+      - https://scoopon.com.au/au
+      - https://scoopon.com.au/au/offer/avani-cypress-lakes-resort-hunter-valley-new-south-wales-australia/006RF00000lHGzlYAG
+      - https://luxeveryday.com/scoopon-terms-and-conditions
+    status: verified
+    last_verified: 2026-12-29
+  - name: I Know The Pilot
+    url: https://iknowthepilot.com.au/
+    type: deals
+    scope: local
+    rank: 10
+    notes: "Australian deal alert site publishing return flight sales and holiday packages in AUD per person. Booking happens elsewhere."
+    evidence:
+      - https://iknowthepilot.com.au/
+      - https://iknowthepilot.com.au/brand-new-5-star-bali-resort-5-nights-flights-breakfast-transfers-more-from-915pp
+    status: verified
+    last_verified: 2026-12-29
