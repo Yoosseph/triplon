@@ -1,0 +1,129 @@
+country: Estonia
+code: EE
+currency: EUR
+languages: [et]
+airports:
+  - iata: TLL
+    name: Tallinn Airport
+    country: EE
+    serves: Tallinn and most of Estonia
+    evidence:
+      - https://airport.ee/
+      - https://airport.ee/en/
+  - iata: TAY
+    name: Tartu Airport
+    country: EE
+    serves: Tartu and southern Estonia, with flights to Helsinki
+    evidence:
+      - https://airport.ee/tartu-lennujaam/
+      - https://airport.ee/en/tartu-airport/
+  - iata: RIX
+    name: Riga International Airport
+    country: LV
+    serves: Southern Estonia and travellers seeking wider European routes
+    evidence:
+      - https://trip.ee/odavad-lennupiletid
+      - https://www.reisiekspert.ee/et/firmast
+  - iata: HEL
+    name: Helsinki Airport
+    country: FI
+    serves: Northern Estonia and long-haul travellers reached by ferry from Tallinn
+    evidence:
+      - https://www.finavia.fi/en/airports/helsinki-airport
+      - https://trip.ee/odavad-lennupiletid
+      - https://www.estravel.ee/pakkumine/
+sites:
+  - name: Novatours
+    url: https://www.novatours.ee/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Major Estonian tour operator (MTR TRE000096) selling charter packages and flights from Tallinn. Shows per-person and total euro prices."
+    evidence:
+      - https://www.novatours.ee/
+      - https://www.novatours.ee/viimased-kohad
+    status: verified
+    last_verified: 2026-12-29
+  - name: Estravel
+    url: https://www.estravel.ee/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Estonian travel agency selling package tours, flights, cruises and hotels in euros, including departures from Helsinki."
+    evidence:
+      - https://www.estravel.ee/
+      - https://www.estravel.ee/pakkumine/
+      - https://www.estravel.ee/kontaktid/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Tez Tour
+    url: https://www.teztour.ee/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Estonian tour operator and IATA member selling charter holiday packages from Tallinn. Shows per-person prices in euros."
+    evidence:
+      - https://www.teztour.ee/
+      - https://www.teztour.ee/bestoffers.et.html?product=tours
+      - https://www.teztour.ee/page/about-company
+    status: verified
+    last_verified: 2026-12-29
+  - name: Join UP! Estonia
+    url: https://joinup.ee/et
+    type: package
+    scope: local
+    rank: 4
+    notes: "Baltic tour operator with Tallinn office selling packages to Egypt, Turkey and the UAE in euros."
+    evidence:
+      - https://joinup.ee/et
+      - https://joinup.ee/et/last-minute
+      - https://joinup.ee/et/license-and-company-details
+    status: verified
+    last_verified: 2026-12-29
+  - name: Reisiekspert
+    url: https://www.reisiekspert.ee/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Estonian travel agency comparing major operators' euro packages departing Tallinn and Riga."
+    evidence:
+      - https://www.reisiekspert.ee/
+      - https://www.reisiekspert.ee/et/reiside-eripakkumised/332-viimase-hetke-reisipakkumised
+      - https://www.reisiekspert.ee/et/firmast
+    status: verified
+    last_verified: 2026-12-29
+  - name: Tuusik.ee
+    url: https://tuusik.ee/et
+    type: package
+    scope: local
+    rank: 6
+    notes: "Estonian online travel agency retailing tour operators' sun and holiday packages in euros."
+    evidence:
+      - https://tuusik.ee/et
+      - https://tuusik.ee/et/reisitingimused
+    status: verified
+    last_verified: 2026-12-29
+  - name: airBaltic
+    url: https://www.airbaltic.com/et/index
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Baltic airline with an Estonian booking site selling direct and connecting flights via Riga in euros."
+    evidence:
+      - https://www.airbaltic.com/et/index
+      - https://www.airbaltic.com/et/lennud/lennupiletid-amsterdami
+      - https://www.airbaltic.com/et/teave-veebisaidi-kasutajatele
+    status: verified
+    last_verified: 2026-12-29
+  - name: Trip.ee
+    url: https://trip.ee/
+    type: deals
+    scope: local
+    rank: 8
+    notes: "Estonian travel community publishing daily euro flight deals from Tallinn, Riga and Helsinki. Booking happens elsewhere."
+    evidence:
+      - https://trip.ee/
+      - https://trip.ee/odavad-lennupiletid
+      - https://trip.ee/kontakt
+    status: verified
+    last_verified: 2026-12-29
