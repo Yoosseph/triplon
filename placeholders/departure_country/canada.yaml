@@ -1,0 +1,203 @@
+country: Canada
+code: CA
+currency: CAD
+languages: [en, fr]
+airports:
+  - iata: YYZ
+    name: Toronto Pearson International Airport
+    country: CA
+    serves: Greater Toronto Area and southern Ontario
+    evidence: &airports
+      - https://www.sunwing.ca/en/
+      - https://www.aircanada.com/en-ca/
+  - {iata: YVR, name: Vancouver International Airport, country: CA, serves: Vancouver and British Columbia, evidence: *airports}
+  - {iata: YUL, name: Montréal-Trudeau International Airport, country: CA, serves: Montreal and southern Quebec, evidence: *airports}
+  - {iata: YYC, name: Calgary International Airport, country: CA, serves: Calgary and southern Alberta, evidence: *airports}
+  - {iata: YEG, name: Edmonton International Airport, country: CA, serves: Edmonton and northern Alberta, evidence: *airports}
+  - {iata: YOW, name: Ottawa Macdonald-Cartier International Airport, country: CA, serves: Ottawa and eastern Ontario, evidence: *airports}
+  - {iata: YWG, name: Winnipeg James Armstrong Richardson International Airport, country: CA, serves: Winnipeg and Manitoba, evidence: *airports}
+  - {iata: YHZ, name: Halifax Stanfield International Airport, country: CA, serves: Halifax and Nova Scotia, evidence: *airports}
+  - {iata: YQB, name: Québec City Jean Lesage International Airport, country: CA, serves: Quebec City area, evidence: *airports}
+  - {iata: YYT, name: St. John's International Airport, country: CA, serves: "St. John's and Newfoundland", evidence: *airports}
+  - {iata: YLW, name: Kelowna International Airport, country: CA, serves: Kelowna and the Okanagan Valley, evidence: *airports}
+  - {iata: YXE, name: Saskatoon John G. Diefenbaker International Airport, country: CA, serves: Saskatoon and central Saskatchewan, evidence: *airports}
+  - {iata: YQR, name: Regina International Airport, country: CA, serves: Regina and southern Saskatchewan, evidence: *airports}
+  - iata: YTZ
+    name: Billy Bishop Toronto City Airport
+    country: CA
+    serves: Downtown Toronto short-haul routes
+    evidence:
+      - https://www.flighthub.com/
+  - iata: YHM
+    name: John C. Munro Hamilton International Airport
+    country: CA
+    serves: Hamilton and western Greater Toronto Area
+    evidence:
+      - https://www.redtag.ca/
+      - https://www.sunwing.ca/en/
+  - iata: YXX
+    name: Abbotsford International Airport
+    country: CA
+    serves: Fraser Valley and eastern Greater Vancouver
+    evidence:
+      - https://www.westjet.com/en-ca/deals
+      - https://www.sunwing.ca/en/
+  - iata: BUF
+    name: Buffalo Niagara International Airport
+    country: US
+    serves: Southern Ontario and Niagara region across the US border
+    evidence:
+      - https://www.redtag.ca/
+      - https://www.flighthub.com/
+  - iata: BTV
+    name: Patrick Leahy Burlington International Airport
+    country: US
+    serves: Montreal and southern Quebec across the US border
+    evidence:
+      - https://www.redtag.ca/
+      - https://www.flighthub.com/
+  - iata: SEA
+    name: Seattle-Tacoma International Airport
+    country: US
+    serves: Vancouver and Lower Mainland travellers crossing into Washington
+    evidence:
+      - https://www.flighthub.com/
+  - iata: DTW
+    name: Detroit Metropolitan Wayne County Airport
+    country: US
+    serves: Windsor and south-western Ontario across the US border
+    evidence:
+      - https://www.flighthub.com/
+sites:
+  - name: Air Canada Vacations
+    url: https://vacations.aircanada.com/en
+    type: package
+    scope: local
+    rank: 1
+    notes: "Air Canada package operator. English and French. Shows CAD per-adult prices with taxes and fees included."
+    evidence:
+      - https://vacations.aircanada.com/en
+      - https://vacations.aircanada.com/en/all-deals/boxing-week-packages
+      - https://vacations.aircanada.com/en/accommodation-details/PUJDPE/dreams-playa-esmeralda-resort-spa
+    status: verified
+    last_verified: 2026-12-29
+  - name: Sunwing Vacations
+    url: https://www.sunwing.ca/en/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Canadian sun-package tour operator. English and French. Displays CAD prices per adult with taxes and fees included."
+    evidence:
+      - https://www.sunwing.ca/en/
+      - https://www.sunwing.ca/en/vacation-deals
+      - https://www.sunwing.ca/en/hotel/antigua-and-barbuda/antigua/st-jamess-club-and-villas
+    status: verified
+    last_verified: 2026-12-29
+  - name: Transat
+    url: https://www.transat.com/en-CA
+    type: package
+    scope: local
+    rank: 3
+    notes: "Canadian tour operator and leisure airline. English and French. Shows CAD per-person package prices with taxes included."
+    evidence:
+      - https://www.transat.com/en-CA
+      - https://www.transat.com/en-CA/deals/last-minute-vacations
+      - https://www.airtransat.com/en-CA
+    status: verified
+    last_verified: 2026-12-29
+  - name: WestJet Vacations
+    url: https://www.westjetvacations.com/en/
+    type: package
+    scope: local
+    rank: 4
+    notes: "WestJet package brand. English and French. Displays CAD per-adult resort packages with taxes and fees included."
+    evidence:
+      - https://www.westjetvacations.com/en/
+      - https://www.westjetvacations.com/en/terms-and-conditions
+    status: verified
+    last_verified: 2026-12-29
+  - name: redtag.ca
+    url: https://www.redtag.ca/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Canadian agency for packages, flights and cruises in CAD with taxes included. Also offers US border departures."
+    evidence:
+      - https://www.redtag.ca/
+      - https://www.redtag.ca/vacation-packages/dominican-republic/punta-cana/
+    status: verified
+    last_verified: 2026-12-29
+  - name: tripcentral.ca
+    url: https://www.tripcentral.ca/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Canadian travel agency with a CAD double-occupancy vacation pricing grid including taxes and surcharges."
+    evidence:
+      - https://www.tripcentral.ca/
+      - https://www.tripcentral.ca/vacationgrid/
+    status: verified
+    last_verified: 2026-12-29
+  - name: SellOffVacations
+    url: https://www.selloffvacations.com/en/
+    type: package
+    scope: local
+    rank: 7
+    notes: "Canadian discount vacation agency owned by Sunwing Vacations. Shows CAD package prices with taxes and fees included."
+    evidence:
+      - https://www.selloffvacations.com/en/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Air Canada
+    url: https://www.aircanada.com/en-ca/
+    type: flights
+    scope: local
+    rank: 8
+    notes: "Largest Canadian airline. English and French. Displays one-way and return CAD fares with taxes and fees included."
+    evidence:
+      - https://www.aircanada.com/en-ca/
+      - https://www.aircanada.com/en-ca/about-our-fares
+    status: verified
+    last_verified: 2026-12-29
+  - name: WestJet
+    url: https://www.westjet.com/en-ca
+    type: flights
+    scope: local
+    rank: 9
+    notes: "Major Canadian airline quoting total one-way CAD fares per guest with taxes and fees included."
+    evidence:
+      - https://www.westjet.com/en-ca
+      - https://www.westjet.com/en-ca/deals
+    status: verified
+    last_verified: 2026-12-29
+  - name: FlightHub
+    url: https://www.flighthub.com/
+    type: flights
+    scope: local
+    rank: 10
+    notes: "Canadian online flight and hotel agency displaying CAD fares including taxes and fees."
+    evidence:
+      - https://www.flighthub.com/
+      - https://www.flighthub.com/cheap-flights-to-Cancun
+    status: verified
+    last_verified: 2026-12-29
+  - name: itravel2000
+    url: https://www.itravel2000.com/
+    type: package
+    scope: local
+    rank: 11
+    notes: "Canadian online agency in the same group as redtag.ca. Lists CAD per-guest packages with taxes included."
+    evidence:
+      - https://www.itravel2000.com/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Maritime Travel
+    url: https://www.maritimetravel.ca/
+    type: package
+    scope: local
+    rank: 12
+    notes: "Canadian travel agency quoting CAD per-person double-occupancy packages with taxes included. English and French."
+    evidence:
+      - https://www.maritimetravel.ca/
+    status: verified
+    last_verified: 2026-12-29
