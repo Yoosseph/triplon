@@ -1,0 +1,136 @@
+country: New Zealand
+code: NZ
+currency: NZD
+languages: [en]
+airports:
+  - iata: AKL
+    name: Auckland Airport
+    country: NZ
+    serves: Auckland and the upper North Island
+    evidence: &airports
+      - https://en.wikipedia.org/wiki/List_of_airports_in_New_Zealand
+      - https://www.airnewzealand.com/en-nz/travel-info/destinations
+  - {iata: CHC, name: Christchurch Airport, country: NZ, serves: Christchurch and Canterbury, evidence: *airports}
+  - {iata: WLG, name: Wellington International Airport, country: NZ, serves: Wellington Region and lower North Island, evidence: *airports}
+  - iata: ZQN
+    name: Queenstown Airport
+    country: NZ
+    serves: Queenstown and the Southern Lakes
+    evidence:
+      - https://www.queenstownairport.co.nz/
+      - https://en.wikipedia.org/wiki/List_of_airports_in_New_Zealand
+  - {iata: DUD, name: Dunedin Airport, country: NZ, serves: Dunedin and lower South Island, evidence: *airports}
+  - {iata: NSN, name: Nelson Airport, country: NZ, serves: Nelson and Tasman, evidence: *airports}
+  - iata: HLZ
+    name: Hamilton Airport
+    country: NZ
+    serves: Hamilton and the Waikato region
+    evidence:
+      - https://www.hamiltonairport.co.nz/
+      - https://en.wikipedia.org/wiki/List_of_airports_in_New_Zealand
+  - iata: NPE
+    name: Hawke's Bay Airport
+    country: NZ
+    serves: Napier, Hastings and Hawke's Bay
+    evidence:
+      - https://hawkesbay-airport.co.nz/
+      - https://en.wikipedia.org/wiki/List_of_airports_in_New_Zealand
+  - {iata: PMR, name: Palmerston North Airport, country: NZ, serves: Palmerston North and Manawatū, evidence: *airports}
+  - {iata: TRG, name: Tauranga Airport, country: NZ, serves: Tauranga and the Bay of Plenty, evidence: *airports}
+  - iata: IVC
+    name: Invercargill Airport
+    country: NZ
+    serves: Invercargill and Southland
+    evidence:
+      - https://invercargillairport.co.nz/
+      - https://en.wikipedia.org/wiki/List_of_airports_in_New_Zealand
+sites:
+  - name: House of Travel
+    url: https://www.houseoftravel.co.nz/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Major TAANZ-accredited New Zealand travel agency selling holiday, flight and cruise packages in NZD per person twin share."
+    evidence:
+      - https://www.houseoftravel.co.nz/
+      - https://www.houseoftravel.co.nz/deals/pacific-islands/samoa/saletoga-sands-resort-webapw0112
+      - https://taanz.org.nz/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Flight Centre NZ
+    url: https://www.flightcentre.co.nz/
+    type: package
+    scope: local
+    rank: 2
+    notes: "TAANZ-accredited New Zealand travel agency showing NZD per-person airfares and packages; booking and service fees are extra."
+    evidence:
+      - https://www.flightcentre.co.nz/
+      - https://taanz.org.nz/travel-agency-detail?id=9977
+    status: verified
+    last_verified: 2026-12-29
+  - name: Webjet NZ
+    url: https://www.webjet.co.nz/
+    type: flights
+    scope: local
+    rank: 3
+    notes: "IATA-accredited New Zealand online agency showing NZD hotel totals and airfares; flight servicing fees are added at checkout."
+    evidence:
+      - https://www.webjet.co.nz/
+      - https://www.webjet.co.nz/specials/domestic/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Air New Zealand
+    url: https://www.airnewzealand.com/en-nz
+    type: flights
+    scope: local
+    rank: 4
+    notes: "National airline selling domestic and international flights plus NZD Mystery Break flight-and-hotel packages per person or family."
+    evidence:
+      - https://www.airnewzealand.com/en-nz
+      - https://www.airnewzealand.com/en-nz/book/air-new-zealand-mystery-breaks
+    status: verified
+    last_verified: 2026-12-29
+  - name: Mix & Match NZ
+    url: https://www.mixandmatch.co.nz/
+    type: flights
+    scope: local
+    rank: 5
+    notes: "New Zealand-owned online agency selling flights, hotels and packages in NZD per person before checkout booking fees."
+    evidence:
+      - https://www.mixandmatch.co.nz/
+      - https://www.mixandmatch.co.nz/about-us
+      - https://www.mixandmatch.co.nz/terms-and-conditions
+    status: verified
+    last_verified: 2026-12-29
+  - name: Luxury Escapes NZ
+    url: https://luxuryescapes.com/nz
+    type: package
+    scope: local
+    rank: 6
+    notes: "Curated hotel and holiday package site displaying NZD per-room stay totals for members and non-members."
+    evidence:
+      - https://luxuryescapes.com/nz
+      - https://luxuryescapes.com/nz/about-us
+    status: verified
+    last_verified: 2026-12-29
+  - name: YOU Travel & Cruise NZ
+    url: https://www.youtravel.co.nz/home
+    type: package
+    scope: local
+    rank: 7
+    notes: "New Zealand-owned travel agency network publishing NZD per-person twin-share holiday and cruise package deals."
+    evidence:
+      - https://www.youtravel.co.nz/home
+      - https://www.youtravel.co.nz/deals/sydney-explore-beyond
+    status: verified
+    last_verified: 2026-12-29
+  - name: ChoiceCheapies
+    url: https://www.cheapies.nz/cat/travel
+    type: deals
+    scope: local
+    rank: 8
+    notes: "Community deal aggregator in New Zealand listing NZD flight sales and travel deals. Booking happens on other sites."
+    evidence:
+      - https://www.cheapies.nz/cat/travel
+    status: verified
+    last_verified: 2026-12-29
