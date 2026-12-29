@@ -280,11 +280,37 @@ sites:
       - https://es.semrush.com/website/halconviajes.com/overview/
     status: verified
     last_verified: 2026-12-24
+  - name: Destinia
+    url: https://destinia.com/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Spanish online agency selling flight and hotel packages, hotels and flights. Shows from-prices per person per night."
+    evidence:
+      - https://destinia.com/
+      - https://destinia.com/en/hotels/europe/spain/gran-canaria/playa-del-ingles/sanom-beach-resort-adults-only/ho-671187
+      - https://destinia.com/en/web/conditions
+      - https://www.hosteltur.com/163126_ranking-de-agencias-de-viajes-online-en-espana-top-10.html
+    status: verified
+    last_verified: 2026-12-29
+  - name: Ryanair
+    url: https://www.ryanair.com/es/es
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Largest airline in Spain by passengers. Basic fares in euros include only a small bag; cabin bags cost extra."
+    evidence:
+      - https://www.ryanair.com/es/es
+      - https://www.ryanair.com/es/es/informacin-util/centro-de-ayuda/tasas
+      - https://www.hosteltur.com/171657_las-200-aerolineas-que-mas-pasajeros-movieron-en-espana-en-2024.html
+      - https://es.semrush.com/trending-websites/es/travel-and-tourism
+    status: verified
+    last_verified: 2026-12-29
   - name: Vueling
     url: https://www.vueling.com/es
     type: flights
     scope: local
-    rank: 6
+    rank: 8
     notes: "Spanish low-cost airline. Site shows from-prices for flights and also offers flight and hotel packages."
     evidence:
       - https://www.vueling.com/es
@@ -297,7 +323,7 @@ sites:
     url: https://www.iberia.com/es/
     type: flights
     scope: local
-    rank: 7
+    rank: 9
     notes: "Spanish airline. Site shows return from-prices from Spain and also sells flight and hotel packages."
     evidence:
       - https://www.iberia.com/es/
@@ -310,7 +336,7 @@ sites:
     url: https://www.nautaliaviajes.com/
     type: package
     scope: local
-    rank: 8
+    rank: 10
     notes: "Travel agency chain selling packages, tours, cruises and island holidays. Listings show from-prices and departure cities."
     evidence:
       - https://www.nautaliaviajes.com/chollos/viajes/
@@ -324,7 +350,7 @@ sites:
     url: https://www.viajes.carrefour.es/
     type: package
     scope: local
-    rank: 9
+    rank: 11
     notes: "Travel agency of the Carrefour group selling flight and hotel packages, tours, hotels and cruises. Shows from-prices."
     evidence:
       - https://www.viajes.carrefour.es/
@@ -336,7 +362,7 @@ sites:
     url: https://www.azulmarino.com/
     type: package
     scope: local
-    rank: 10
+    rank: 12
     notes: "Travel agency owned by World2Meet. Caribbean packages with flights, hotel and transfers show prices per person."
     evidence:
       - https://www.azulmarino.com/es-es
@@ -349,7 +375,7 @@ sites:
     url: https://www.centraldereservas.com/
     type: hotels
     scope: local
-    rank: 11
+    rank: 13
     notes: "Online agency focused on hotels and apartments, also selling packages, flights and cruises. Shows from-prices."
     evidence:
       - https://www.centraldereservas.com/
@@ -364,7 +390,7 @@ sites:
     url: https://www.esquiades.com/
     type: package
     scope: local
-    rank: 12
+    rank: 14
     notes: "Ski breaks combining accommodation and ski pass in Spain, Andorra and France. Prices per person. Same company as Buscounchollo."
     evidence:
       - https://www.esquiades.com/viajes-esqui/andorra-101
