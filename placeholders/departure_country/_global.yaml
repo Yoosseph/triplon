@@ -24,7 +24,7 @@ sites:
     scope: global
     rank: 2
     notes: "Compares flights, hotels and car hire, plus packages in some countries. Booking happens on partner sites. Baggage may cost extra."
-    countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, BE, CH, AT, IE, PL, PT, CZ, RO, GR, UA, TR, XK, AL, MK, AM, GE, AZ, MD, BA, ME, RS, IS, MT, SI, HR, BG, CY, HU, US, CA, AU, NZ]
+    countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, BE, CH, AT, IE, PL, PT, CZ, RO, GR, UA, TR, XK, AL, MK, AM, GE, AZ, MD, BA, ME, RS, IS, MT, SI, HR, BG, CY, HU, US, CA, AU, NZ, JP, KR, BR, MX, SG]
     unavailable_in: [RU, BY]
     local_domains:
       SE: https://www.kayak.se/
@@ -51,6 +51,11 @@ sites:
       CA: https://www.ca.kayak.com/
       AU: https://www.kayak.com.au/
       NZ: https://www.nz.kayak.com/
+      JP: https://www.kayak.co.jp/
+      KR: https://www.kayak.co.kr/
+      BR: https://www.kayak.com.br/
+      MX: https://www.kayak.com.mx/
+      SG: https://www.kayak.sg/
     evidence:
       - https://www.kayak.com/
       - https://www.kayak.co.uk/holidays
@@ -68,7 +73,7 @@ sites:
     scope: global
     rank: 3
     notes: "Flight and hotel packages, hotels, flights and car hire. Package holidays on the UK site have ATOL protection."
-    countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, BE, CH, AT, IE, US, CA, AU, NZ]
+    countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, BE, CH, AT, IE, US, CA, AU, NZ, JP, KR, BR, MX, SG]
     local_domains:
       SE: https://www.expedia.se/
       NO: https://www.expedia.no/
@@ -87,6 +92,11 @@ sites:
       CA: https://www.expedia.ca/
       AU: https://www.expedia.com.au/
       NZ: https://www.expedia.co.nz/
+      JP: https://www.expedia.co.jp/
+      KR: https://www.expedia.co.kr/
+      BR: https://www.expedia.com.br/
+      MX: https://www.expedia.mx/
+      SG: https://www.expedia.com.sg/
     evidence:
       - https://www.expedia.co.uk/Holidays
       - https://www.expedia.ie/holidays
@@ -184,7 +194,7 @@ sites:
     scope: global
     rank: 6
     notes: "Compares flights, hotels and car hire; packages in some countries. Booking happens on partner sites."
-    countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, CH, AT, IE, PT, PL, CZ, RO, HU, GR, SK, HR, XK, UA, TR, US, CA, AU, NZ]
+    countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, CH, AT, IE, PT, PL, CZ, RO, HU, GR, SK, HR, XK, UA, TR, US, CA, AU, NZ, JP, KR, BR, MX, SG]
     unavailable_in: [RU, BY]
     local_domains:
       SE: https://www.skyscanner.se/
@@ -213,6 +223,11 @@ sites:
       CA: https://www.skyscanner.ca/
       AU: https://www.skyscanner.com.au/
       NZ: https://www.skyscanner.co.nz/
+      JP: https://www.skyscanner.jp/
+      KR: https://www.skyscanner.co.kr/
+      BR: https://www.skyscanner.com.br/
+      MX: https://www.skyscanner.com.mx/
+      SG: https://www.skyscanner.com.sg/
     evidence:
       - https://www.skyscanner.net/
       - https://www.skyscanner.net/destinations/package-holidays
@@ -229,7 +244,7 @@ sites:
     scope: global
     rank: 7
     notes: "Compares flights, with taxes and fees included for one adult."
-    countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, BE, CH, AT, IE, PT, PL, CZ, RO, HU, GR, IS, LU, EE, LV, LT, SK, SI, HR, BG, RS, BA, ME, MK, AL, MD, UA, CY, MT, TR, GE, AM, AZ, BY, RU, AD, LI, MC, SM, US, CA, AU, NZ]
+    countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, BE, CH, AT, IE, PT, PL, CZ, RO, HU, GR, IS, LU, EE, LV, LT, SK, SI, HR, BG, RS, BA, ME, MK, AL, MD, UA, CY, MT, TR, GE, AM, AZ, BY, RU, AD, LI, MC, SM, US, CA, AU, NZ, JP, KR, BR, MX, SG]
     evidence:
       - https://www.google.com/travel/flights?hl=en
     status: verified
@@ -271,7 +286,7 @@ sites:
     scope: global
     rank: 9
     notes: "Flights, hotels, trains and flight and hotel packages. Operated by Trip.com Travel Singapore."
-    countries_served: [SE, DK, FI, DE, GB, FR, IT, ES, NL, AT, PT, PL, GR, XK, TR, BY, RU]
+    countries_served: [SE, DK, FI, DE, GB, FR, IT, ES, NL, AT, PT, PL, GR, XK, TR, BY, RU, JP, KR, BR, MX, SG]
     local_domains:
       SE: https://se.trip.com/
       DK: https://dk.trip.com/
@@ -288,6 +303,11 @@ sites:
       GR: https://gr.trip.com/
       TR: https://tr.trip.com/
       RU: https://ru.trip.com/
+      JP: https://jp.trip.com/
+      KR: https://kr.trip.com/
+      BR: https://br.trip.com/
+      MX: https://mx.trip.com/
+      SG: https://sg.trip.com/
     evidence:
       - https://www.trip.com/packages/
       - https://www.similarweb.com/top-websites/category/travel-and-tourism
@@ -316,7 +336,7 @@ sites:
     scope: global
     rank: 11
     notes: "Homes and apartments from private and business hosts. Search results show the total price of the stay."
-    countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, BE, CH, AT, IE, PT, PL, CZ, RO, HU, GR, IS, LU, EE, LV, LT, SI, RS, BA, ME, UA, MT, TR, AM, AZ, US, CA, AU, NZ]
+    countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, BE, CH, AT, IE, PT, PL, CZ, RO, HU, GR, IS, LU, EE, LV, LT, SI, RS, BA, ME, UA, MT, TR, AM, AZ, US, CA, AU, NZ, JP, KR, BR, MX, SG]
     unavailable_in: [RU, BY]
     local_domains:
       SE: https://www.airbnb.se/
@@ -356,6 +376,11 @@ sites:
       CA: https://www.airbnb.ca/
       AU: https://www.airbnb.com.au/
       NZ: https://www.airbnb.co.nz/
+      JP: https://www.airbnb.jp/
+      KR: https://www.airbnb.co.kr/
+      BR: https://www.airbnb.com.br/
+      MX: https://www.airbnb.mx/
+      SG: https://www.airbnb.com.sg/
     evidence:
       - https://www.airbnb.com/s/Crete--Greece/homes
       - https://www.airbnb.com/help/article/3211
@@ -369,7 +394,7 @@ sites:
     scope: global
     rank: 12
     notes: "Compares hotel prices per night across booking sites. Booking happens on partner sites."
-    countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, BE, CH, AT, IE, PT, PL, CZ, RO, HU, GR, SK, SI, HR, BG, RS, TR, US, CA, AU, NZ]
+    countries_served: [SE, NO, DK, FI, DE, GB, FR, IT, ES, NL, BE, CH, AT, IE, PT, PL, CZ, RO, HU, GR, SK, SI, HR, BG, RS, TR, US, CA, AU, NZ, JP, KR, BR, MX, SG]
     local_domains:
       SE: https://www.trivago.se/
       NO: https://www.trivago.no/
@@ -400,6 +425,11 @@ sites:
       CA: https://www.trivago.ca/
       AU: https://www.trivago.com.au/
       NZ: https://www.trivago.co.nz/
+      JP: https://www.trivago.jp/
+      KR: https://www.trivago.co.kr/
+      BR: https://www.trivago.com.br/
+      MX: https://www.trivago.com.mx/
+      SG: https://www.trivago.sg/
     evidence:
       - https://www.trivago.com/
     status: verified
