@@ -1,0 +1,196 @@
+country: Slovakia
+code: SK
+currency: EUR
+languages: [sk]
+airports:
+  - iata: BTS
+    name: Bratislava Airport
+    country: SK
+    serves: Bratislava and western Slovakia
+    evidence:
+      - https://www.bts.aero/
+      - https://www.invia.sk/dovolenka/
+  - iata: VIE
+    name: Vienna Airport
+    country: AT
+    serves: Bratislava and western Slovakia, about an hour away by bus or car
+    evidence:
+      - https://viennaairport.com/passagiere
+      - https://www.invia.sk/dovolenka/
+      - https://www.kartago.sk/
+  - iata: KSC
+    name: Košice International Airport
+    country: SK
+    serves: Košice and eastern Slovakia
+    evidence:
+      - https://www.pelikan.sk/sk/pobyty/s-pelikanom/
+      - https://www.invia.sk/dovolenka/
+  - iata: TAT
+    name: Poprad-Tatry Airport
+    country: SK
+    serves: Poprad, High Tatras and northern Slovakia
+    evidence:
+      - https://www.satur.sk/first-minute
+      - https://www.invia.sk/dovolenka/
+  - iata: PZY
+    name: Piešťany Airport
+    country: SK
+    serves: Piešťany and Trnava region, mainly seasonal charter flights
+    evidence:
+      - https://airport-piestany.sk/
+      - https://www.satur.sk/first-minute
+  - iata: BUD
+    name: Budapest Ferenc Liszt Airport
+    country: HU
+    serves: Southern and eastern Slovakia
+    evidence:
+      - https://www.bud.hu/
+      - https://www.invia.sk/dovolenka/
+  - iata: KRK
+    name: Kraków John Paul II Airport
+    country: PL
+    serves: Northern Slovakia near the Polish border
+    evidence:
+      - https://krakowairport.pl/pl
+      - https://www.invia.sk/dovolenka/
+  - iata: KTW
+    name: Katowice Airport
+    country: PL
+    serves: Žilina region and north-western Slovakia
+    evidence:
+      - https://www.katowice-airport.com/
+      - https://www.invia.sk/dovolenka/
+  - iata: PRG
+    name: Václav Havel Airport Prague
+    country: CZ
+    serves: Slovak travellers using Czech package departures
+    evidence:
+      - https://www.prg.aero/
+      - https://www.invia.sk/dovolenka/
+  - iata: BRQ
+    name: Brno-Tuřany Airport
+    country: CZ
+    serves: Western Slovakia near the Czech border
+    evidence:
+      - https://www.brno-airport.cz/
+      - https://www.invia.sk/dovolenka/
+sites:
+  - name: Invia.sk
+    url: https://www.invia.sk/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Slovak online agency selling packages from over 120 insured tour operators. Shows per-person prices in euros; SACKA member."
+    evidence:
+      - https://www.invia.sk/
+      - https://www.invia.sk/dovolenka/
+      - https://sacka.eu/vseobecne/zoznam-clenov/typ/R
+    status: verified
+    last_verified: 2026-12-29
+  - name: CK SATUR
+    url: https://www.satur.sk/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Major Slovak tour operator (SACKA, IATA) selling flight packages with per-person final prices in euros and insolvency cover."
+    evidence:
+      - https://www.satur.sk/first-minute
+      - https://www.satur.sk/stranky/dolezite-informacie
+      - https://sacka.eu/vseobecne/zoznam-clenov/typ/R
+    status: verified
+    last_verified: 2026-12-29
+  - name: Hydrotour
+    url: https://www.hydrotour.sk/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Slovak tour operator and SACKA member showing adult per-person euro prices including fees, with published insolvency certificates."
+    evidence:
+      - https://www.hydrotour.sk/
+      - https://www.hydrotour.sk/last-minute-dovolenky
+      - https://www.hydrotour.sk/poistenie-proti-upadku
+      - https://sacka.eu/vseobecne/zoznam-clenov/typ/R
+    status: verified
+    last_verified: 2026-12-29
+  - name: KARTAGO tours
+    url: https://www.kartago.sk/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Slovak tour operator of DERTOUR SK (SACKA member) selling per-person euro packages from Bratislava, Košice, Poprad and Vienna."
+    evidence:
+      - https://www.kartago.sk/
+      - https://www.kartago.sk/last-minute
+      - https://sacka.eu/vseobecne/zoznam-clenov/typ/R
+    status: verified
+    last_verified: 2026-12-29
+  - name: CK FISCHER
+    url: https://www.fischer.sk/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Slovak tour operator of DERTOUR SK (SACKA member) displaying per-person and total package prices in euros."
+    evidence:
+      - https://www.fischer.sk/
+      - https://www.fischer.sk/last-minute
+      - https://sacka.eu/vseobecne/zoznam-clenov/typ/R
+    status: verified
+    last_verified: 2026-12-29
+  - name: Pelikan.sk
+    url: https://www.pelikan.sk/sk
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Slovak flight and package agency (IATA, SACKA member) displaying starting prices in euros with statutory insolvency cover."
+    evidence:
+      - https://www.pelikan.sk/sk
+      - https://www.pelikan.sk/sk/pobyty/s-pelikanom/
+      - https://sacka.eu/vseobecne/zoznam-clenov/typ/R
+    status: verified
+    last_verified: 2026-12-29
+  - name: TIP travel
+    url: https://www.tiptravel.sk/
+    type: package
+    scope: local
+    rank: 7
+    notes: "Slovak tour operator based in Piešťany (SACKA member) selling holiday packages in euros with Generali/ECP insolvency cover."
+    evidence:
+      - https://www.tiptravel.sk/
+      - https://www.tiptravel.sk/info/informacie-poistenie/
+      - https://sacka.eu/vseobecne/zoznam-clenov/typ/R
+    status: verified
+    last_verified: 2026-12-29
+  - name: KOALA TOURS
+    url: https://www.koala.sk/
+    type: package
+    scope: local
+    rank: 8
+    notes: "Bratislava-based Slovak tour operator (SACKA member) listing holiday packages in euros with Generali/ECP insolvency cover."
+    evidence:
+      - https://www.koala.sk/
+      - https://www.koala.sk/info/informacie-poistenie/
+      - https://sacka.eu/vseobecne/zoznam-clenov/typ/R
+    status: verified
+    last_verified: 2026-12-29
+  - name: TUI ReiseCenter Slovensko
+    url: https://www.tui-reisecenter.sk/
+    type: package
+    scope: local
+    rank: 9
+    notes: "Slovak SACKA-member agency selling TUI, Austrian and German operator packages in euros from regional airports."
+    evidence:
+      - https://www.tui-reisecenter.sk/
+      - https://www.tui-reisecenter.sk/last-minute
+      - https://sacka.eu/vseobecne/zoznam-clenov/typ/R
+    status: verified
+    last_verified: 2026-12-29
+  - name: ZľavaDňa Cestovanie
+    url: https://www.zlavadna.sk/cestovanie
+    type: deals
+    scope: local
+    rank: 10
+    notes: "Slovak deal platform listing domestic and regional hotel and wellness stays in euros."
+    evidence:
+      - https://www.zlavadna.sk/cestovanie
+    status: verified
+    last_verified: 2026-12-29
