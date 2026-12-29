@@ -1,0 +1,122 @@
+country: Mexico
+code: MX
+currency: MXN
+languages: [es]
+airports:
+  - iata: MEX
+    name: Mexico City International Airport
+    country: MX
+    serves: Mexico City (CDMX) and the metropolitan area
+    evidence: &afac
+      - https://www.gob.mx/afac/acciones-y-programas/estadisticas-280404/
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Mexico
+  - {iata: CUN, name: Cancún International Airport, country: MX, serves: Cancún and the Riviera Maya, evidence: *afac}
+  - {iata: GDL, name: Guadalajara International Airport, country: MX, serves: Guadalajara and Jalisco, evidence: *afac}
+  - {iata: MTY, name: Monterrey International Airport, country: MX, serves: Monterrey and Nuevo León, evidence: *afac}
+  - {iata: TIJ, name: Tijuana International Airport, country: MX, serves: Tijuana and Baja California, evidence: *afac}
+  - {iata: SJD, name: Los Cabos International Airport, country: MX, serves: Los Cabos and Baja California Sur, evidence: *afac}
+  - {iata: NLU, name: Felipe Ángeles International Airport, country: MX, serves: Greater Mexico City (Santa Lucía), evidence: *afac}
+  - {iata: PVR, name: Puerto Vallarta International Airport, country: MX, serves: Puerto Vallarta and Riviera Nayarit, evidence: *afac}
+  - {iata: MID, name: Mérida International Airport, country: MX, serves: Mérida and Yucatán, evidence: *afac}
+  - {iata: BJX, name: Bajío International Airport, country: MX, serves: "León, Silao and Guanajuato", evidence: *afac}
+  - {iata: QRO, name: Querétaro Intercontinental Airport, country: MX, serves: Querétaro area, evidence: *afac}
+  - {iata: CUL, name: Culiacán International Airport, country: MX, serves: Culiacán and Sinaloa, evidence: *afac}
+  - {iata: HMO, name: Hermosillo International Airport, country: MX, serves: Hermosillo and Sonora, evidence: *afac}
+  - {iata: CJS, name: Ciudad Juárez International Airport, country: MX, serves: Ciudad Juárez and northern Chihuahua, evidence: *afac}
+  - {iata: CUU, name: Chihuahua International Airport, country: MX, serves: Chihuahua area, evidence: *afac}
+  - {iata: TLC, name: Toluca International Airport, country: MX, serves: Toluca and western Greater Mexico City, evidence: *afac}
+  - {iata: VER, name: Veracruz International Airport, country: MX, serves: Veracruz area, evidence: *afac}
+  - {iata: OAX, name: Oaxaca International Airport, country: MX, serves: Oaxaca area, evidence: *afac}
+sites:
+  - name: Viajes El Corte Inglés México
+    url: https://www.viajeselcorteingles.com.mx/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Mexican travel agency selling beach hotels, flight-plus-hotel packages and tours priced in MXN."
+    evidence:
+      - https://www.viajeselcorteingles.com.mx/
+      - https://www.viajeselcorteingles.com.mx/ofertas-de-viajes/huatulco
+      - https://www.viajeselcorteingles.com.mx/aviso-privacidad
+    status: verified
+    last_verified: 2026-12-29
+  - name: Viajes Palacio
+    url: https://www.viajespalacio.com.mx/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Travel agency of El Palacio de Hierro selling hotels, flight packages and cruises in MXN, taxes included."
+    evidence:
+      - https://www.viajespalacio.com.mx/
+      - https://www.viajespalacio.com.mx/paquetes.html
+    status: verified
+    last_verified: 2026-12-29
+  - name: México Destinos
+    url: https://www.mexicodestinos.com/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Cancún-based Mexican online agency selling domestic hotels, packages and tours in MXN."
+    evidence:
+      - https://www.mexicodestinos.com/
+      - https://www.mexicodestinos.com/cancun/hoteles/hotel-crown-paradise-club-cancun.html
+      - https://www.mexicodestinos.com/politicas/privacidad/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Mundo Joven
+    url: https://mundojoven.com/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Mexican travel agency selling international group tours, flights and packages priced in MXN."
+    evidence:
+      - https://mundojoven.com/
+      - https://mundojoven.com/tours/europa/tour-europa-total-con-vuelo
+      - https://mundojoven.com/politicas-de-privacidad
+    status: verified
+    last_verified: 2026-12-29
+  - name: PriceTravel
+    url: https://www.pricetravel.com/es/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Mexican online agency selling hotels, flights and packages with MXN support; non-Mexican IPs default to USD."
+    evidence:
+      - https://www.pricetravel.com/es/
+      - https://www.pricetravel.com/es/hoteles-en-cancun_d54455
+    status: verified
+    last_verified: 2026-12-29
+  - name: Volaris
+    url: https://www.volaris.com/es-mx/
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Mexican low-cost airline operating domestic and Americas routes. Shows MXN fares on its es-mx site."
+    evidence:
+      - https://www.volaris.com/es-mx/
+      - https://cms.volaris.com/es/informacion-del-sitio/informacion-legal-volaris/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Viva Aerobus
+    url: https://www.vivaaerobus.com/es-mx/
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Mexican low-cost airline based in Monterrey. Base fares in MXN exclude airport taxes (TUA)."
+    evidence:
+      - https://www.vivaaerobus.com/es-mx/
+      - https://www.vivaaerobus.com/es-mx/vuelos-a-merida
+      - https://www.vivaaerobus.com/es-mx/legal/terminos-y-condiciones
+    status: verified
+    last_verified: 2026-12-29
+  - name: Gurú de Viaje
+    url: https://www.gurudeviaje.com/
+    type: deals
+    scope: local
+    rank: 8
+    notes: "Guadalajara-based deal finder and agency publishing discounted flights, hotel packages and tours in MXN."
+    evidence:
+      - https://www.gurudeviaje.com/
+      - https://www.gurudeviaje.com/quienes_somos
+    status: verified
+    last_verified: 2026-12-29
