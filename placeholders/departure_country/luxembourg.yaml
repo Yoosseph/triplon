@@ -1,0 +1,133 @@
+country: Luxembourg
+code: LU
+currency: EUR
+languages: [lb, fr, de]
+airports:
+  - iata: LUX
+    name: Luxembourg Airport
+    country: LU
+    serves: Luxembourg and the surrounding Greater Region
+    evidence:
+      - https://www.lux-airport.lu/
+      - https://www.lux-airport.lu/fly/airlines/
+  - iata: SCN
+    name: Saarbrücken Airport
+    country: DE
+    serves: Luxembourg travellers driving east, about 110 km away
+    evidence:
+      - https://flyscout.lu/airports/
+  - iata: HHN
+    name: Frankfurt-Hahn Airport
+    country: DE
+    serves: Luxembourg travellers using low-cost flights, about 120 km away
+    evidence:
+      - https://flyscout.lu/airports/
+  - iata: CRL
+    name: Brussels South Charleroi Airport
+    country: BE
+    serves: Luxembourg travellers using low-cost flights, about 193 km away
+    evidence:
+      - https://flyscout.lu/airports/
+  - iata: CGN
+    name: Cologne Bonn Airport
+    country: DE
+    serves: Luxembourg travellers, about 215 km away
+    evidence:
+      - https://flyscout.lu/airports/
+  - iata: BRU
+    name: Brussels Airport
+    country: BE
+    serves: Luxembourg travellers using long-haul and European hubs, about 215 km away
+    evidence:
+      - https://flyscout.lu/airports/
+  - iata: FRA
+    name: Frankfurt Airport
+    country: DE
+    serves: Luxembourg travellers using long-haul flights, about 230 km away
+    evidence:
+      - https://flyscout.lu/airports/
+sites:
+  - name: LuxairTours
+    url: https://www.luxairtours.lu/en/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Tour operator of Luxair selling flight and hotel packages from Luxembourg. Shows per-adult and total prices in euros."
+    evidence:
+      - https://www.luxairtours.lu/en/
+      - https://booking.luxairtours.lu/?lang=en&adults=2&children=0&durationstart=7&durationend=7&departuredate=2027-04-01&returndate=2027-10-31&sortBy=Price&sortOrder=asc
+      - https://www.luxairtours.lu/en/information/legal-information/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Voyages Flammang
+    url: https://flammang.lu/en/home/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Luxembourg retail travel agency selling packages, tours and cruises. Listings show per-person prices in euros."
+    evidence:
+      - https://flammang.lu/en/home/
+      - https://flammang.lu/en/travel-offers/
+      - https://flammang.lu/mentions-legales/
+    status: verified
+    last_verified: 2026-12-29
+  - name: ULT (Union Luxembourgeoise de Tourisme)
+    url: https://www.ult.lu/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Luxembourg tour operator for escorted group tours, Luxair flight packages and cruises. Shows per-person prices in euros."
+    evidence:
+      - https://www.ult.lu/
+      - https://www.ult.lu/reise/madeira-hautnah/
+      - https://www.ult.lu/rechtliches/impressum/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Luxair
+    url: https://www.luxair.lu/en/
+    type: flights
+    scope: local
+    rank: 4
+    notes: "National airline flying direct from Luxembourg, also selling flight and hotel city breaks. Fares per adult in euros."
+    evidence:
+      - https://www.luxair.lu/en/
+      - https://www.luxair.lu/en/destinations/rome/
+      - https://www.luxair.lu/en/information/legal-information/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Voyages Emile Weber
+    url: https://www.emile-weber.travel/fr
+    type: package
+    scope: local
+    rank: 5
+    notes: "Luxembourg travel agency under Travel Group Luxembourg selling organised ULT tours and cruises. Shows per-person prices in euros."
+    evidence:
+      - https://www.emile-weber.travel/fr
+      - https://www.emile-weber.travel/fr/thematiques/comment-partir/voyage-en-groupe-organise/sejours-organises-ult
+      - https://www.emile-weber.travel/fr/mentions-legales
+    status: verified
+    last_verified: 2026-12-29
+  - name: We Love to Travel
+    url: https://www.weloveto.travel/en
+    type: package
+    scope: local
+    rank: 6
+    notes: "Luxembourg leisure agency network under Travel Group Luxembourg selling organised ULT tours and cruises. Per-person prices in euros."
+    evidence:
+      - https://www.weloveto.travel/en
+      - https://www.weloveto.travel/en/travel-types/how-travel/group-travel/ult-organised-tours
+      - https://www.weloveto.travel/en/legal-imprint
+    status: verified
+    last_verified: 2026-12-29
+  - name: Demy Schandeler
+    url: https://www.demy.lu/en/
+    type: package
+    scope: local
+    rank: 7
+    notes: "Luxembourg coach and tour operator selling organised tours, Luxair city breaks and cruises. Prices per person in euros."
+    evidence:
+      - https://www.demy.lu/en/
+      - https://www.demy.lu/en/voyages/voyages-catalogues/belfast
+      - https://www.demy.lu/en/mentions-legales
+    status: verified
+    last_verified: 2026-12-29
