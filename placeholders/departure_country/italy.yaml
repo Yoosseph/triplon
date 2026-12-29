@@ -297,7 +297,7 @@ sites:
       - https://www.qualitytravel.it/sivola-archivia-il-2025-con-69-milioni-di-ricavi-e-408-di-crescita/189395
       - https://yougov.com/it-it/articoli/54442-viaggi-di-gruppo-in-italia-un-mercato-in-crescita
     status: verified
-    last_verified: 2026-12-24
+    last_verified: 2026-12-29
   - name: Alpitour
     url: https://www.alpitour.it/
     type: package
@@ -313,7 +313,7 @@ sites:
       - https://www.fondoastoi.it/
     status: unverified
     bot_check: true
-    last_verified: 2026-12-24
+    last_verified: 2026-12-29
   - name: Eden Viaggi
     url: https://www.edenviaggi.it/
     type: package
@@ -327,4 +327,4 @@ sites:
       - https://www.fondoastoi.it/
     status: unverified
     bot_check: true
-    last_verified: 2026-12-24
+    last_verified: 2026-12-29
