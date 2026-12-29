@@ -1,0 +1,104 @@
+country: Monaco
+code: MC
+currency: EUR
+languages: [fr]
+airports:
+  - iata: NCE
+    name: Nice Côte d'Azur Airport
+    country: FR
+    serves: Monaco, as the main airport about 30 km away by bus, train or helicopter
+    evidence:
+      - https://www.visitmonaco.com/preparez-votre-sejour/acces-et-transport/arriver-en-principaute/arriver-en-avion
+      - https://en.wikipedia.org/wiki/Nice_C%C3%B4te_d'Azur_Airport
+  - iata: GOA
+    name: Genoa Airport
+    country: IT
+    serves: Monaco travellers driving east into Liguria, about 137 km away
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Italy
+  - iata: MRS
+    name: Marseille Provence Airport
+    country: FR
+    serves: Monaco travellers using wider Provence routes, about 181 km away
+    evidence:
+      - https://en.wikipedia.org/wiki/Marseille_Provence_Airport
+sites:
+  - name: FRAM
+    url: https://www.fram.fr/
+    type: package
+    scope: local
+    rank: 1
+    notes: "French tour operator with packages departing Nice. From-prices in euros exclude fuel surcharges and booking fees."
+    evidence:
+      - https://www.fram.fr/
+      - https://www.fram.fr/vacances-sejour-pas-cher/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Promovacances
+    url: https://www.promovacances.com/
+    type: package
+    scope: local
+    rank: 2
+    notes: "French online agency with packages departing Nice. From-prices in euros exclude fuel surcharges and booking fees."
+    evidence:
+      - https://www.promovacances.com/
+      - https://www.promovacances.com/vacances-sejour-pas-cher/
+    status: verified
+    last_verified: 2026-12-29
+  - name: TUI France
+    url: https://www.tui.fr/
+    type: package
+    scope: local
+    rank: 3
+    notes: "French tour operator behind Club Marmara and Club Lookéa, departing Nice. Shows from-prices per person in euros."
+    evidence:
+      - https://www.tui.fr/
+      - https://www.tui.fr/mentions-legales/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Ôvoyages
+    url: https://www.ovoyages.com/
+    type: package
+    scope: local
+    rank: 4
+    notes: "French tour operator selling Ôclub packages and tours from Nice. Shows from-prices per person in euros."
+    evidence:
+      - https://www.ovoyages.com/
+      - https://www.ovoyages.com/destination-pas-cher-sejour
+      - https://www.ovoyages.com/mentions-legales
+    status: verified
+    last_verified: 2026-12-29
+  - name: Voyages E.Leclerc
+    url: https://www.voyages.leclerc/
+    type: package
+    scope: local
+    rank: 5
+    notes: "French travel agency selling packages, clubs and cruises from several operators. Shows from-prices per person in euros."
+    evidence:
+      - https://www.voyages.leclerc/
+      - https://www.voyages.leclerc/mentions-legales
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-29
+  - name: Carrefour Voyages
+    url: https://voyages.carrefour.fr/
+    type: package
+    scope: local
+    rank: 6
+    notes: "French travel agency selling packages, flights, hotels and cruises. Shows from-prices per person in euros."
+    evidence:
+      - https://voyages.carrefour.fr/
+      - https://voyages.carrefour.fr/accueil/mentions-legales
+    status: verified
+    last_verified: 2026-12-29
+  - name: Monaco Voyages
+    url: https://www.monacovoyages.com/
+    type: package
+    scope: local
+    rank: 7
+    notes: "Local Monaco travel agency selling packages and small-group tours departing Nice. Shows per-person prices in euros."
+    evidence:
+      - https://www.monacovoyages.com/
+      - https://www.monacovoyages.com/product/Essentiel-d-Islande-en-petit-groupe-IS530B
+    status: verified
+    last_verified: 2026-12-29
