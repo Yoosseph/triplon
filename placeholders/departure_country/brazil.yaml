@@ -1,0 +1,117 @@
+country: Brazil
+code: BR
+currency: BRL
+languages: [pt]
+airports:
+  - iata: GRU
+    name: São Paulo/Guarulhos International Airport
+    country: BR
+    serves: São Paulo and international long-haul flights
+    evidence: &airports
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Brazil
+      - https://en.wikipedia.org/wiki/List_of_airports_in_Brazil
+  - {iata: CGH, name: São Paulo-Congonhas Airport, country: BR, serves: São Paulo domestic routes, evidence: *airports}
+  - {iata: BSB, name: Brasília International Airport, country: BR, serves: Brasília and central Brazil, evidence: *airports}
+  - {iata: VCP, name: Viracopos International Airport, country: BR, serves: Campinas and interior São Paulo state, evidence: *airports}
+  - {iata: SDU, name: Santos Dumont Airport, country: BR, serves: Rio de Janeiro domestic routes, evidence: *airports}
+  - {iata: CNF, name: Belo Horizonte International Airport, country: BR, serves: Belo Horizonte and Minas Gerais, evidence: *airports}
+  - {iata: REC, name: Recife/Guararapes International Airport, country: BR, serves: Recife and Pernambuco, evidence: *airports}
+  - {iata: POA, name: Salgado Filho Porto Alegre International Airport, country: BR, serves: Porto Alegre and Rio Grande do Sul, evidence: *airports}
+  - {iata: SSA, name: Salvador International Airport, country: BR, serves: Salvador and Bahia, evidence: *airports}
+  - {iata: GIG, name: Rio de Janeiro/Galeão International Airport, country: BR, serves: Rio de Janeiro international and domestic routes, evidence: *airports}
+  - {iata: FOR, name: Fortaleza International Airport, country: BR, serves: Fortaleza and Ceará, evidence: *airports}
+  - {iata: CWB, name: Afonso Pena International Airport, country: BR, serves: Curitiba and Paraná, evidence: *airports}
+  - {iata: FLN, name: Hercílio Luz International Airport, country: BR, serves: Florianópolis and Santa Catarina, evidence: *airports}
+  - {iata: BEL, name: Belém/Val-de-Cans International Airport, country: BR, serves: Belém and Pará, evidence: *airports}
+  - {iata: GYN, name: Goiânia Santa Genoveva International Airport, country: BR, serves: Goiânia and Goiás, evidence: *airports}
+  - {iata: CGB, name: Marechal Rondon International Airport, country: BR, serves: Cuiabá and Mato Grosso, evidence: *airports}
+  - {iata: MAO, name: Eduardo Gomes International Airport, country: BR, serves: Manaus and Amazonas, evidence: *airports}
+sites:
+  - name: CVC
+    url: https://www.cvc.com.br/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Major Brazilian travel agency selling packages, flights, hotels and cruises in BRL, with instalment options."
+    evidence:
+      - https://www.cvc.com.br/
+      - https://www.cvc.com.br/passagens-aereas
+    status: verified
+    last_verified: 2026-12-29
+  - name: Azul Viagens
+    url: https://www.azulviagens.com.br/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Azul airline's tour operator selling flight-plus-hotel packages and cruises in BRL, with instalment payments."
+    evidence:
+      - https://www.azulviagens.com.br/
+      - https://www.azulviagens.com.br/quem-somos
+    status: verified
+    last_verified: 2026-12-29
+  - name: LATAM Airlines Brasil
+    url: https://www.latamairlines.com/br/pt
+    type: flights
+    scope: local
+    rank: 3
+    notes: "Major Brazilian airline selling domestic and international flights, hotels and packages in BRL."
+    evidence:
+      - https://www.latamairlines.com/br/pt
+      - https://www.latamairlines.com/br/pt/ofertas
+    status: verified
+    last_verified: 2026-12-29
+  - name: GOL Linhas Aéreas
+    url: https://www.voegol.com.br/
+    type: flights
+    scope: local
+    rank: 4
+    notes: "Major Brazilian domestic and regional airline showing airfares in BRL."
+    evidence:
+      - https://www.voegol.com.br/
+      - https://www.voegol.com.br/br/voos
+    status: verified
+    last_verified: 2026-12-29
+  - name: Vai de Promo
+    url: https://www.vaidepromo.com.br/
+    type: flights
+    scope: local
+    rank: 5
+    notes: "Brazilian online travel agency selling domestic and international flights in BRL."
+    evidence:
+      - https://www.vaidepromo.com.br/
+      - https://www.vaidepromo.com.br/passagens-aereas/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Passagens Promo
+    url: https://passagenspromo.com.br/passagens-aereas/
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Brazilian online airfare agency by Oner Travel displaying per-adult fares in BRL."
+    evidence:
+      - https://passagenspromo.com.br/passagens-aereas/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Melhores Destinos
+    url: https://www.melhoresdestinos.com.br/
+    type: deals
+    scope: local
+    rank: 7
+    notes: "Brazilian travel deals site publishing airfare and package promotions in BRL. Booking happens on partner sites."
+    evidence:
+      - https://www.melhoresdestinos.com.br/
+      - https://www.melhoresdestinos.com.br/sobre-o-melhores-destinos
+    status: verified
+    last_verified: 2026-12-29
+  - name: Maxmilhas
+    url: https://www.maxmilhas.com.br/
+    type: flights
+    scope: local
+    rank: 8
+    notes: "Brazilian miles-based airfare and resort marketplace quoting BRL prices; company filed for judicial recovery in 2023."
+    evidence:
+      - https://www.maxmilhas.com.br/
+      - https://www.maxmilhas.com.br/lp/resorts
+      - https://www.maxmilhas.com.br/terms/privacy-policy
+    status: verified
+    last_verified: 2026-12-29
