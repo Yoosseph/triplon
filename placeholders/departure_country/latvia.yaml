@@ -1,0 +1,96 @@
+country: Latvia
+code: LV
+currency: EUR
+languages: [lv]
+airports:
+  - iata: RIX
+    name: Riga International Airport
+    country: LV
+    serves: Riga and most of Latvia
+    evidence:
+      - https://www.riga-airport.com/en
+      - https://www.riga-airport.com/en/destinations
+  - iata: TLL
+    name: Tallinn Airport
+    country: EE
+    serves: Northern Latvia travellers using nearby Estonian flights
+    evidence:
+      - https://airport.ee/en/
+sites:
+  - name: Novatours
+    url: https://www.novatours.lv/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Latvian charter and package tour operator offering beach, ski and exotic holidays from Riga; PTAC licence T-2019-16."
+    evidence:
+      - https://www.novatours.lv/
+      - https://www.novatours.lv/ziemas-sezona-2026
+    status: verified
+    last_verified: 2026-12-29
+  - name: TEZ TOUR Latvija
+    url: https://www.teztour.lv/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Latvian package tour operator selling charter holidays from Riga with flights and hotels in euros."
+    evidence:
+      - https://www.teztour.lv/
+      - https://www.teztour.lv/page/about-us.lv.html
+    status: verified
+    last_verified: 2026-12-29
+  - name: Join UP! Baltic
+    url: https://joinup.lv/lv
+    type: package
+    scope: local
+    rank: 3
+    notes: "Baltic tour operator offering charter package holidays from Riga to Egypt, Turkey and Mediterranean resorts in euros."
+    evidence:
+      - https://joinup.lv/lv
+    status: verified
+    last_verified: 2026-12-29
+  - name: Ceļojumu Bode
+    url: https://www.celojumubode.lv/lv/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Latvian travel agency and tour operator selling package, air and bus tours in euros; PTAC licence T-2018-27."
+    evidence:
+      - https://www.celojumubode.lv/lv/
+      - https://www.celojumubode.lv/lv/celojumi/avio
+      - https://www.celojumubode.lv/lv/rekviziti
+    status: verified
+    last_verified: 2026-12-29
+  - name: Vanilla Travel
+    url: https://vanillatravel.lv/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Latvian leisure travel agency selling package holidays, cruises and exotic trips in euros; PTAC licence T-2019-93."
+    evidence:
+      - https://vanillatravel.lv/
+      - https://vanillatravel.lv/par-mums
+    status: verified
+    last_verified: 2026-12-29
+  - name: Impro Ceļojumi
+    url: https://impro.lv/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Latvian tour operator selling guided cultural, sightseeing, active and cruise group tours in euros."
+    evidence:
+      - https://impro.lv/
+      - https://impro.lv/c_article.php?id=5
+    status: verified
+    last_verified: 2026-12-29
+  - name: airBaltic
+    url: https://www.airbaltic.com/lv/index
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Latvia's flag carrier based at Riga Airport, operating direct and connecting flights across Europe and the Middle East."
+    evidence:
+      - https://www.airbaltic.com/lv/index
+      - https://www.airbaltic.com/lv/lidojumi/lidojumi-uz-londonu
+    status: verified
+    last_verified: 2026-12-29
