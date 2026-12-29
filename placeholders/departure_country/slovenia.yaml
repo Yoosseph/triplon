@@ -1,0 +1,154 @@
+country: Slovenia
+code: SI
+currency: EUR
+languages: [sl]
+airports:
+  - iata: LJU
+    name: Ljubljana Jože Pučnik Airport
+    country: SI
+    serves: Ljubljana and all of Slovenia
+    evidence:
+      - https://www.lju-airport.si/sl/
+      - https://www.nomago.si/prevoz-letalisce
+  - iata: VCE
+    name: Venice Marco Polo Airport
+    country: IT
+    serves: Western and central Slovenia, connected by direct airport shuttles
+    evidence:
+      - https://www.nomago.si/prevoz-letalisce
+      - https://izletnadlani.com/
+  - iata: TSF
+    name: Treviso Airport
+    country: IT
+    serves: Western and central Slovenia for low-cost flights
+    evidence:
+      - https://www.nomago.si/prevoz-letalisce
+      - https://izletnadlani.com/prvomajska-valencia-7-noci-letalo-nastanitev-ze-za-465-eur-na-osebo/
+  - iata: TRS
+    name: Trieste Airport
+    country: IT
+    serves: Primorska and western Slovenia
+    evidence:
+      - https://www.nomago.si/prevoz-letalisce
+      - https://izletnadlani.com/
+  - iata: ZAG
+    name: Zagreb Airport
+    country: HR
+    serves: Eastern and central Slovenia, connected by direct airport shuttles
+    evidence:
+      - https://www.nomago.si/prevoz-letalisce
+      - https://www.nomago.si/potovanja
+  - iata: GRZ
+    name: Graz Airport
+    country: AT
+    serves: Maribor and north-eastern Slovenia
+    evidence:
+      - https://www.nomago.si/prevoz-letalisce
+  - iata: VIE
+    name: Vienna Airport
+    country: AT
+    serves: Eastern Slovenia and long-haul travellers
+    evidence:
+      - https://www.nomago.si/prevoz-letalisce
+      - https://izletnadlani.com/prvomajska-valencia-7-noci-letalo-nastanitev-ze-za-465-eur-na-osebo/
+  - iata: KLU
+    name: Klagenfurt Airport
+    country: AT
+    serves: Northern Slovenia near the Austrian border
+    evidence:
+      - https://izletnadlani.com/kam-lahko-poletite-z-letalisca-celovec/
+sites:
+  - name: Kompas
+    url: https://www.kompas.si/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Major Slovenian tour operator selling guided tours, Mediterranean holidays, cruises and flights. Shows per-person prices in euros."
+    evidence:
+      - https://www.kompas.si/
+      - https://www.kompas.si/potovanja/
+      - https://www.kompas.si/o-nas/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Palma
+    url: https://www.palma.si/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Celje-based Slovenian tour operator and IATA agency selling charter packages, cruises and guided tours. Prices per person in euros."
+    evidence:
+      - https://www.palma.si/
+      - https://www.palma.si/ponudba/
+      - https://www.palma.si/o-podjetju/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Relax Turizem
+    url: https://www.relax.si/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Slovenian holiday operator selling Adriatic and Mediterranean packages with Ljubljana charters. Shows per-person euro prices; booking fee extra."
+    evidence:
+      - https://www.relax.si/
+      - https://www.relax.si/potovanje/1337-mini-montenegro-tura
+      - https://www.relax.si/vsebina/o-druzbi-relax-turizem
+    status: verified
+    last_verified: 2026-12-29
+  - name: Počitnice.si
+    url: https://www.pocitnice.si/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Slovenian agency comparing flight and hotel packages from Ljubljana and nearby foreign airports. Shows per-adult prices in euros."
+    evidence:
+      - https://www.pocitnice.si/
+      - https://www.pocitnice.si/last-minute
+      - https://www.pocitnice.si/turisticna-agencija
+    status: verified
+    last_verified: 2026-12-29
+  - name: Agencija Oskar
+    url: https://www.agencija-oskar.si/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Slovenian agency for guided group tours, adventure trips and Ljubljana flight packages. Shows from-prices per person in euros."
+    evidence:
+      - https://www.agencija-oskar.si/
+      - https://www.agencija-oskar.si/kanarski-otoki/kanarski-oddih-gran-canaria-iz-ljubljane/
+      - https://www.agencija-oskar.si/o-agenciji/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Nomago Travel
+    url: https://www.nomago.si/potovanja
+    type: package
+    scope: local
+    rank: 6
+    notes: "Slovenian travel and shuttle provider selling guided tours, flights and ski packages. Shows per-person prices in euros."
+    evidence:
+      - https://www.nomago.si/potovanja
+      - https://www.nomago.si/potovanja/produkt/istanbul-mesto-dveh-celin255
+      - https://www.nomago.si/o-nas/osebna-izkaznica
+    status: verified
+    last_verified: 2026-12-29
+  - name: Megabon
+    url: https://www.megabon.eu/sl/
+    type: deals
+    scope: local
+    rank: 7
+    notes: "Hotel voucher and spa break deal portal for Slovenia, Croatia and nearby countries. Shows stay prices in euros."
+    evidence:
+      - https://www.megabon.eu/sl/
+      - https://www.megabon.eu/sl/p/strani/pogoji-poslovanja
+    status: verified
+    last_verified: 2026-12-29
+  - name: Izlet na dlani
+    url: https://izletnadlani.com/
+    type: deals
+    scope: local
+    rank: 8
+    notes: "Slovenian deal blog publishing cheap flights and packages from Ljubljana and nearby foreign airports. Booking happens elsewhere."
+    evidence:
+      - https://izletnadlani.com/
+      - https://izletnadlani.com/o-nas/
+    status: verified
+    last_verified: 2026-12-29
