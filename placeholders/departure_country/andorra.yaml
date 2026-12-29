@@ -1,0 +1,114 @@
+country: Andorra
+code: AD
+currency: EUR
+languages: [ca, es, fr]
+airports:
+  - iata: BCN
+    name: Josep Tarradellas Barcelona-El Prat Airport
+    country: ES
+    serves: Andorra, reached by direct daily airport coaches about 200 km away
+    evidence:
+      - https://visitandorra.com/ca/informacio-per-al-visitant/com-arribar/
+      - https://www.busandorra.com/barcelona
+  - iata: TLS
+    name: Toulouse-Blagnac Airport
+    country: FR
+    serves: Andorra, reached by direct daily airport coaches about 195 km away
+    evidence:
+      - https://visitandorra.com/ca/informacio-per-al-visitant/com-arribar/
+      - https://www.busandorra.com/andorra-fran%C3%A7a
+  - iata: LEU
+    name: Andorra-La Seu d'Urgell Airport
+    country: ES
+    serves: Andorra, about 12 km across the Spanish border, with regional flights
+    evidence:
+      - https://visitandorra.com/ca/informacio-per-al-visitant/com-arribar/
+      - https://www.busandorra.com/aeroport
+      - https://ca.chalair.fr/destinations/andorre
+  - iata: GRO
+    name: Girona-Costa Brava Airport
+    country: ES
+    serves: Andorra travellers using low-cost flights from Catalonia
+    evidence:
+      - https://visitandorra.com/ca/informacio-per-al-visitant/com-arribar/
+  - iata: REU
+    name: Reus Airport
+    country: ES
+    serves: Andorra travellers using flights from southern Catalonia
+    evidence:
+      - https://visitandorra.com/ca/informacio-per-al-visitant/com-arribar/
+  - iata: PGF
+    name: Perpignan-Rivesaltes Airport
+    country: FR
+    serves: Andorra travellers using flights from southern France
+    evidence:
+      - https://visitandorra.com/ca/informacio-per-al-visitant/com-arribar/
+sites:
+  - name: Viajes El Corte Inglés
+    url: https://www.viajeselcorteingles.es/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Spanish travel agency used from Barcelona departures. Sells flight and hotel packages, tours and cruises in euros."
+    evidence:
+      - https://www.viajeselcorteingles.es/
+      - https://www.viajeselcorteingles.es/ayuda.html
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-29
+  - name: Logitravel
+    url: https://www.logitravel.com/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Spanish online agency for packages, cruises, tours and hotels from Barcelona. Shows from-prices in euros."
+    evidence:
+      - https://www.logitravel.com/
+      - https://www.logitravel.com/legal/aviso-legal/
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-29
+  - name: FRAM
+    url: https://www.fram.fr/
+    type: package
+    scope: local
+    rank: 3
+    notes: "French tour operator with packages from Toulouse. From-prices in euros exclude fuel surcharges and booking fees."
+    evidence:
+      - https://www.fram.fr/
+      - https://www.fram.fr/information/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Vueling
+    url: https://www.vueling.com/ca
+    type: flights
+    scope: local
+    rank: 4
+    notes: "Main short-haul airline at Barcelona, with a Catalan interface. Shows from-prices for flights and packages."
+    evidence:
+      - https://www.vueling.com/ca
+      - https://www.vueling.com/ca/atencio-al-client/condicions-d-us-del-lloc-web
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-29
+  - name: Viatges Regina
+    url: https://viajesregina.bookingfax.com/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Andorran agency of Grup Andbus. Lists holiday packages from Barcelona and Madrid in euros; booking is by inquiry."
+    evidence:
+      - https://viajesregina.bookingfax.com/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Esquiades.com
+    url: https://www.esquiades.com/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Spanish agency for ski and mountain hotel breaks across Andorra and the Pyrenees. Shows from-prices per person."
+    evidence:
+      - https://www.esquiades.com/
+      - https://www.esquiades.com/condiciones
+    status: verified
+    last_verified: 2026-12-29
