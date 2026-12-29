@@ -1,0 +1,127 @@
+country: Liechtenstein
+code: LI
+currency: CHF
+languages: [de]
+airports:
+  - iata: ZRH
+    name: Zurich Airport
+    country: CH
+    serves: Liechtenstein, as the main international hub about 115 km away
+    evidence:
+      - https://en.wikipedia.org/wiki/Liechtenstein
+      - https://peoples.ch/airport-st-gallen-altenrhein/anreise-und-parken/anfahrt/entfernungen-zum-flughafen
+  - iata: ACH
+    name: St. Gallen-Altenrhein Airport
+    country: CH
+    serves: Liechtenstein, about 53 km away, mainly Vienna and seasonal holiday flights
+    evidence:
+      - https://peoples.ch/airport-st-gallen-altenrhein/anreise-und-parken/anfahrt/entfernungen-zum-flughafen
+      - https://www.jojo-reisen.li/reisen-ab-altenrhein
+  - iata: FDH
+    name: Friedrichshafen Airport
+    country: DE
+    serves: Liechtenstein, about 85 km away
+    evidence:
+      - https://en.wikipedia.org/wiki/Liechtenstein
+      - https://peoples.ch/airport-st-gallen-altenrhein/anreise-und-parken/anfahrt/entfernungen-zum-flughafen
+  - iata: FMM
+    name: Memmingen Airport
+    country: DE
+    serves: Liechtenstein, about 122 km away
+    evidence:
+      - https://peoples.ch/airport-st-gallen-altenrhein/anreise-und-parken/anfahrt/entfernungen-zum-flughafen
+      - https://www.rome2rio.com/s/Memmingen-Airport-FMM/Liechtenstein
+  - iata: INN
+    name: Innsbruck Airport
+    country: AT
+    serves: Liechtenstein, about 164 km away via Vorarlberg
+    evidence:
+      - https://www.rome2rio.com/de/s/Flughafen-Innsbruck-INN/Liechtenstein
+  - iata: BSL
+    name: EuroAirport Basel Mulhouse Freiburg
+    country: FR
+    serves: Liechtenstein travellers using Swiss package departures from Basel
+    evidence:
+      - https://www.rome2rio.com/de/s/Liechtenstein/Flughafen-EuroAirport-Basel-Mulhouse-Freiburg-EAP
+      - https://www.hotelplan.ch/ferien/suchen
+sites:
+  - name: HolidayCheck
+    url: https://www.holidaycheck.ch/
+    type: comparison
+    scope: local
+    rank: 1
+    notes: "Swiss package and hotel comparison used in Liechtenstein. Prices in CHF; some offers charge in EUR."
+    evidence:
+      - https://www.holidaycheck.ch/
+      - https://www.holidaycheck.ch/impressum
+    status: verified
+    last_verified: 2026-12-29
+  - name: Hotelplan
+    url: https://www.hotelplan.ch/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Swiss tour operator with departures from Zurich, Basel and Altenrhein. Dated per-person prices in CHF."
+    evidence:
+      - https://www.hotelplan.ch/ferien/suchen
+      - https://garantiefonds.ch/teilnehmer/teilnehmer-am-garantiefonds
+    status: verified
+    last_verified: 2026-12-29
+  - name: TUI Suisse
+    url: https://www.tui.ch/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Swiss tour operator selling packages from Zurich, Basel and Geneva. Homepage shows from-prices in CHF."
+    evidence:
+      - https://www.tui.ch/de/
+      - https://www.tui.ch/de/impressum/
+      - https://garantiefonds.ch/teilnehmer/teilnehmer-am-garantiefonds
+    status: verified
+    last_verified: 2026-12-29
+  - name: Migros Ferien
+    url: https://www.migros-ferien.ch/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Swiss package brand of DERTOUR Suisse departing Zurich, Basel and Altenrhein. Shows from-prices in CHF."
+    evidence:
+      - https://www.migros-ferien.ch/
+      - https://www.migros-ferien.ch/impressum
+    status: verified
+    last_verified: 2026-12-29
+  - name: ITS Coop Travel
+    url: https://www.itscoop.ch/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Swiss beach packages and tours, including Friedrichshafen departures. Shows total and per-person CHF prices."
+    evidence:
+      - https://www.itscoop.ch/
+      - https://garantiefonds.ch/teilnehmer/teilnehmer-am-garantiefonds
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-29
+  - name: Helvetic Tours
+    url: https://www.helvetictours.ch/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Swiss sun packages from Zurich, Basel and Geneva with per-person CHF prices. Brand of DERTOUR Suisse."
+    evidence:
+      - https://www.helvetictours.ch/
+      - https://www.helvetictours.ch/impressum
+      - https://garantiefonds.ch/teilnehmer/teilnehmer-am-garantiefonds
+    status: verified
+    last_verified: 2026-12-29
+  - name: Kuoni
+    url: https://www.kuoni.ch/
+    type: package
+    scope: local
+    rank: 7
+    notes: "Swiss tour operator for round trips and packages with per-person CHF prices. Part of DERTOUR Group."
+    evidence:
+      - https://www.kuoni.ch/
+      - https://garantiefonds.ch/teilnehmer/teilnehmer-am-garantiefonds
+    status: verified
+    last_verified: 2026-12-29
