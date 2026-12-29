@@ -1,0 +1,148 @@
+country: Lithuania
+code: LT
+currency: EUR
+languages: [lt]
+airports:
+  - iata: VNO
+    name: Vilnius Airport
+    country: LT
+    serves: Vilnius and eastern Lithuania
+    evidence:
+      - https://skrendu.lt/lt/cheap-flights/ow/Vilnius-VNO
+      - https://www.novaturas.lt/paskutine-minute
+  - iata: KUN
+    name: Kaunas Airport
+    country: LT
+    serves: Kaunas and central Lithuania
+    evidence:
+      - https://skrendu.lt/lt/cheap-flights/ow/Kaunas-KUN
+      - https://www.coraltravel.lt/
+  - iata: PLQ
+    name: Palanga Airport
+    country: LT
+    serves: Palanga, Klaipėda and western Lithuania
+    evidence:
+      - https://skrendu.lt/lt/cheap-flights/ow/Palanga-PLQ
+      - https://www.makalius.lt/paskutine-minute/
+  - iata: RIX
+    name: Riga International Airport
+    country: LV
+    serves: Northern Lithuania travellers using nearby Latvian flights
+    evidence:
+      - https://skrendu.lt/lt/cheap-flights/ow/Ryga-RIX
+      - https://www.itaka.lt/paskutine-minute/
+  - iata: WAW
+    name: Warsaw Chopin Airport
+    country: PL
+    serves: Southern Lithuania travellers using charter and long-haul flights from Warsaw
+    evidence:
+      - https://skrendu.lt/lt/cheap-flights/ow/Varsuva-WAW
+      - https://www.itaka.lt/
+sites:
+  - name: Novaturas
+    url: https://www.novaturas.lt/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Lithuanian tour operator selling charter packages and sightseeing tours from Vilnius in euros, backed by Euroins AD guarantee."
+    evidence:
+      - https://www.novaturas.lt/
+      - https://www.novaturas.lt/paskutine-minute
+    status: verified
+    last_verified: 2026-12-29
+  - name: TEZ TOUR Lithuania
+    url: https://www.teztour.lt/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Tour operator active in Lithuania since 2003, selling charter beach packages and last-minute trips from Vilnius in euros."
+    evidence:
+      - https://www.teztour.lt/
+      - https://atostogos.teztour.lt/paskutine-minute
+      - https://www.teztour.lt/apie-mus.lt.html
+    status: verified
+    last_verified: 2026-12-29
+  - name: Coral Travel Lithuania
+    url: https://www.coraltravel.lt/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Licensed Lithuanian tour operator offering package holidays from Vilnius and Kaunas in euros, backed by SEB bank guarantee."
+    evidence:
+      - https://www.coraltravel.lt/
+      - https://www.coraltravel.lt/last-min/
+      - https://www.coraltravel.lt/where-to-buy/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Join UP! Lithuania
+    url: https://joinup.lt/lt
+    type: package
+    scope: local
+    rank: 4
+    notes: "Baltic tour operator with a Vilnius office selling euro package holidays and last-minute trips, backed by Euroins AD guarantee."
+    evidence:
+      - https://joinup.lt/lt
+      - https://joinup.lt/lt/last-minute
+      - https://joinup.lt/lt/license-and-company-details
+    status: verified
+    last_verified: 2026-12-29
+  - name: ITAKA Lietuva
+    url: https://www.itaka.lt/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Lithuanian subsidiary of Polish tour operator ITAKA selling euro package holidays from Vilnius, Riga and Warsaw."
+    evidence:
+      - https://www.itaka.lt/
+      - https://www.itaka.lt/paskutine-minute/
+      - https://www.itaka.lt/kontaktai/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Makalius
+    url: https://www.makalius.lt/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Lithuanian travel agency and tour operator selling euro holiday packages, bus tours and last-minute trips; SEB bank guarantee."
+    evidence:
+      - https://www.makalius.lt/
+      - https://www.makalius.lt/paskutine-minute/
+      - https://www.makalius.lt/kontaktai/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Estravel Vilnius
+    url: https://estravel.lt/
+    type: package
+    scope: local
+    rank: 7
+    notes: "Vilnius-based IATA travel agency and tour operator selling leisure packages, cruises and business travel in euros."
+    evidence:
+      - https://estravel.lt/
+      - https://estravel.lt/keliones/
+      - https://estravel.lt/estravel-apie-mus/
+    status: verified
+    last_verified: 2026-12-29
+  - name: West Express
+    url: https://www.westexpress.lt/
+    type: package
+    scope: local
+    rank: 8
+    notes: "Licensed Lithuanian travel agency selling multi-operator package holidays, cruises, flights and last-minute trips in euros."
+    evidence:
+      - https://www.westexpress.lt/
+      - https://www.westexpress.lt/paskutine-minute
+      - https://www.westexpress.lt/p/rekvizitai
+    status: verified
+    last_verified: 2026-12-29
+  - name: Skrendu.lt
+    url: https://skrendu.lt/
+    type: flights
+    scope: local
+    rank: 9
+    notes: "Lithuanian online flight agency operated by Baltic Tours Group, selling euro airfares from VNO, KUN, PLQ, RIX and WAW."
+    evidence:
+      - https://skrendu.lt/
+      - https://skrendu.lt/lt/cheap-flights/ow/Vilnius-VNO
+      - https://skrendu.lt/lt/about
+    status: verified
+    last_verified: 2026-12-29
