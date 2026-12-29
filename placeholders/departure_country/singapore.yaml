@@ -1,0 +1,125 @@
+country: Singapore
+code: SG
+currency: SGD
+languages: [en, zh, ms, ta]
+airports:
+  - iata: SIN
+    name: Singapore Changi Airport
+    country: SG
+    serves: Singapore, as the main international hub with four terminals
+    evidence:
+      - https://www.changiairport.com/
+      - https://www.changiairport.com/en/corporate/about-us.html
+  - iata: XSP
+    name: Seletar Airport
+    country: SG
+    serves: Singapore regional turboprop flights to Malaysia
+    evidence:
+      - https://www.seletarairport.com/
+  - iata: JHB
+    name: Senai International Airport
+    country: MY
+    serves: Singapore travellers crossing to Johor Bahru for domestic Malaysian and regional flights
+    evidence:
+      - https://www.senaiairport.com/To-From-The-Airport/By-Bus
+sites:
+  - name: EU Holidays
+    url: https://www.euholidays.com.sg/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Licensed Singapore tour operator (TA02047) selling Europe and worldwide group tour packages. Shows per-person prices in SGD."
+    evidence:
+      - https://www.euholidays.com.sg/
+      - https://www.euholidays.com.sg/collections/featured-tours
+      - https://www.euholidays.com.sg/tnc
+    status: verified
+    last_verified: 2026-12-29
+  - name: CTC Travel
+    url: https://ctc.com.sg/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Licensed Singapore travel agency (TA00704) selling group tours, flexible holidays and cruises. Shows per-person prices in SGD."
+    evidence:
+      - https://ctc.com.sg/
+      - https://ctc.com.sg/group-tour
+    status: verified
+    last_verified: 2026-12-29
+  - name: Agoda
+    url: https://www.agoda.com/en-sg/
+    type: hotels
+    scope: local
+    rank: 3
+    notes: "Singapore-headquartered hotel and travel booking site displaying nightly rates in SGD and flights across Asia and worldwide."
+    evidence:
+      - https://www.agoda.com/en-sg/
+      - https://www.agoda.com/en-sg/city/singapore-sg.html?currency=SGD
+    status: verified
+    last_verified: 2026-12-29
+  - name: Nam Ho Travel
+    url: https://namho.com.sg/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Licensed Singapore travel agency (TA00140) selling Asia and worldwide group tours, packages and cruises in SGD."
+    evidence:
+      - https://namho.com.sg/
+      - https://namho.com.sg/group-tour/10d7n-magical-turkiye
+    status: verified
+    last_verified: 2026-12-29
+  - name: Traveloka
+    url: https://www.traveloka.com/en-sg
+    type: package
+    scope: local
+    rank: 5
+    notes: "Southeast Asian travel booking platform with a Singapore portal showing flights, hotels and packages in SGD."
+    evidence:
+      - https://www.traveloka.com/en-sg
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-29
+  - name: Scoot
+    url: https://www.flyscoot.com/en
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Singapore-based low-cost airline in the SIA Group operating regional and medium-haul flights from Changi in SGD."
+    evidence:
+      - https://www.flyscoot.com/en
+    status: verified
+    last_verified: 2026-12-29
+  - name: Singapore Airlines
+    url: https://www.singaporeair.com/en_UK/sg/home/
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Singapore's flag carrier operating international flights from Changi Airport with a localized Singapore booking portal in SGD."
+    evidence:
+      - https://www.singaporeair.com/en_UK/sg/home/
+      - https://www.singaporeair.com/en_UK/sg/special-offers/flight-from-Singapore/
+    status: verified
+    last_verified: 2026-12-29
+  - name: PriceBreaker
+    url: https://www.pricebreaker.travel/
+    type: package
+    scope: local
+    rank: 8
+    notes: "Licensed Singapore travel agency (TA00249, Pacific Arena) selling cruises, resort stays and packages priced per person in SGD."
+    evidence:
+      - https://www.pricebreaker.travel/
+      - https://www.pricebreaker.travel/cruises/royal-caribbean-international
+    status: verified
+    last_verified: 2026-12-29
+  - name: SA Tours
+    url: https://www.satours.com/
+    type: package
+    scope: local
+    rank: 9
+    notes: "Licensed Singapore travel agency (TA00611) selling group and outbound tour packages departing Singapore in SGD."
+    evidence:
+      - https://www.satours.com/
+      - https://www.satours.com/6d-da-nang-hoi-an-hue-ba-na-hills/
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-29
