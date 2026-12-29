@@ -1,0 +1,105 @@
+country: San Marino
+code: SM
+currency: EUR
+languages: [it]
+airports:
+  - iata: RMI
+    name: Rimini and San Marino Federico Fellini Airport
+    country: IT
+    serves: San Marino, as the closest airport about 27 km away
+    evidence:
+      - https://riminiairport.com/en/
+  - iata: BLQ
+    name: Bologna Airport
+    country: IT
+    serves: San Marino, as the main international hub about 132 km away
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Italy
+      - https://www.veratour.it/offerte-speciali/egitto.cfm
+  - iata: AOI
+    name: Ancona Airport
+    country: IT
+    serves: San Marino, about 115 km south along the Adriatic coast
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Italy
+  - iata: FRL
+    name: Forlì Airport
+    country: IT
+    serves: San Marino and nearby Romagna
+    evidence:
+      - https://www.forli-airport.com/en/home-en/
+  - iata: FLR
+    name: Florence Airport
+    country: IT
+    serves: San Marino travellers using flights from Tuscany
+    evidence:
+      - https://firenze-airport.it/en
+sites:
+  - name: Veratour
+    url: https://www.veratour.it/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Italian tour operator with departures from Bologna. Shows package totals for two people in euros, including flights and transfers."
+    evidence:
+      - https://www.veratour.it/offerte-speciali/egitto.cfm
+      - https://www.fondoastoi.it/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Boscolo
+    url: https://www.boscolo.com/it/viaggi
+    type: package
+    scope: local
+    rank: 2
+    notes: "Italian escorted group tours by air or coach. Shows from-prices per person in euros; some tours add a fee."
+    evidence:
+      - https://www.boscolo.com/it/viaggi/europa
+      - https://www.boscolo.com/it/viaggi/andalusia/V_BO.html
+      - https://www.fondoastoi.it/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Logitravel
+    url: https://www.logitravel.it/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Italian online agency for flight and hotel packages, tours and cruises. Shows from-prices in euros."
+    evidence:
+      - https://www.logitravel.it/
+      - https://www.logitravel.it/viaggi-offerte/
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-29
+  - name: WeRoad
+    url: https://www.weroad.it/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Italian small-group tours led by a coordinator. Shows from-prices in euros; flights and a shared group kitty are extra."
+    evidence:
+      - https://www.weroad.it/viaggi
+      - https://www.weroad.it/legal/pacchetto-turistico-condizioni-generali-weroad
+    status: verified
+    last_verified: 2026-12-29
+  - name: SiVola
+    url: https://www.sivola.it/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Italian coordinator-led group trips, mainly for ages 18 to 40. Dated from-prices in euros include flights."
+    evidence:
+      - https://www.sivola.it/
+      - https://www.sivola.it/viaggi/marocco
+    status: verified
+    last_verified: 2026-12-29
+  - name: FAR Viaggi
+    url: https://www.farviaggi.com/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Local San Marino agency in Dogana running escorted coach tours departing San Marino. Shows prices per person in euros."
+    evidence:
+      - https://www.farviaggi.com/categorie/viaggi-di-gruppo/
+      - https://www.farviaggi.com/contatti/
+    status: verified
+    last_verified: 2026-12-29
