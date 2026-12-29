@@ -1,0 +1,145 @@
+country: Japan
+code: JP
+currency: JPY
+languages: [ja]
+airports:
+  - iata: HND
+    name: Tokyo Haneda Airport
+    country: JP
+    serves: Tokyo and the Kantō region
+    evidence: &mlit
+      - https://www.mlit.go.jp/koku/15_bf_000185.html
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_Japan
+  - {iata: NRT, name: Narita International Airport, country: JP, serves: "Tokyo, Chiba and international flights for Kantō", evidence: *mlit}
+  - {iata: KIX, name: Kansai International Airport, country: JP, serves: "Osaka, Kyoto, Kobe and the Kansai region", evidence: *mlit}
+  - {iata: FUK, name: Fukuoka Airport, country: JP, serves: Fukuoka and northern Kyūshū, evidence: *mlit}
+  - {iata: CTS, name: New Chitose Airport, country: JP, serves: Sapporo and Hokkaidō, evidence: *mlit}
+  - {iata: OKA, name: Naha Airport, country: JP, serves: Naha and Okinawa, evidence: *mlit}
+  - {iata: ITM, name: Osaka International Airport (Itami), country: JP, serves: Osaka and Kansai domestic routes, evidence: *mlit}
+  - {iata: NGO, name: Chubu Centrair International Airport, country: JP, serves: Nagoya and the Chūbu region, evidence: *mlit}
+  - {iata: KOJ, name: Kagoshima Airport, country: JP, serves: Kagoshima and southern Kyūshū, evidence: *mlit}
+  - {iata: UKB, name: Kobe Airport, country: JP, serves: Kobe and western Kansai, evidence: *mlit}
+  - {iata: SDJ, name: Sendai Airport, country: JP, serves: Sendai and the Tōhoku region, evidence: *mlit}
+  - {iata: KMJ, name: Kumamoto Airport, country: JP, serves: Kumamoto and central Kyūshū, evidence: *mlit}
+  - {iata: KMI, name: Miyazaki Airport, country: JP, serves: Miyazaki and south-eastern Kyūshū, evidence: *mlit}
+  - {iata: MYJ, name: Matsuyama Airport, country: JP, serves: Matsuyama and Ehime, evidence: *mlit}
+  - {iata: NGS, name: Nagasaki Airport, country: JP, serves: Nagasaki and western Kyūshū, evidence: *mlit}
+  - {iata: HIJ, name: Hiroshima Airport, country: JP, serves: Hiroshima and the Chūgoku region, evidence: *mlit}
+  - {iata: ISG, name: New Ishigaki Airport, country: JP, serves: Ishigaki and the Yaeyama Islands, evidence: *mlit}
+sites:
+  - name: Rakuten Travel
+    url: https://travel.rakuten.co.jp/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Major Japanese online agency for hotels, dynamic packages and tours. Shows tax-included JPY prices per room per night."
+    evidence:
+      - https://travel.rakuten.co.jp/
+      - https://search.travel.rakuten.co.jp/ds/undated/search?f_dai=japan&f_chu=tokyo&f_tab=hotel
+      - https://travel.rakuten.co.jp/corporate/
+    status: verified
+    last_verified: 2026-12-29
+  - name: JTB
+    url: https://www.jtb.co.jp/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Major licensed Japanese travel agency selling hotels, tours and packages. Shows tax-included JPY prices per room and per person."
+    evidence:
+      - https://www.jtb.co.jp/
+      - https://www.jtb.co.jp/kokunai-hotel/list/tokyo/
+      - https://www.jtb.co.jp/operate/
+    status: verified
+    last_verified: 2026-12-29
+  - name: HIS
+    url: https://www.his-j.com/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Licensed Japanese travel agency selling overseas and domestic tours and dynamic packages priced per person in JPY."
+    evidence:
+      - https://www.his-j.com/
+      - https://domestic-tour.his-j.com/tour/detail/?code=TZ-F300055-27F
+      - https://www.his-j.com/company/yakkan/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Jalan
+    url: https://www.jalan.net/
+    type: hotels
+    scope: local
+    rank: 4
+    notes: "Japanese hotel and dynamic package portal operated by Recruit. Shows tax-included JPY prices per room and per person."
+    evidence:
+      - https://www.jalan.net/
+      - https://www.jalan.net/dp/jal/
+    status: verified
+    last_verified: 2026-12-29
+  - name: ANA
+    url: https://www.ana.co.jp/
+    type: flights
+    scope: local
+    rank: 5
+    notes: "Major Japanese airline selling flights and licensed ANA X dynamic packages priced per person in JPY."
+    evidence:
+      - https://www.ana.co.jp/
+      - https://www.ana.co.jp/ja/jp/domestic/area/hokkaido/
+      - https://www.ana.co.jp/ja/jp/guide/terms/jyokensyo/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Ikyu.com
+    url: https://www.ikyu.com/
+    type: hotels
+    scope: local
+    rank: 6
+    notes: "Licensed Japanese hotel and ryokan booking site displaying tax-included JPY room rates for specified occupancy."
+    evidence:
+      - https://www.ikyu.com/
+      - https://www.ikyu.com/tokyo/140000/t113/
+      - https://www.ikyu.com/sign/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Skyticket
+    url: https://skyticket.jp/
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Licensed Japanese online agency for domestic and international flights, hotels and packages priced per person in JPY."
+    evidence:
+      - https://skyticket.jp/
+      - https://skyticket.jp/flights-in-japan/area_hokkaido/hokkaido/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Nippon Travel Agency
+    url: https://www.nta.co.jp/
+    type: package
+    scope: local
+    rank: 8
+    notes: "Licensed Japanese travel agency selling hotels, rail packages and tours priced per person in JPY."
+    evidence:
+      - https://www.nta.co.jp/
+      - https://www.nta.co.jp/yado/
+      - https://www.nta.co.jp/yakkan/nta/index.htm
+    status: verified
+    last_verified: 2026-12-29
+  - name: Kinki Nippon Tourist
+    url: https://www.knt.co.jp/
+    type: package
+    scope: local
+    rank: 9
+    notes: "Licensed Japanese travel agency selling hotels, dynamic packages and tours priced per adult in JPY."
+    evidence:
+      - https://www.knt.co.jp/
+      - https://www.knt.co.jp/yakkan/
+    status: verified
+    last_verified: 2026-12-29
+  - name: Club Tourism
+    url: https://www.club-t.com/
+    type: package
+    scope: local
+    rank: 10
+    notes: "Licensed Japanese escorted tour operator selling domestic and overseas package tours priced per person in JPY."
+    evidence:
+      - https://www.club-t.com/
+      - https://www.club-t.com/ct/information/function/covenant/
+    status: verified
+    last_verified: 2026-12-29
