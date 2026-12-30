@@ -1,0 +1,111 @@
+country: Azerbaijan
+code: AZ
+currency: AZN
+languages: [az]
+airports:
+  - iata: GYD
+    name: Heydar Aliyev International Airport
+    country: AZ
+    serves: Baku and most of Azerbaijan
+    evidence:
+      - https://www.airport.az/
+      - https://www.azal.az/en/airline/about-us/
+  - iata: GNJ
+    name: Ganja International Airport
+    country: AZ
+    serves: Ganja and western Azerbaijan
+    evidence:
+      - https://www.azal.az/en/airline/about-us/
+      - https://en.wikipedia.org/wiki/Ganja_International_Airport
+  - iata: NAJ
+    name: Nakhchivan International Airport
+    country: AZ
+    serves: Nakhchivan Autonomous Republic
+    evidence:
+      - https://www.azal.az/en/airline/about-us/
+      - https://en.wikipedia.org/wiki/Nakhchivan_International_Airport
+  - iata: GBB
+    name: Qabala International Airport
+    country: AZ
+    serves: Qabala and northern Azerbaijan
+    evidence:
+      - https://www.azal.az/en/airline/about-us/
+      - https://en.wikipedia.org/wiki/Qabala_International_Airport
+sites:
+  - name: AZAL
+    url: https://www.azal.az/
+    type: flights
+    scope: local
+    rank: 1
+    notes: "Azerbaijan's national airline selling direct domestic and international flights in manats without login."
+    evidence:
+      - https://www.azal.az/az/flights
+      - https://www.azal.az/en/flights
+      - https://www.azal.az/en/airline/about-us/
+    status: verified
+    last_verified: 2026-12-30
+  - name: Bilet.az
+    url: https://avia.bilet.az/
+    type: comparison
+    scope: local
+    rank: 2
+    notes: "Azerbaijani flight and hotel comparison site by Granit AS Travel showing manat fares before partner redirect."
+    evidence:
+      - https://avia.bilet.az/
+      - https://bilet.az/haqqimizda/
+    status: verified
+    last_verified: 2026-12-30
+  - name: Victory Tour
+    url: https://www.victorytour.az/
+    type: package
+    scope: local
+    rank: 3
+    notes: "IATA-accredited Baku tour operator (61-320 475) listing outbound holiday packages in manats without login."
+    evidence:
+      - https://www.victorytour.az/az/turlar
+      - https://www.victorytour.az/az/haqqimizda
+    status: verified
+    last_verified: 2026-12-30
+  - name: Turpaket.com
+    url: https://turpaket.com/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Baku-departing outbound package platform by GO TRAVEL MMC showing hotel-and-flight holiday packages in manats."
+    evidence:
+      - https://turpaket.com/
+      - https://turpaket.com/turlar/antalya/
+    status: verified
+    last_verified: 2026-12-30
+  - name: Tur.az
+    url: https://tur.az/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Azerbaijani tour marketplace listing outbound and domestic holiday packages priced in manats without login."
+    evidence:
+      - https://tur.az/
+      - https://tur.az/privacypolicy
+    status: verified
+    last_verified: 2026-12-30
+  - name: Turlar.az
+    url: https://turlar.az/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Azerbaijani travel agency portal listing outbound and domestic holiday packages priced in manats."
+    evidence:
+      - https://turlar.az/
+      - https://turlar.az/elaqe
+    status: verified
+    last_verified: 2026-12-30
+  - name: Aviasales.az
+    url: https://www.aviasales.az/
+    type: comparison
+    scope: local
+    rank: 7
+    notes: "Azerbaijan-localized flight comparison site displaying airfares in manats without login; booking happens elsewhere."
+    evidence:
+      - https://www.aviasales.az/
+    status: verified
+    last_verified: 2026-12-30
