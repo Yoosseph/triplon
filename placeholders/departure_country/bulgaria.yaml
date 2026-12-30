@@ -1,0 +1,129 @@
+country: Bulgaria
+code: BG
+currency: EUR
+languages: [bg]
+airports:
+  - iata: SOF
+    name: Vasil Levski Sofia Airport
+    country: BG
+    serves: Sofia and western and central Bulgaria
+    evidence:
+      - https://sofia-airport.eu/en/
+  - iata: VAR
+    name: Varna Airport
+    country: BG
+    serves: Varna and the northern Black Sea coast
+    evidence:
+      - https://varna-airport.bg/en
+  - iata: BOJ
+    name: Burgas Airport
+    country: BG
+    serves: Burgas and the southern Black Sea coast
+    evidence:
+      - https://burgas-airport.bg/
+  - iata: PDV
+    name: Plovdiv Airport
+    country: BG
+    serves: Plovdiv and south-central Bulgaria
+    evidence:
+      - https://www.plovdivairport.com/
+sites:
+  - name: Bohemia
+    url: https://www.bohemia.bg/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Licensed Bulgarian tour operator (licence 00326, Euroins insurance, IATA) selling outbound flight and bus packages in euros."
+    evidence:
+      - https://www.bohemia.bg/%D0%9F%D0%BE%D1%87%D0%B8%D0%B2%D0%BA%D0%B8-%D1%81%D1%8A%D1%81-%D1%81%D0%B0%D0%BC%D0%BE%D0%BB%D0%B5%D1%82/
+      - https://www.bohemia.bg/%D0%91%D0%BE%D1%85%D0%B5%D0%BC%D0%B8%D1%8F/%D0%9B%D0%B8%D1%86%D0%B5%D0%BD%D0%B7%D0%B8-%D0%B8-%D1%81%D0%B5%D1%80%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%B8/205971/
+    status: verified
+    last_verified: 2026-12-30
+  - name: Premio Travel
+    url: https://premiotravel.bg/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Licensed Bulgarian tour operator (PK-01-7532) selling outbound flight holiday packages in euros."
+    evidence:
+      - https://premiotravel.bg/pochivka/pochivka-v-garciya-ostrov-rodos-4-noshtuvki-polet-ot-sofia/883
+      - https://premiotravel.bg/licenzi_2_31
+    status: verified
+    last_verified: 2026-12-30
+  - name: Boiana-MG
+    url: https://boiana-mg.bg/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Licensed Bulgarian tour operator (registration 01714) selling European and worldwide flight packages in euros."
+    evidence:
+      - https://boiana-mg.bg/
+      - https://boiana-mg.bg/obshti-usloviya
+    status: verified
+    last_verified: 2026-12-30
+  - name: Aviobilet
+    url: https://aviobilet.com/bg/
+    type: flights
+    scope: local
+    rank: 4
+    notes: "Varna-based flight OTA (Elitaire Ltd.) displaying scheduled, low-cost and charter airfares in euros."
+    evidence:
+      - https://aviobilet.com/bg/50-%D0%BD%D0%B0%D0%B9-%D0%BD%D0%B8%D1%81%D0%BA%D0%B8-%D1%86%D0%B5%D0%BD%D0%B8-%D0%BD%D0%B0-%D1%81%D0%B0%D0%BC%D0%BE%D0%BB%D0%B5%D1%82%D0%BD%D0%B8-%D0%B1%D0%B8%D0%BB%D0%B5%D1%82%D0%B8
+      - https://aviobilet.com/bg/contents/2/about
+    status: verified
+    last_verified: 2026-12-30
+  - name: Usit Colours
+    url: https://usitcolours.bg/
+    type: flights
+    scope: local
+    rank: 5
+    notes: "Bulgarian travel agency selling outbound flights, cruises and holiday packages in euros."
+    evidence:
+      - https://usitcolours.bg/
+      - https://usitcolours.bg/samoletni-bileti/barselona
+    status: verified
+    last_verified: 2026-12-30
+  - name: BiletiOnlineBG
+    url: https://biletionlinebg.com/
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Bulgarian flight booking agency showing outbound airfares from Sofia in euros without login."
+    evidence:
+      - https://biletionlinebg.com/
+      - https://biletionlinebg.com/terms
+    status: verified
+    last_verified: 2026-12-30
+  - name: Grabo.bg
+    url: https://grabo.bg/travel/abroad
+    type: deals
+    scope: local
+    rank: 7
+    notes: "Plovdiv-based deals marketplace listing outbound holiday and tour packages priced in euros."
+    evidence:
+      - https://grabo.bg/travel/abroad
+      - https://grabo.bg/help/terms
+    status: verified
+    last_verified: 2026-12-30
+  - name: Pochivka.bg
+    url: https://oferti.pochivka.bg/pochivki-v-chuzhbina-q29
+    type: deals
+    scope: local
+    rank: 8
+    notes: "Burgas-based travel portal aggregating outbound holiday and hotel offers from Bulgarian agencies in euros."
+    evidence:
+      - https://oferti.pochivka.bg/pochivki-v-chuzhbina-q29
+      - https://pochivka.bg/advertise
+    status: verified
+    last_verified: 2026-12-30
+  - name: Vakanzia.bg
+    url: https://pochivki.vakanzia.bg/
+    type: comparison
+    scope: local
+    rank: 9
+    notes: "Bulgarian tour operator aggregator comparing outbound packages in euros across eight local operators."
+    evidence:
+      - https://pochivki.vakanzia.bg/
+      - https://pochivki.vakanzia.bg/turoperatori/
+    status: verified
+    last_verified: 2026-12-30
