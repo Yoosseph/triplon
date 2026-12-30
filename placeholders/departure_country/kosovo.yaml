@@ -1,0 +1,123 @@
+country: Kosovo
+code: XK
+currency: EUR
+languages: [sq, sr]
+airports:
+  - iata: PRN
+    name: Pristina International Airport Adem Jashari
+    country: XK
+    serves: Pristina and all of Kosovo
+    evidence:
+      - https://flyrbp.com/en
+      - https://www.turismo-travel.com/city-break-nga-prishtina
+  - iata: SKP
+    name: Skopje International Airport
+    country: MK
+    serves: Southern Kosovo and Pristina travellers using nearby Macedonian flights
+    evidence:
+      - https://airports.com.mk/en
+      - https://maxtravelofertat.com/
+      - https://www.turismo-travel.com/
+  - iata: TIA
+    name: Tirana International Airport
+    country: AL
+    serves: Kosovo travellers using direct shuttles and packages via Tirana
+    evidence:
+      - https://www.tirana-airport.com/en/
+      - https://www.tirana-airport.com/en/transport-and-directions/1133/By-Shuttle
+      - https://maxtravelofertat.com/
+  - iata: TGD
+    name: Podgorica Airport
+    country: ME
+    serves: Western Kosovo travellers on the regional Montenegro shuttle corridor
+    evidence:
+      - https://montenegroairports.com/en/podgorica-airport/
+      - https://www.tirana-airport.com/en/transport-and-directions/1133/By-Shuttle
+sites:
+  - name: Fibula Travel Kosovo
+    url: https://www.fibula-ks.com/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Kosovo tour operator selling outbound city breaks and holiday packages in euros without login."
+    evidence:
+      - https://www.fibula-ks.com/en/citybreaks
+      - https://www.fibula-ks.com/en/contact
+    status: verified
+    last_verified: 2026-12-30
+  - name: Turismo Travel
+    url: https://www.turismo-travel.com/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Pristina travel agency selling outbound city breaks and Antalya or Egypt packages from Pristina and Skopje in euros."
+    evidence:
+      - https://www.turismo-travel.com/city-break-nga-prishtina
+      - https://www.turismo-travel.com/ofertat-last-minute
+    status: verified
+    last_verified: 2026-12-30
+  - name: Max Travel
+    url: https://maxtravelofertat.com/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Kosovo tour operator listing weekly flight-plus-hotel packages from Pristina, Skopje and Tirana in euros."
+    evidence:
+      - https://maxtravelofertat.com/
+    status: verified
+    last_verified: 2026-12-30
+  - name: Reisebüro Prishtina
+    url: https://flyrbp.com/en
+    type: flights
+    scope: local
+    rank: 4
+    notes: "Pristina-registered flight agency selling direct outbound flights from Pristina across Europe in euros."
+    evidence:
+      - https://flyrbp.com/en
+      - https://flyrbp.com/en/information/impressum
+    status: verified
+    last_verified: 2026-12-30
+  - name: Kosova Airlines
+    url: https://flyksa.com/sq
+    type: flights
+    scope: local
+    rank: 5
+    notes: "Flight booking site by Eurokoha Reisen in Pristina selling euro fares from Pristina, Skopje and Tirana."
+    evidence:
+      - https://flyksa.com/sq
+      - https://flyksa.com/en
+    status: verified
+    last_verified: 2026-12-30
+  - name: PrishtinaTicket
+    url: https://prishtinatickets.com/en
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Flight seller connecting Pristina with Germany, Switzerland and Sweden, showing euro fares without login."
+    evidence:
+      - https://prishtinatickets.com/en
+      - https://prishtinatickets.com/en/information/impressum
+    status: verified
+    last_verified: 2026-12-30
+  - name: Air Kosova
+    url: https://www.air-kosova.com/en
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Max Travel flight booking platform covering Pristina, Skopje and Tirana routes in euros."
+    evidence:
+      - https://www.air-kosova.com/en
+      - https://www.air-kosova.com/en/rreth-nesh
+    status: verified
+    last_verified: 2026-12-30
+  - name: Kosova Fly
+    url: https://www.kosova-fly.de/
+    type: flights
+    scope: local
+    rank: 8
+    notes: "Ferizaj-registered flight agency quoting euro fares for Pristina routes to Germany and Switzerland."
+    evidence:
+      - https://www.kosova-fly.de/
+      - https://www.kosova-fly.de/impressum,kosova-fly,de.html
+    status: verified
+    last_verified: 2026-12-30
