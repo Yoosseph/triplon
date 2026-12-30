@@ -1,7 +1,7 @@
 order: 110
 group: results
-question: How many trips do you want to get back?
-help: A few good ones are easier to compare. Asking for more takes longer.
+question: How many trip options should the AI agent find for you?
+help: The number of real trips the agent will come back with. A few good options are easier to compare; asking for more takes longer.
 input: number
 required: false
 default: 5
