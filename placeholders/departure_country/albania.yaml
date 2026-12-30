@@ -1,0 +1,133 @@
+country: Albania
+code: AL
+currency: ALL
+languages: [sq]
+airports:
+  - iata: TIA
+    name: Tirana International Airport Nënë Tereza
+    country: AL
+    serves: Tirana, Durrës and most of Albania
+    evidence:
+      - https://www.tirana-airport.com/
+      - https://albanianhorizons.com/guides/airports-in-albania/
+  - iata: PRN
+    name: Pristina International Airport Adem Jashari
+    country: XK
+    serves: Kukës and northeastern Albania via motorway
+    evidence:
+      - https://albanianhorizons.com/guides/airports-in-albania/
+  - iata: TGD
+    name: Podgorica Airport
+    country: ME
+    serves: Shkodër and northern Albania across the Montenegro border
+    evidence:
+      - https://albanianhorizons.com/guides/airports-in-albania/
+  - iata: CFU
+    name: Corfu International Airport
+    country: GR
+    serves: Sarandë and southern Albania via ferry to Corfu
+    evidence:
+      - https://albanianhorizons.com/guides/airports-in-albania/
+  - iata: OHD
+    name: Ohrid St. Paul the Apostle Airport
+    country: MK
+    serves: Pogradec and Korçë in southeastern Albania
+    evidence:
+      - https://albanianhorizons.com/guides/airports-in-albania/
+  - iata: SKP
+    name: Skopje International Airport
+    country: MK
+    serves: Eastern Albania travellers using regional flights from Skopje
+    evidence:
+      - https://pushim.al/destinacion/istanbul
+sites:
+  - name: VAS Tour
+    url: https://vas.al/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Tirana tour operator founded 1994 selling outbound flight-plus-hotel packages in euros without login."
+    evidence:
+      - https://vas.al/en/
+      - https://vas.al/sq/
+    status: verified
+    last_verified: 2026-12-30
+  - name: Fly Travel Albania
+    url: https://flytravel.al/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Licensed Tirana travel agency (Fly Group SHPK) selling charter packages and group tours in euros without login."
+    evidence:
+      - https://flytravel.al/cmimet
+      - https://flytravel.al/ture
+      - https://flytravel.al/fluturime
+    status: verified
+    last_verified: 2026-12-30
+  - name: Erli Travel
+    url: https://www.erlitravel.com/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Tirana tour operator founded 2011 listing outbound air and bus tours in euros without login."
+    evidence:
+      - https://www.erlitravel.com/ture-oferta
+      - https://ture.erlitravel.com/tours
+    status: verified
+    last_verified: 2026-12-30
+  - name: 4 Seasons Travel & Tours
+    url: https://4seasonstravel.al/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Durrës travel agency listing Tirana charter holidays and European air tours in euros without login."
+    evidence:
+      - https://4seasonstravel.al/
+      - https://4seasonstravel.al/charter-antalya/
+    status: verified
+    last_verified: 2026-12-30
+  - name: Pushim.al
+    url: https://pushim.al/
+    type: comparison
+    scope: local
+    rank: 5
+    notes: "Albanian comparison site by Red Zeta Labs aggregating euro holiday offers from Tirana and Durrës agencies."
+    evidence:
+      - https://pushim.al/
+      - https://pushim.al/destinacion/antalya
+      - https://pushim.al/agjencite
+    status: verified
+    last_verified: 2026-12-30
+  - name: Union Travel
+    url: https://uniontravel.al/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Tirana travel agency founded 1998 selling outbound beach, cruise and city-break packages in euros."
+    evidence:
+      - https://uniontravel.al/
+    status: verified
+    last_verified: 2026-12-30
+  - name: Elite Travel Agency
+    url: https://elitetravel.al/
+    type: package
+    scope: local
+    rank: 7
+    notes: "Tirana travel agency (NIPT L03321203G) selling long-haul group tours in euros and regional trips in leks."
+    evidence:
+      - https://elitetravel.al/
+      - https://elitetravel.al/tour/udhetim-ne-arabine-saudite/
+    status: verified
+    last_verified: 2026-12-30
+  - name: Globus Travel
+    url: https://globustravel.al/
+    type: package
+    scope: local
+    rank: 8
+    notes: "Tirana travel agency showing Turkey charter packages in euros on homepage; package search uses Cloudflare Turnstile."
+    evidence:
+      - https://globustravel.al/en
+      - https://globustravel.al/sq
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-30
