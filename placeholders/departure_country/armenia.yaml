@@ -1,0 +1,104 @@
+country: Armenia
+code: AM
+currency: AMD
+languages: [hy]
+airports:
+  - iata: EVN
+    name: Zvartnots International Airport
+    country: AM
+    serves: Yerevan and central Armenia
+    evidence:
+      - https://zvartnots.aero/EN/Index
+  - iata: LWN
+    name: Shirak International Airport
+    country: AM
+    serves: Gyumri and northern Armenia
+    evidence:
+      - https://zvartnots.aero/EN/IndexLWN
+      - https://zvartnots.aero/EN/Content/ShirakAirport
+  - iata: TBS
+    name: Shota Rustaveli Tbilisi International Airport
+    country: GE
+    serves: Armenian travellers using nearby Georgian flights via Yerevan-Tbilisi road transfers
+    evidence:
+      - https://www.tbilisiairport.com/
+      - https://www.egypttour.am/
+sites:
+  - name: Tickets.am
+    url: https://tickets.am/
+    type: flights
+    scope: local
+    rank: 1
+    notes: "Armenian-localized flight agency (Tickets Travel Network) displaying outbound airfares from Yerevan in drams without login."
+    evidence:
+      - https://tickets.am/
+      - https://tickets.am/en/content/about.html
+    status: verified
+    last_verified: 2026-12-30
+  - name: FlyFrom.am
+    url: https://flyfrom.am/
+    type: comparison
+    scope: local
+    rank: 2
+    notes: "Armenian tour comparison platform aggregating outbound packages from Yerevan agencies with prices shown without login."
+    evidence:
+      - https://flyfrom.am/
+      - https://flyfrom.am/packages
+      - https://flyfrom.am/terms
+    status: verified
+    last_verified: 2026-12-30
+  - name: MiniMondo Travel
+    url: https://minimondo.travel/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Registered Yerevan travel agency selling outbound flight-and-hotel packages from Yerevan with starting dollar prices."
+    evidence:
+      - https://minimondo.travel/
+      - https://minimondo.travel/en
+    status: verified
+    last_verified: 2026-12-30
+  - name: ONE WAY TOUR
+    url: https://onewaytour.com/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Licensed Yerevan tour operator (One Way Group LLC) listing outbound private holiday packages in euros."
+    evidence:
+      - https://onewaytour.com/hy/outgoing-private-tours
+      - https://onewaytour.com/outgoing-private-tours
+    status: verified
+    last_verified: 2026-12-30
+  - name: Flynavo
+    url: https://flynavo.com/hy/
+    type: comparison
+    scope: local
+    rank: 5
+    notes: "Flight comparison site localized in Armenian and drams showing outbound fares from Armenia; booking happens elsewhere."
+    evidence:
+      - https://flynavo.com/hy/
+      - https://flynavo.com/hy/info/about/
+    status: verified
+    last_verified: 2026-12-30
+  - name: Turn.am
+    url: https://turn.am/
+    type: deals
+    scope: local
+    rank: 6
+    notes: "Armenian local marketplace listing outbound holiday offers from Yerevan agencies in drams and dollars."
+    evidence:
+      - https://turn.am/
+      - https://turn.am/category/turer-depi-egiptos
+    status: verified
+    last_verified: 2026-12-30
+  - name: Aviasales.am
+    url: https://www.aviasales.am/
+    type: comparison
+    scope: local
+    rank: 7
+    notes: "Armenian-localized regional flight comparison site displaying airfares in drams without login; booking happens elsewhere."
+    evidence:
+      - https://www.aviasales.am/
+      - https://www.aviasales.am/about
+    status: verified
+    last_verified: 2026-12-30
