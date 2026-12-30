@@ -23,7 +23,7 @@ These airports are commonly used by people who live in my country:
 
 {{departure_country.airports}}
 
-Work out the 2 or 3 most practical airports for my city or area, and compare trips from each. If I named specific airports, use those instead. You may use an airport that is not listed if it is clearly more practical.
+Work out the 2 or 3 most practical airports for my specific city or area — using geographic common sense and including nearby airports across the border if they are closer or better connected — and compare trips from each. Do not include distant airports in other parts of the country, even if they are the main or capital hub. If I named specific airports, use those instead. You may use an airport that is not listed if it is clearly more practical.
 
 ## Where to search
 
