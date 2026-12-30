@@ -1,0 +1,120 @@
+country: Moldova
+code: MD
+currency: MDL
+languages: [ro]
+airports:
+  - iata: RMO
+    name: Chișinău International Airport
+    country: MD
+    serves: Chișinău and all of Moldova
+    evidence:
+      - https://radiomoldova.md/p/27139
+      - https://www.caa.md/en/press-releases/new-destinations-chisinau-international-airport
+      - https://hisky.aero/dst?Origin1=RMO
+  - iata: IAS
+    name: Iași International Airport
+    country: RO
+    serves: Moldovan travellers crossing into Romania for regional and low-cost flights
+    evidence:
+      - https://www.aeroport-iasi.ro/
+      - https://avia.md/bilete-avion/orase-populare-ias
+      - https://admiral.travel/ro
+  - iata: OTP
+    name: Bucharest Henri Coandă International Airport
+    country: RO
+    serves: Moldovan travellers using long-haul and charter departures from Bucharest
+    evidence:
+      - https://hisky.aero/dst?Origin1=RMO
+      - https://admiral.travel/ro
+sites:
+  - name: Zbor.md
+    url: https://www.zbor.md/
+    type: flights
+    scope: local
+    rank: 1
+    notes: "Moldovan online flight agency (EXPLOR TUR SRL) showing euro airfares from Chișinău and Iași without login."
+    evidence:
+      - https://www.zbor.md/
+    status: verified
+    last_verified: 2026-12-30
+  - name: Zebra Tur
+    url: https://zebratur.md/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Chișinău travel agency comparing Moldovan tour operators' holiday packages from Chișinău in euros."
+    evidence:
+      - https://zebratur.md/
+      - https://zebratur.md/oferte-fierbinti
+      - https://zebratur.md/despre
+    status: verified
+    last_verified: 2026-12-30
+  - name: Join UP! Moldova
+    url: https://joinup.md/ro
+    type: package
+    scope: local
+    rank: 3
+    notes: "Package tour operator with a Chișinău office selling euro holiday packages from Chișinău without login."
+    evidence:
+      - https://joinup.md/ro
+      - https://joinup.md/ro/about
+    status: verified
+    last_verified: 2026-12-30
+  - name: Admiral.Travel
+    url: https://admiral.travel/ro
+    type: package
+    scope: local
+    rank: 4
+    notes: "Chișinău travel agency selling flight and bus holiday packages in euros from Chișinău, Iași and Bucharest."
+    evidence:
+      - https://admiral.travel/ro
+      - https://admiral.travel/ro/oferte-fierbinti-in-egipt-din-chisinau
+      - https://admiral.travel/ro/licente-si-certificate
+    status: verified
+    last_verified: 2026-12-30
+  - name: HiSky
+    url: https://hisky.aero/homepage
+    type: flights
+    scope: local
+    rank: 5
+    notes: "Moldovan-Romanian airline operating scheduled and charter flights in euros from Chișinău (RMO) and Iași (IAS)."
+    evidence:
+      - https://hisky.aero/homepage
+      - https://hisky.aero/dst?Origin1=RMO
+      - https://hisky.aero/aoc-safety
+    status: verified
+    last_verified: 2026-12-30
+  - name: Avia.md
+    url: https://avia.md/
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Moldovan online flight agency (MS TRAVEL GROUP SRL) selling flights from Chișinău (RMO) and Iași."
+    evidence:
+      - https://avia.md/
+      - https://avia.md/ro/bilete-de-avion
+      - https://avia.md/despre-noi
+    status: verified
+    last_verified: 2026-12-30
+  - name: FlyOne
+    url: https://flyone.eu/ro/
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Moldovan airline operating scheduled and charter flights from Chișinău with euro fare search without login."
+    evidence:
+      - https://flyone.eu/ro/
+      - https://flyone.eu/ro/About-FLYONE/About-company
+    status: verified
+    last_verified: 2026-12-30
+  - name: Voiaj International
+    url: https://voiaj.md/
+    type: flights
+    scope: local
+    rank: 8
+    notes: "Chișinău travel and ticketing agency offering flight booking in Romanian and Russian with euro or leu pricing."
+    evidence:
+      - https://voiaj.md/
+      - https://avia.voiaj.md/
+    status: verified
+    last_verified: 2026-12-30
