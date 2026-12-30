@@ -1,0 +1,158 @@
+country: Bosnia and Herzegovina
+code: BA
+currency: BAM
+languages: [bs, hr, sr]
+airports:
+  - iata: SJJ
+    name: Sarajevo International Airport
+    country: BA
+    serves: Sarajevo and central Bosnia and Herzegovina
+    evidence:
+      - https://sarajevo-airport.ba/
+      - https://aviokarta.ba/
+  - iata: TZL
+    name: Tuzla International Airport
+    country: BA
+    serves: Tuzla and northeastern Bosnia and Herzegovina
+    evidence:
+      - https://tuzla-airport.ba/
+      - https://aviokarta.ba/
+  - iata: BNX
+    name: Banja Luka International Airport
+    country: BA
+    serves: Banja Luka and northwestern Bosnia and Herzegovina
+    evidence:
+      - https://bnx.aero/
+      - https://aviokarta.ba/
+  - iata: OMO
+    name: Mostar International Airport
+    country: BA
+    serves: Mostar and Herzegovina
+    evidence:
+      - https://mostar-airport.ba/bs/
+      - https://aviokarta.ba/
+  - iata: ZAG
+    name: Zagreb Airport
+    country: HR
+    serves: Northwestern Bosnia and Herzegovina travellers using nearby Croatian flights
+    evidence:
+      - https://avio.grabi.ba/savjeti/iz-bih-ili-iz-zagreba-beograda
+  - iata: BEG
+    name: Belgrade Nikola Tesla Airport
+    country: RS
+    serves: Northeastern and eastern Bosnia and Herzegovina travellers
+    evidence:
+      - https://avio.grabi.ba/savjeti/iz-bih-ili-iz-zagreba-beograda
+  - iata: SPU
+    name: Split Airport
+    country: HR
+    serves: Herzegovina travellers using coastal Croatian flights
+    evidence:
+      - https://avio.grabi.ba/savjeti/iz-bih-ili-iz-zagreba-beograda
+  - iata: DBV
+    name: Dubrovnik Airport
+    country: HR
+    serves: Southern Herzegovina travellers near the Croatian coast
+    evidence:
+      - https://avio.grabi.ba/savjeti/iz-bih-ili-iz-zagreba-beograda
+sites:
+  - name: Fibula Air Travel
+    url: https://www.fibula.ba/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Bosnian charter tour operator founded in Sarajevo, selling Turkey and Egypt holiday packages in convertible marks."
+    evidence:
+      - https://www.fibula.ba/
+      - https://www.fibula.ba/o-nama
+      - https://www.fibula.ba/antalya-ljeto
+    status: verified
+    last_verified: 2026-12-30
+  - name: Centrotours
+    url: https://centrotours.ba/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Bosnian tour operator with Sarajevo, Zenica and Tuzla offices, selling outbound packages in convertible marks."
+    evidence:
+      - https://centrotours.ba/
+      - https://centrotours.ba/bs/site/contact/
+    status: verified
+    last_verified: 2026-12-30
+  - name: Sol Azur & Buena Vista
+    url: https://www.solazur.ba/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Licensed Bosnian tour operator (Buena Vista d.o.o. Zenica) selling air packages and summer holidays in convertible marks."
+    evidence:
+      - https://www.solazur.ba/
+      - https://www.solazur.ba/o-nama/
+    status: verified
+    last_verified: 2026-12-30
+  - name: Relax Tours
+    url: https://relaxtours.com/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Sarajevo-based tour operator selling outbound flight packages, city breaks and Adriatic holidays in convertible marks."
+    evidence:
+      - https://relaxtours.com/
+      - https://relaxtours.com/o-nama/
+    status: verified
+    last_verified: 2026-12-30
+  - name: Jungle Tribe BiH
+    url: https://www.jungletribe.ba/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Bosnian branch of Jungle Travel in Sarajevo selling long-haul group trips from Sarajevo in convertible marks."
+    evidence:
+      - https://www.jungletribe.ba/
+      - https://www.jungletribe.ba/kontakt
+    status: verified
+    last_verified: 2026-12-30
+  - name: ARD Travel
+    url: https://ardtravel.ba/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Sarajevo tour operator (ARD d.o.o.) selling outbound flight and bus holiday packages in convertible marks."
+    evidence:
+      - https://ardtravel.ba/
+      - https://ardtravel.ba/bs/putovanja-april/istanbul
+    status: verified
+    last_verified: 2026-12-30
+  - name: Elite Travel
+    url: https://elitetravel.ba/
+    type: package
+    scope: local
+    rank: 7
+    notes: "Sarajevo travel agency selling Mediterranean and European flight packages in convertible marks."
+    evidence:
+      - https://elitetravel.ba/
+      - https://elitetravel.ba/tour/porto-i-lisabon/
+    status: verified
+    last_verified: 2026-12-30
+  - name: Grabi Avio
+    url: https://avio.grabi.ba/
+    type: deals
+    scope: local
+    rank: 8
+    notes: "Bosnian flight-deals tracker listing lowest euro fares from Sarajevo, Tuzla, Banja Luka and Mostar; booking happens elsewhere."
+    evidence:
+      - https://avio.grabi.ba/
+      - https://avio.grabi.ba/savjeti/iz-bih-ili-iz-zagreba-beograda
+    status: verified
+    last_verified: 2026-12-30
+  - name: Aviokarta.ba
+    url: https://aviokarta.ba/
+    type: flights
+    scope: local
+    rank: 9
+    notes: "Bosnian flight booking portal operated by AirFantast d.o.o. for departures from Sarajevo, Tuzla, Banja Luka and Mostar."
+    evidence:
+      - https://aviokarta.ba/
+      - https://aviokarta.ba/kontakt/
+    status: verified
+    last_verified: 2026-12-30
