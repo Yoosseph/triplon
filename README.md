@@ -43,7 +43,7 @@ npm run dev
 
 Every push to `main` builds the site and deploys it to GitHub Pages, through `.github/workflows/deploy.yml`. This has to be turned on once: in the repository, open **Settings**, then **Pages**, and set **Source** to **GitHub Actions**.
 
-The site is built for the address `/tripwise/`. If the repository is renamed, change `base` in `vite.config.ts`.
+The site is built for the address `/triplon/`. If the repository is renamed, change `base` in `vite.config.ts`.
 
 ## Licence
 

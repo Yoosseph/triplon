@@ -23,8 +23,8 @@ function creditsPlugin(): Plugin {
 
 export default defineConfig({
   root: 'app',
-  // The site is served from https://yoosseph.github.io/tripwise/
-  base: '/tripwise/',
+  // The site is served from https://yoosseph.github.io/triplon/
+  base: '/triplon/',
   plugins: [knowledgePlugin(), productPlugin(), creditsPlugin()],
   server: { fs: { allow: ['..'] } },
   build: { outDir: '../dist', emptyOutDir: true },
