@@ -1,7 +1,7 @@
 order: 20
 group: departure
 question: Which city or area are you leaving from?
-help: Enter a city or area, such as Malmö. If you only want to fly from certain airports, name them instead.
+help: Enter cities, areas or airports you are willing to leave from. You do not have to be very specific, but it helps the agent pick nearby airports and filter better for you.
 input: text
 required: true
 validation:
