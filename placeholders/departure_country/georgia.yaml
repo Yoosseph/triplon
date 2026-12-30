@@ -1,0 +1,116 @@
+country: Georgia
+code: GE
+currency: GEL
+languages: [ka]
+airports:
+  - iata: TBS
+    name: Shota Rustaveli Tbilisi International Airport
+    country: GE
+    serves: Tbilisi and eastern Georgia
+    evidence:
+      - https://www.tbilisiairport.com/
+      - https://fly.ge/en/airports
+  - iata: KUT
+    name: David the Builder Kutaisi International Airport
+    country: GE
+    serves: Kutaisi and western Georgia
+    evidence:
+      - https://airports.com.ge/en/kutaisi-airport
+      - https://fly.ge/en/airports
+  - iata: BUS
+    name: Alexander Kartveli Batumi International Airport
+    country: GE
+    serves: Batumi, Adjara and southwestern Georgia
+    evidence:
+      - https://www.batumiairport.com/
+      - https://fly.ge/en/airports
+sites:
+  - name: Turebi.ge
+    url: https://www.turebi.ge/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Georgian travel portal (Turebi.Ge LLC) listing outbound package tours abroad in lari without login."
+    evidence:
+      - https://www.turebi.ge/en/tours/abroad
+      - https://www.turebi.ge/en/terms
+    status: verified
+    last_verified: 2026-12-30
+  - name: Fly.ge
+    url: https://fly.ge/
+    type: flights
+    scope: local
+    rank: 2
+    notes: "Georgian online flight agency (LLC Fly.ge) comparing and selling flights from Tbilisi, Kutaisi and Batumi in lari."
+    evidence:
+      - https://fly.ge/en
+      - https://fly.ge/en/iafi-aviabiletebi
+      - https://fly.ge/en/terms
+    status: verified
+    last_verified: 2026-12-30
+  - name: Avia.ge
+    url: https://avia.ge/
+    type: flights
+    scope: local
+    rank: 3
+    notes: "Georgian flight search portal and fare calendar displaying outbound flight prices and tour packages without login."
+    evidence:
+      - https://flights.avia.ge/
+      - https://avia.ge/tours/
+    status: verified
+    last_verified: 2026-12-30
+  - name: Matare.ge
+    url: https://matare.ge/
+    type: flights
+    scope: local
+    rank: 4
+    notes: "Georgian online air ticket agency showing outbound lari fares from Tbilisi, Kutaisi and Batumi without login."
+    evidence:
+      - https://flights.matare.ge/
+      - https://matare.ge/
+    status: verified
+    last_verified: 2026-12-30
+  - name: TKT.ge
+    url: https://tkt.ge/en/fly
+    type: flights
+    scope: local
+    rank: 5
+    notes: "Georgian ticketing platform operated by TNET LLC offering online flight booking in lari."
+    evidence:
+      - https://tkt.ge/en/fly
+      - https://tkt.ge/en/privacy-policy
+    status: verified
+    last_verified: 2026-12-30
+  - name: Go Tour
+    url: https://gotour.ge/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Georgian tour operator selling outbound packages to Turkey, Egypt, Spain and Europe in lari."
+    evidence:
+      - https://gotour.ge/eng/tours/0
+      - https://gotour.ge/eng
+    status: verified
+    last_verified: 2026-12-30
+  - name: ITA Georgia
+    url: https://itageorgia.ge/
+    type: package
+    scope: local
+    rank: 7
+    notes: "IATA-accredited Georgian travel agency (64320174) selling outbound tour packages, cruises and flights in lari."
+    evidence:
+      - https://itageorgia.ge/
+      - https://itageorgia.ge/turebi/
+    status: verified
+    last_verified: 2026-12-30
+  - name: Georgian Airways
+    url: https://georgian-airways.com/
+    type: flights
+    scope: local
+    rank: 8
+    notes: "Georgia's national airline operating international routes from Tbilisi with direct online booking without login."
+    evidence:
+      - https://flights.georgian-airways.com/en/
+      - https://georgian-airways.com/en/ourcompany/legal-notice
+    status: verified
+    last_verified: 2026-12-30
