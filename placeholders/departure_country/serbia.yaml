@@ -1,0 +1,152 @@
+country: Serbia
+code: RS
+currency: RSD
+languages: [sr]
+airports:
+  - iata: BEG
+    name: Belgrade Nikola Tesla Airport
+    country: RS
+    serves: Belgrade, Vojvodina and central Serbia
+    evidence:
+      - https://avio.rs/avio-karte-letovi-iz-beograda/
+      - https://ekarte.rs/
+  - iata: INI
+    name: Niš Constantine the Great Airport
+    country: RS
+    serves: Niš and southern and eastern Serbia
+    evidence:
+      - https://ini.aerodromisrbije.rs/en/
+      - https://aerodromisrbije.rs/
+  - iata: KVO
+    name: Morava Airport Kraljevo
+    country: RS
+    serves: Kraljevo, Čačak, Kragujevac and central-western Serbia
+    evidence:
+      - https://kvo.aerodromisrbije.rs/en/
+      - https://avio.rs/avio-karte-letovi-iz-kraljeva/
+  - iata: BUD
+    name: Budapest Ferenc Liszt International Airport
+    country: HU
+    serves: Northern Serbia travellers using daily cross-border shuttles
+    evidence:
+      - https://www.bud.hu/en
+      - https://geatours.rs/
+      - https://avio.rs/avio-karte-letovi-iz-budimpeste/
+  - iata: TSR
+    name: Timișoara Traian Vuia International Airport
+    country: RO
+    serves: Northeastern Serbia travellers using cross-border shuttles
+    evidence:
+      - https://aerotim.ro/
+      - https://geatours.rs/
+  - iata: TGD
+    name: Podgorica Airport
+    country: ME
+    serves: Southwestern Serbia travellers on regional Montenegro routes
+    evidence:
+      - https://montenegroairports.com/
+      - https://avio.rs/avio-karte-letovi-iz-podgorice/
+  - iata: SOF
+    name: Sofia Airport
+    country: BG
+    serves: Southeastern Serbia travellers near the Bulgarian border
+    evidence:
+      - https://sofia-airport.eu/en/
+sites:
+  - name: Travelland
+    url: https://www.travelland.rs/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Belgrade tour operator (OTP 123/2021) selling outbound holiday packages quoted in euros and payable in dinars."
+    evidence:
+      - https://www.travelland.rs/
+      - https://www.travelland.rs/kontakt
+    status: verified
+    last_verified: 2026-12-30
+  - name: Belvi Travel
+    url: https://belvi.rs/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Belgrade tour operator (OTP-116/2021, Milenijum guarantee) selling outbound packages quoted in euros."
+    evidence:
+      - https://belvi.rs/
+    status: verified
+    last_verified: 2026-12-30
+  - name: Viva Travel
+    url: https://www.vivatravel.rs/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Licensed Serbian tour operator (OTP 63/2021, IATA and YUTA member) selling outbound packages in euros."
+    evidence:
+      - https://www.vivatravel.rs/
+      - https://www.vivatravel.rs/strana/licenca-viva-travel
+    status: verified
+    last_verified: 2026-12-30
+  - name: Argus Tours
+    url: https://argus.rs/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Serbian tour operator (OTP 89/2021, Triglav guarantee) selling outbound bus and flight holiday packages."
+    evidence:
+      - https://argus.rs/
+      - https://argus.rs/aranzmani/gradovi-evrope
+    status: verified
+    last_verified: 2026-12-30
+  - name: Wayout
+    url: https://www.wayout.rs/sr
+    type: package
+    scope: local
+    rank: 5
+    notes: "Serbian charter tour operator (OTP 117/2021) selling Egypt and Mediterranean holiday packages in euros."
+    evidence:
+      - https://www.wayout.rs/sr
+      - https://www.wayout.rs/sr/ture/egipat
+    status: verified
+    last_verified: 2026-12-30
+  - name: Avio.rs
+    url: https://avio.rs/
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Accredited IATA flight agency (Air Fantast d.o.o.) showing dinar and euro airfares without login."
+    evidence:
+      - https://avio.rs/
+      - https://avio.rs/avio-karte-letovi-iz-beograda/
+    status: verified
+    last_verified: 2026-12-30
+  - name: eKarte.rs
+    url: https://ekarte.rs/
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Serbian online flight portal (DOO Travel Zone) showing starting euro fares from Belgrade without login."
+    evidence:
+      - https://ekarte.rs/
+      - https://ekarte.rs/uslovi-koriscenja/
+    status: verified
+    last_verified: 2026-12-30
+  - name: Oktopod Travel
+    url: https://www.oktopod.rs/
+    type: package
+    scope: local
+    rank: 8
+    notes: "Serbian multi-branch travel agency selling European city and Mediterranean packages quoted in euros."
+    evidence:
+      - https://www.oktopod.rs/
+    status: verified
+    last_verified: 2026-12-30
+  - name: Sabra Travel
+    url: https://www.sabra.rs/
+    type: package
+    scope: local
+    rank: 9
+    notes: "Belgrade tour operator selling European city breaks and Greek holiday packages quoted in euros."
+    evidence:
+      - https://www.sabra.rs/
+      - https://www.sabra.rs/evropski-gradovi-avionom/323
+    status: verified
+    last_verified: 2026-12-30
