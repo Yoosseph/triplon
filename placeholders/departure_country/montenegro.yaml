@@ -1,0 +1,114 @@
+country: Montenegro
+code: ME
+currency: EUR
+languages: [sr]
+airports:
+  - iata: TGD
+    name: Podgorica Airport
+    country: ME
+    serves: Podgorica, central and northern Montenegro
+    evidence:
+      - https://montenegroairports.com/en/podgorica-airport/
+      - https://airmontenegro.com/me/
+  - iata: TIV
+    name: Tivat Airport
+    country: ME
+    serves: Tivat, Kotor, Budva and the Montenegrin coast
+    evidence:
+      - https://airmontenegro.com/me/
+      - https://avio.me/
+  - iata: DBV
+    name: Dubrovnik Airport
+    country: HR
+    serves: Herceg Novi, western Bay of Kotor and Montenegro travellers
+    evidence:
+      - https://www.montenegro.com/en/blog/getting-to-montenegro
+  - iata: TIA
+    name: Tirana International Airport
+    country: AL
+    serves: Southern and central Montenegro travellers using low-cost flights via Tirana
+    evidence:
+      - https://www.tirana-airport.com/
+      - https://milleniumtravel.me/
+sites:
+  - name: Gallileo
+    url: https://gallileo.me/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Podgorica tour operator (licence 12) selling group flight and bus outbound packages in euros without login."
+    evidence:
+      - https://gallileo.me/
+      - https://gallileo.me/ture/bec-u-januaru-5-dana/
+      - https://gallileo.me/o-nama/
+    status: verified
+    last_verified: 2026-12-30
+  - name: Montesol Travel
+    url: https://montesoltravel.me/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Podgorica travel agency selling European and long-haul outbound flight packages in euros with departure dates."
+    evidence:
+      - https://montesoltravel.me/
+      - https://montesoltravel.me/me/ture/cijela_ponuda/
+      - https://montesoltravel.me/me/kontakt/
+    status: verified
+    last_verified: 2026-12-30
+  - name: Air Montenegro
+    url: https://airmontenegro.com/me/
+    type: flights
+    scope: local
+    rank: 3
+    notes: "Montenegro national airline (To Montenegro DOO) selling international flights in euros from Podgorica and Tivat."
+    evidence:
+      - https://airmontenegro.com/me/
+      - https://flights.airmontenegro.com/sr-latn-rs/
+    status: verified
+    last_verified: 2026-12-30
+  - name: GoDiscover
+    url: https://godiscover.me/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Nikšić tour operator (licence 677) selling group and individual outbound holiday packages priced in euros."
+    evidence:
+      - https://godiscover.me/travels
+      - https://godiscover.me/contact
+    status: verified
+    last_verified: 2026-12-30
+  - name: Millenium Travel
+    url: https://milleniumtravel.me/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Montenegrin travel agency listing outbound packages from Podgorica in euros plus Tirana airport transfers."
+    evidence:
+      - https://milleniumtravel.me/
+      - https://milleniumtravel.me/terms-and-conditions/
+    status: verified
+    last_verified: 2026-12-30
+  - name: Allegra Krstarenja
+    url: https://www.allegrakrstarenja.com/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Bar-based cruise and group package operator (licence 197, IATA) pricing outbound trips in euros."
+    evidence:
+      - https://www.allegrakrstarenja.com/
+      - https://www.allegrakrstarenja.com/grupna-krstarenja
+      - https://www.allegrakrstarenja.com/pravne-informacije
+    status: verified
+    last_verified: 2026-12-30
+  - name: Avio.me
+    url: https://avio.me/
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Dedicated Montenegrin flight portal by IATA agency Air Fantast showing euro airfares from Podgorica and Tivat."
+    evidence:
+      - https://avio.me/
+      - https://avio.me/ponude/podgorica-rim/
+      - https://avio.me/o-nama/
+    status: verified
+    last_verified: 2026-12-30
