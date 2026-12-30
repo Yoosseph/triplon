@@ -1,0 +1,124 @@
+country: Belarus
+code: BY
+currency: BYN
+languages: [be, ru]
+airports:
+  - iata: MSQ
+    name: Minsk National Airport
+    country: BY
+    serves: Minsk and Belarus for flights to Russia, Turkey, UAE, Egypt, Caucasus and Asia
+    evidence:
+      - https://belavia.by/predlozheniya/
+      - https://en.wikipedia.org/wiki/Minsk_National_Airport
+  - iata: BQT
+    name: Brest Airport
+    country: BY
+    serves: Brest Region for regional flights and seasonal charters
+    evidence:
+      - https://belavia.by/predlozheniya/
+      - https://en.wikipedia.org/wiki/Brest_Airport
+  - iata: GME
+    name: Gomel Airport
+    country: BY
+    serves: Gomel Region for regional flights and seasonal charters
+    evidence:
+      - https://en.wikipedia.org/wiki/Gomel_Airport
+  - iata: VNO
+    name: Vilnius Airport
+    country: LT
+    serves: Belarusian travellers crossing overland for EU and Schengen flights
+    evidence:
+      - https://www.teztour.by/
+      - https://en.wikipedia.org/wiki/Vilnius_Airport
+  - iata: WAW
+    name: Warsaw Chopin Airport
+    country: PL
+    serves: Belarusian travellers crossing overland for EU and long-haul flights
+    evidence:
+      - https://en.wikipedia.org/wiki/Warsaw_Chopin_Airport
+sites:
+  - name: Belavia
+    url: https://belavia.by/
+    type: flights
+    scope: local
+    rank: 1
+    notes: "Belarusian national airline showing ruble fares from Minsk and Brest; EU, UK and Swiss airspace remain closed to it."
+    evidence:
+      - https://belavia.by/
+      - https://belavia.by/predlozheniya/
+      - https://by.belavia.by/
+    status: verified
+    last_verified: 2026-12-30
+  - name: Holiday.by
+    url: https://www.holiday.by/
+    type: comparison
+    scope: local
+    rank: 2
+    notes: "Belarusian travel portal comparing outbound holiday packages in Belarusian rubles from local tour operators."
+    evidence:
+      - https://www.holiday.by/tours
+      - https://www.holiday.by/about
+    status: verified
+    last_verified: 2026-12-30
+  - name: SoftTour
+    url: https://www.softtour.by/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Belarusian tour agency displaying outbound package prices in rubles from five Belarusian cities without login."
+    evidence:
+      - https://www.softtour.by/
+    status: verified
+    last_verified: 2026-12-30
+  - name: Top-Tour
+    url: https://toptour.by/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Licensed Belarusian tour operator showing outbound holiday packages from Minsk in Belarusian rubles without login."
+    evidence:
+      - https://toptour.by/
+    status: verified
+    last_verified: 2026-12-30
+  - name: TopAvia
+    url: https://topavia.by/
+    type: flights
+    scope: local
+    rank: 5
+    notes: "Belarusian online flight agency displaying Minsk airfare deals in Belarusian rubles without login."
+    evidence:
+      - https://topavia.by/
+      - https://topavia.by/directions/
+    status: verified
+    last_verified: 2026-12-30
+  - name: Aviasales.by
+    url: https://www.aviasales.by/
+    type: comparison
+    scope: local
+    rank: 6
+    notes: "Localized Belarusian flight comparison site displaying ruble airfares from Minsk without login; booking happens elsewhere."
+    evidence:
+      - https://www.aviasales.by/
+      - https://www.aviasales.by/countries/belarus-by
+    status: verified
+    last_verified: 2026-12-30
+  - name: Traveling.by
+    url: https://traveling.by/tours
+    type: comparison
+    scope: local
+    rank: 7
+    notes: "Belarusian tour aggregator comparing outbound packages from more than 70 local agencies."
+    evidence:
+      - https://traveling.by/tours
+    status: verified
+    last_verified: 2026-12-30
+  - name: TEZ TOUR Belarus
+    url: https://www.teztour.by/
+    type: package
+    scope: local
+    rank: 8
+    notes: "Local TEZ TOUR operator in Belarus offering outbound packages from Minsk, regional airports and Vilnius."
+    evidence:
+      - https://www.teztour.by/
+    status: verified
+    last_verified: 2026-12-30
