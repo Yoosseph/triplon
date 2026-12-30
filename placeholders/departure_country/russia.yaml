@@ -1,0 +1,169 @@
+country: Russia
+code: RU
+currency: RUB
+languages: [ru]
+airports:
+  - iata: SVO
+    name: Sheremetyevo International Airport
+    country: RU
+    serves: Moscow and central Russia
+    evidence:
+      - https://svo.su/en/main
+  - iata: DME
+    name: Moscow Domodedovo Airport
+    country: RU
+    serves: Moscow and central Russia
+    evidence:
+      - https://en.wikipedia.org/wiki/Domodedovo_International_Airport
+  - iata: VKO
+    name: Vnukovo International Airport
+    country: RU
+    serves: Moscow and central Russia
+    evidence:
+      - https://www.vnukovo.ru/en/
+  - iata: LED
+    name: Pulkovo Airport
+    country: RU
+    serves: Saint Petersburg and northwestern Russia
+    evidence:
+      - https://pulkovoairport.ru/
+  - iata: AER
+    name: Sochi International Airport
+    country: RU
+    serves: Sochi and southern Russia international hub
+    evidence:
+      - https://en.wikipedia.org/wiki/Sochi_International_Airport
+  - iata: SVX
+    name: Koltsovo Airport
+    country: RU
+    serves: Yekaterinburg and the Urals
+    evidence:
+      - https://ar-svx.ru/
+  - iata: OVB
+    name: Tolmachevo Airport
+    country: RU
+    serves: Novosibirsk and western Siberia
+    evidence:
+      - https://tolmachevo.ru/
+  - iata: KZN
+    name: Kazan International Airport
+    country: RU
+    serves: Kazan and Tatarstan
+    evidence:
+      - https://www.kazan.aero/
+  - iata: UFA
+    name: Ufa International Airport
+    country: RU
+    serves: Ufa and Bashkortostan
+    evidence:
+      - https://www.airportufa.ru/
+  - iata: MRV
+    name: Mineralnye Vody Airport
+    country: RU
+    serves: Mineralnye Vody and the North Caucasus
+    evidence:
+      - https://mvairport.ru/
+sites:
+  - name: Tutu.ru
+    url: https://www.tutu.ru/
+    type: comparison
+    scope: local
+    rank: 1
+    notes: "Russian multi-modal travel platform selling international flights, trains, buses, hotels and package tours in rubles without login."
+    evidence:
+      - https://www.tutu.ru/
+    status: verified
+    last_verified: 2026-12-30
+  - name: Aviasales
+    url: https://www.aviasales.ru/
+    type: flights
+    scope: local
+    rank: 2
+    notes: "Russian flight comparison site showing domestic and international airfares in rubles without login; booking happens elsewhere."
+    evidence:
+      - https://www.aviasales.ru/
+      - https://www.aviasales.ru/routes/mow/ist
+    status: verified
+    last_verified: 2026-12-30
+  - name: Yandex Travel
+    url: https://travel.yandex.ru/
+    type: comparison
+    scope: local
+    rank: 3
+    notes: "Russian travel portal by Yandex selling outbound hotels, flights, trains and package tours in rubles without login."
+    evidence:
+      - https://travel.yandex.ru/
+      - https://travel.yandex.ru/hotels/istanbul-istanbul-tr/
+    status: verified
+    last_verified: 2026-12-30
+  - name: Ostrovok.ru
+    url: https://ostrovok.ru/
+    type: hotels
+    scope: local
+    rank: 4
+    notes: "Russian hotel booking platform displaying international accommodations in rubles for Russian cards without login."
+    evidence:
+      - https://ostrovok.ru/hotel/turkey/istanbul/?currency=RUB
+    status: verified
+    last_verified: 2026-12-30
+  - name: Travelata
+    url: https://travelata.ru/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Online package tour aggregator (ATA member) selling outbound holidays to Turkey, Egypt, UAE and Asia in rubles."
+    evidence:
+      - https://travelata.ru/
+      - https://travelata.ru/about
+    status: verified
+    last_verified: 2026-12-30
+  - name: Level.Travel
+    url: https://level.travel/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Package holiday aggregator (OOO Level Travel) comparing multi-operator outbound tours in rubles without login."
+    evidence:
+      - https://level.travel/
+    status: verified
+    last_verified: 2026-12-30
+  - name: Onlinetours
+    url: https://www.onlinetours.ru/
+    type: package
+    scope: local
+    rank: 7
+    notes: "Outbound package tour agency (RTA 0038217) supporting Mir cards and SBP payments in rubles."
+    evidence:
+      - https://www.onlinetours.ru/
+    status: verified
+    last_verified: 2026-12-30
+  - name: FUN&SUN
+    url: https://fstravel.com/
+    type: package
+    scope: local
+    rank: 8
+    notes: "Russian outbound tour operator (OOO TT-Travel) selling package holidays to Turkey, Egypt, UAE, Vietnam and Maldives in rubles."
+    evidence:
+      - https://fstravel.com/
+    status: verified
+    last_verified: 2026-12-30
+  - name: PEGAS Touristik
+    url: https://pegast.ru/
+    type: package
+    scope: local
+    rank: 9
+    notes: "Russian tour operator selling outbound holiday packages to Egypt, Turkey, UAE, Thailand and China in rubles."
+    evidence:
+      - https://pegast.ru/
+    status: verified
+    last_verified: 2026-12-30
+  - name: Anex Tour
+    url: https://anextour.ru/
+    type: package
+    scope: local
+    rank: 10
+    notes: "Russian outbound tour operator selling international package holidays in rubles without login."
+    evidence:
+      - https://anextour.ru/
+    status: verified
+    last_verified: 2026-12-30
