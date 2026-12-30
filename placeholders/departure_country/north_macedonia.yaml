@@ -1,0 +1,108 @@
+country: North Macedonia
+code: MK
+currency: MKD
+languages: [mk]
+airports:
+  - iata: SKP
+    name: Skopje International Airport
+    country: MK
+    serves: Skopje and most of North Macedonia
+    evidence:
+      - https://airports.com.mk/en
+      - https://avio.net.mk/blog/chetiri-milioni-patnici-makedonski-aerodromi-2026/
+  - iata: OHD
+    name: Ohrid St. Paul the Apostle Airport
+    country: MK
+    serves: Ohrid and southwestern North Macedonia
+    evidence:
+      - https://ohd.airports.com.mk/en
+      - https://avio.net.mk/blog/chetiri-milioni-patnici-makedonski-aerodromi-2026/
+  - iata: PRN
+    name: Pristina International Airport Adem Jashari
+    country: XK
+    serves: Northern North Macedonia and Skopje travellers via cross-border transfer
+    evidence:
+      - https://isplit.mk/transfers/international/
+  - iata: SKG
+    name: Thessaloniki Airport Makedonia
+    country: GR
+    serves: Southern North Macedonia and Skopje travellers via cross-border transfer
+    evidence:
+      - https://www.skg-airport.gr/en/
+      - https://isplit.mk/transfers/international/
+  - iata: SOF
+    name: Vasil Levski Sofia Airport
+    country: BG
+    serves: Eastern North Macedonia travellers via cross-border transfer
+    evidence:
+      - https://sofia-airport.eu/en/
+      - https://isplit.mk/transfers/international/
+sites:
+  - name: Fibula Travel Macedonia
+    url: https://www.fibula.mk/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Skopje tour operator (Fibula Er Travel DOOEL) selling Antalya charter packages and city breaks from Skopje in euros."
+    evidence:
+      - https://www.fibula.mk/
+      - https://www.fibula.mk/antalija
+      - https://www.fibula.mk/za-nas
+    status: verified
+    last_verified: 2026-12-30
+  - name: Savana Travel
+    url: https://www.online.savana.travel/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Skopje travel agency (SAVANA DOO) selling Greece and Antalya charter holiday packages in euros without login."
+    evidence:
+      - https://www.online.savana.travel/
+      - https://www.online.savana.travel/paket-aranzmani-antalija-turcija/
+      - https://www.online.savana.travel/about-us/
+    status: verified
+    last_verified: 2026-12-30
+  - name: Skaut
+    url: https://skaut.mk/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Licence A Skopje tour operator selling European bus and holiday packages in euros."
+    evidence:
+      - https://skaut.mk/
+      - https://skaut.mk/mk/za-nas
+      - https://skaut.mk/mk/kategorija/39-leto-2027
+    status: verified
+    last_verified: 2026-12-30
+  - name: Atlantic Travel
+    url: https://atlantic.com.mk/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Štip and Skopje travel agency selling Greece and Balkan holiday packages priced directly in Macedonian denars."
+    evidence:
+      - https://atlantic.com.mk/
+      - https://atlantic.com.mk/about
+    status: verified
+    last_verified: 2026-12-30
+  - name: Camellia Travel
+    url: https://camelliatravel.com.mk/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Skopje travel agency selling European city breaks, summer packages and charter holidays in euros."
+    evidence:
+      - https://camelliatravel.com.mk/nova-godina-solun-1231.html
+      - https://camelliatravel.com.mk/about-camellia.php
+    status: verified
+    last_verified: 2026-12-30
+  - name: AvionskiBileti.mk
+    url: https://www.avionskibileti.mk/
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Macedonian flight booking site operated by IATA agency Air Fantast showing Skopje departure fares in euros."
+    evidence:
+      - https://www.avionskibileti.mk/
+    status: verified
+    last_verified: 2026-12-30
