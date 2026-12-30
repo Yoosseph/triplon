@@ -51,17 +51,44 @@ function radioControl({ placeholder, options }: Question, id: string): Control {
 }
 
 export const multiSelectControl: CreateControl = ({ placeholder, options }, id) => {
-  const choices = options.map((option, i) => choice('checkbox', `${id}-${i}`, id, option))
+  const choices = options.map((option, i) => {
+    const rank = el('span', { class: 'choice__rank', 'aria-hidden': 'true' })
+    const item = choice('checkbox', `${id}-${i}`, id, option)
+    item.element.querySelector('label')?.prepend(rank)
+    return { ...item, rank }
+  })
+  let order: string[] = []
+  const syncRanks = () => {
+    for (const { input, rank } of choices) {
+      const index = order.indexOf(input.value)
+      rank.textContent = index >= 0 && order.length > 1 ? `${index + 1}. ` : ''
+    }
+  }
+  for (const { input } of choices) {
+    input.addEventListener('change', () => {
+      if (input.checked) {
+        if (!order.includes(input.value)) order.push(input.value)
+      } else {
+        order = order.filter((value) => value !== input.value)
+      }
+      syncRanks()
+    })
+  }
   const element = el('div', { class: 'choices choices--multiple' }, ...choices.map(({ element }) => element))
   if (placeholder.searchable) element.prepend(choiceFilter(id, options, choices.map(({ element }) => element)))
   return {
     element,
     read() {
-      const values = choices.filter(({ input }) => input.checked).map(({ input }) => input.value)
-      return values.length > 0 ? values : null
+      const checked = new Set(choices.filter(({ input }) => input.checked).map(({ input }) => input.value))
+      order = order.filter((value) => checked.has(value))
+      for (const value of checked) if (!order.includes(value)) order.push(value)
+      syncRanks()
+      return order.length > 0 ? [...order] : null
     },
     write(answer) {
-      for (const { input } of choices) input.checked = (answer as string[] | null)?.includes(input.value) ?? false
+      order = Array.isArray(answer) ? [...(answer as string[])] : []
+      for (const { input } of choices) input.checked = order.includes(input.value)
+      syncRanks()
     },
   }
 }

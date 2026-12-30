@@ -376,6 +376,11 @@ h2 {
   cursor: pointer;
 }
 
+.choice__rank {
+  font-weight: 700;
+  color: var(--accent);
+}
+
 .choice:has(.choice__help) {
   align-items: flex-start;
   padding-bottom: 8px;

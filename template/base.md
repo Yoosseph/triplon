@@ -13,6 +13,7 @@ Search travel websites and find trips that match my request below. You need live
 - {{budget}}
 - {{currency}}
 - {{trip_type}}
+- {{accommodation}}
 - {{extras}}
 - {{result_count}}
 - {{ranking}}
@@ -35,7 +36,7 @@ Only after finishing the sites above, continue down this list in order, as far a
 
 {{departure_country.extended_sites}}
 
-You may combine a flight and a hotel from different sites into one trip. If you do, link to both and add up the total.
+You may combine a flight and a hotel, Airbnb or holiday rental from different sites into one trip. If you do, link to both and add up the total.
 
 ## Rules
 

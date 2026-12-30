@@ -1,0 +1,19 @@
+order: 95
+question: What kind of accommodation do you prefer?
+help: Pick one or more in order of preference (first picked is highest), or choose No preference for a mix of ideas.
+input: multi_select
+required: false
+options:
+  - {value: hotel, label: Hotel, prompt: hotel}
+  - {value: airbnb, label: Airbnb or holiday rental, prompt: Airbnb or holiday rental}
+  - {value: apartment, label: Apartment or aparthotel, prompt: apartment or aparthotel}
+  - {value: resort, label: Resort or all-inclusive, prompt: resort or all-inclusive}
+  - {value: villa, label: Villa or holiday home, prompt: villa or holiday home}
+  - {value: boutique, label: Boutique hotel or B&B, prompt: boutique hotel or B&B}
+  - {value: hostel, label: Hostel or budget stay, prompt: hostel or budget stay}
+no_answer:
+  label: No preference, give me ideas
+  sentence: "Accommodation: no preference — suggest a mix of accommodation types (such as hotels, Airbnbs or apartments) that fit the trip."
+validation:
+  message: Choose at least one accommodation type, or choose No preference, give me ideas.
+sentence: "Preferred accommodation (in order of preference): {{value}}."

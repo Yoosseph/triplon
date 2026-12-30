@@ -39,8 +39,14 @@ export function describeAnswer(placeholder: Placeholder, options: Option[], answ
     }
     case 'select':
       return options.filter((option) => option.value === answer).map(optionText).join('')
-    case 'multi_select':
-      return options.filter((option) => (answer as string[]).includes(option.value)).map(optionText).join(', ')
+    case 'multi_select': {
+      const byValue = new Map(options.map((option) => [option.value, option]))
+      return (answer as string[])
+        .map((value) => byValue.get(value))
+        .filter((option): option is Option => option !== undefined)
+        .map(optionText)
+        .join(', ')
+    }
   }
 }
 

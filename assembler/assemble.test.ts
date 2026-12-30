@@ -36,7 +36,7 @@ test('full answers', () => {
 - Nights: 7 to 10.
 - Travellers: 1 adult and 3 children (aged 4, 7 and 9).
 - Budget: 20000 EUR.
-- Type: Beach, City.
+- Type: City, Beach.
 - Must have: Pool
 
 Airports:
