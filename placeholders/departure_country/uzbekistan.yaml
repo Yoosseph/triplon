@@ -1,0 +1,120 @@
+country: Uzbekistan
+code: UZ
+currency: UZS
+languages: [uz, ru]
+airports:
+  - iata: TAS
+    name: Tashkent International Airport
+    country: UZ
+    serves: Tashkent and eastern Uzbekistan
+    evidence:
+      - https://uzairports.com/page/15
+  - iata: SKD
+    name: Samarkand International Airport
+    country: UZ
+    serves: Samarkand and central Uzbekistan
+    evidence:
+      - https://uzairports.com/page/16
+  - iata: BHK
+    name: Bukhara International Airport
+    country: UZ
+    serves: Bukhara and south-central Uzbekistan
+    evidence:
+      - https://uzairports.com/page/17
+  - iata: UGC
+    name: Urgench International Airport
+    country: UZ
+    serves: Urgench, Khiva and western Uzbekistan
+    evidence:
+      - https://uzairports.com/page/18
+  - iata: FEG
+    name: Fergana International Airport
+    country: UZ
+    serves: Fergana and the Fergana Valley
+    evidence:
+      - https://uzairports.com/page/24
+sites:
+  - name: Uzbekistan Airways
+    url: https://www.uzairways.com/en
+    type: flights
+    scope: local
+    rank: 1
+    notes: "Uzbekistan's national airline operating international flights from Tashkent and regional hubs with online fares without login."
+    evidence:
+      - https://www.uzairways.com/en
+    status: verified
+    last_verified: 2026-12-31
+  - name: Aviasales.uz
+    url: https://www.aviasales.uz/
+    type: comparison
+    scope: local
+    rank: 2
+    notes: "Localized flight comparison site for Uzbekistan in Russian and Uzbek showing som fares without login; booking happens elsewhere."
+    evidence:
+      - https://www.aviasales.uz/
+      - https://www.aviasales.uz/routes/tas/ist
+    status: verified
+    last_verified: 2026-12-31
+  - name: Asialuxe Travel
+    url: https://asialuxe.uz/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Uzbek tour operator and online travel agency selling outbound packages, charters, flights and hotels from Tashkent in som and dollars."
+    evidence:
+      - https://asialuxe.uz/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Tickets.uz
+    url: https://tickets.uz/
+    type: flights
+    scope: local
+    rank: 4
+    notes: "Local online travel agency selling international and domestic flights to Uzbekistan residents with som fares without login."
+    evidence:
+      - https://tickets.uz/
+    status: verified
+    last_verified: 2026-12-31
+  - name: EasyBooking
+    url: https://easybooking.travel/en
+    type: package
+    scope: local
+    rank: 5
+    notes: "Tashkent-based online travel agency and tour operator selling outbound packages, flights, hotels and transfers in som without login."
+    evidence:
+      - https://easybooking.travel/en
+      - https://easybooking.travel/en/promotions
+    status: verified
+    last_verified: 2026-12-31
+  - name: Qanot Sharq
+    url: https://www.qanotsharq.com/en
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Private Uzbek airline operating international flights from Tashkent and Namangan with som selection and online fares."
+    evidence:
+      - https://www.qanotsharq.com/en
+    status: verified
+    last_verified: 2026-12-31
+  - name: Bookhara.uz
+    url: https://bookhara.uz/ru/
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Tashkent online travel agency in Russian and Uzbek showing outbound airfares in som without login."
+    evidence:
+      - https://bookhara.uz/ru/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Centrum Air
+    url: https://centrum-air.com/en
+    type: flights
+    scope: local
+    rank: 8
+    notes: "Private Uzbek airline operating international flights from Uzbekistan; booking subdomain triggers Cloudflare Turnstile verification."
+    evidence:
+      - https://centrum-air.com/en
+      - https://centrum-air.com/en/price-map
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-31
