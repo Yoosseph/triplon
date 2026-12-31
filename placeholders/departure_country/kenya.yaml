@@ -1,0 +1,110 @@
+country: Kenya
+code: KE
+currency: KES
+languages: [en, sw]
+airports:
+  - iata: NBO
+    name: Jomo Kenyatta International Airport
+    country: KE
+    serves: Nairobi and central Kenya
+    evidence:
+      - https://www.kaa.go.ke/airports/jkia/
+      - https://www.kaa.go.ke/airports/
+  - iata: MBA
+    name: Moi International Airport
+    country: KE
+    serves: Mombasa and coastal Kenya
+    evidence:
+      - https://www.kaa.go.ke/airports/moi-international/
+  - iata: KIS
+    name: Kisumu International Airport
+    country: KE
+    serves: Kisumu and western Kenya
+    evidence:
+      - https://www.kaa.go.ke/airports/kisumu/
+sites:
+  - name: Kenya Airways
+    url: https://www.kenya-airways.com/en/
+    type: flights
+    scope: local
+    rank: 1
+    notes: "Kenya's national airline selling outbound flights from Nairobi in Kenyan shillings without login."
+    evidence:
+      - https://www.kenya-airways.com/en/
+      - https://www.kenya-airways.com/en_ke/flights-from-nairobi-to-dubai/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Travelstart Kenya
+    url: https://www.travelstart.co.ke/
+    type: flights
+    scope: local
+    rank: 2
+    notes: "Kenyan online travel agency selling international flights from Nairobi in Kenyan shillings without login."
+    evidence:
+      - https://www.travelstart.co.ke/
+      - https://www.travelstart.co.ke/lp/destinations
+    status: verified
+    last_verified: 2026-12-31
+  - name: Jambojet
+    url: https://www.jambojet.com/en-US
+    type: flights
+    scope: local
+    rank: 3
+    notes: "Kenyan low-cost airline selling regional outbound flights in Kenyan shillings with M-Pesa payment without login."
+    evidence:
+      - https://www.jambojet.com/en-US
+      - https://www.jambojet.com/holiday-deals
+    status: verified
+    last_verified: 2026-12-31
+  - name: Travelwings Kenya
+    url: https://www.travelwings.com/ke/en
+    type: flights
+    scope: local
+    rank: 4
+    notes: "Online travel agency for Kenya displaying outbound international airfares in Kenyan shillings without login."
+    evidence:
+      - https://www.travelwings.com/ke/en
+    status: verified
+    last_verified: 2026-12-31
+  - name: Wakanow Kenya
+    url: https://www.wakanow.co.ke/
+    type: flights
+    scope: local
+    rank: 5
+    notes: "Regional online travel agency serving Kenya with outbound flight deals from Nairobi in Kenyan shillings."
+    evidence:
+      - https://www.wakanow.co.ke/
+      - https://www.wakanow.co.ke/packages/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Bountiful Safaris
+    url: https://bountifulsafaris.com/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Nairobi-based tour operator selling outbound holiday packages in Kenyan shillings and US dollars without login."
+    evidence:
+      - https://bountifulsafaris.com/
+      - https://bountifulsafaris.com/locations/international-destinations/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Authentic Adventures
+    url: https://authenticadventures.co.ke/holidays/
+    type: package
+    scope: local
+    rank: 7
+    notes: "Kenyan travel agency offering outbound holiday packages from Nairobi in Kenyan shillings without login."
+    evidence:
+      - https://authenticadventures.co.ke/holidays/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Bonfire Adventures
+    url: https://bonfireadventures.com/packages/
+    type: package
+    scope: local
+    rank: 8
+    notes: "Nairobi tour operator listing outbound and regional holiday packages priced in Kenyan shillings without login."
+    evidence:
+      - https://bonfireadventures.com/packages/
+    status: verified
+    last_verified: 2026-12-31
