@@ -1,0 +1,102 @@
+country: Qatar
+code: QA
+currency: QAR
+languages: [ar, en]
+airports:
+  - iata: DOH
+    name: Hamad International Airport
+    country: QA
+    serves: Doha and all of Qatar
+    evidence:
+      - https://visitqatar.com/intl-en/plan-your-trip/getting-here
+      - https://en.wikipedia.org/wiki/Hamad_International_Airport
+      - https://www.qatarairways.com/en-qa/homepage.html
+sites:
+  - name: Qatar Airways
+    url: https://www.qatarairways.com/en-qa/homepage.html
+    type: flights
+    scope: local
+    rank: 1
+    notes: "Qatar's national airline based at Doha (DOH) selling outbound flights worldwide in Qatari riyals without login."
+    evidence:
+      - https://www.qatarairways.com/en-qa/homepage.html
+      - https://www.qatarairways.com/ar-qa/homepage.html
+      - https://www.qatarairways.com/en-qa/offers.html
+    status: verified
+    last_verified: 2026-12-31
+  - name: Regency Travel & Tours
+    url: https://www.regencytravelandtours.com/en
+    type: package
+    scope: local
+    rank: 2
+    notes: "Qatar-based travel agency selling online flights, hotels and holiday packages priced in Qatari riyals without login."
+    evidence:
+      - https://www.regencytravelandtours.com/en
+    status: verified
+    last_verified: 2026-12-31
+  - name: flydubai Qatar
+    url: https://www.flydubai.com/en-qa/flights-from-doha/
+    type: flights
+    scope: local
+    rank: 3
+    notes: "Regional Gulf airline operating outbound flights from Doha with Qatari riyal fares displayed without login."
+    evidence:
+      - https://www.flydubai.com/en-qa/flights-from-doha/
+      - https://www.flydubai.com/en-qa/
+    status: verified
+    last_verified: 2026-12-31
+  - name: flydubai Holidays Qatar
+    url: https://holidays.flydubai.com/en-qa/cheap-holiday-packages/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Regional airline holiday portal selling flight-and-hotel outbound packages from Qatar in Qatari riyals without login."
+    evidence:
+      - https://holidays.flydubai.com/en-qa/cheap-holiday-packages/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Air Arabia Qatar
+    url: https://flights.airarabia.com/en-qa/flights-from-doha
+    type: flights
+    scope: local
+    rank: 5
+    notes: "Regional low-cost airline selling outbound flights from Doha in Qatari riyals across English and Arabic portals."
+    evidence:
+      - https://flights.airarabia.com/en-qa/flights-from-doha
+      - https://flights.airarabia.com/ar-qa/flights-from-doha
+    status: verified
+    last_verified: 2026-12-31
+  - name: Akbar Travels Qatar
+    url: https://www.akbartravels.com/qa/flight?lan=en
+    type: package
+    scope: local
+    rank: 6
+    notes: "Regional online travel agency Qatar storefront offering outbound flights from Doha and holiday packages in Qatari riyals."
+    evidence:
+      - https://www.akbartravels.com/qa/flight?lan=en
+      - https://www.akbartravels.com/qa/holidays/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Aataa Holidays
+    url: https://aataaholidays.com/packages/
+    type: package
+    scope: local
+    rank: 7
+    notes: "Doha-based travel agency selling outbound international holiday packages from Qatar priced in Qatari riyals without login."
+    evidence:
+      - https://aataaholidays.com/
+      - https://aataaholidays.com/packages/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Wego Qatar
+    url: https://www.wego.qa/en
+    type: comparison
+    scope: local
+    rank: 8
+    notes: "Regional flight and hotel comparison site for Qatar; route fare pages trigger Cloudflare Turnstile verification."
+    evidence:
+      - https://www.wego.qa/en
+      - https://www.wego.qa/en/flights
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-31
