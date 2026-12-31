@@ -1,0 +1,116 @@
+country: Dominican Republic
+code: DO
+currency: DOP
+languages: [es]
+airports:
+  - iata: SDQ
+    name: Las Américas International Airport
+    country: DO
+    serves: Santo Domingo and southern Dominican Republic
+    evidence:
+      - https://aeropuertolasamericas.com/
+  - iata: PUJ
+    name: Punta Cana International Airport
+    country: DO
+    serves: Punta Cana and eastern Dominican Republic
+    evidence:
+      - https://www.puntacanainternationalairport.com/en/
+  - iata: STI
+    name: Cibao International Airport
+    country: DO
+    serves: Santiago de los Caballeros and northern-central Dominican Republic
+    evidence:
+      - https://aeropuertocibao.com.do/
+  - iata: POP
+    name: Gregorio Luperón International Airport
+    country: DO
+    serves: Puerto Plata and the north coast
+    evidence:
+      - https://aerodom.com/airports/puerto-plata/
+      - https://aeropuertopuertoplata.com/
+sites:
+  - name: SKYhigh Dominicana
+    url: https://skyhighdo.com/
+    type: flights
+    scope: local
+    rank: 1
+    notes: "Dominican airline operating regional outbound flights from Santo Domingo (SDQ) to the Caribbean, US and South America in US dollars."
+    evidence:
+      - https://skyhighdo.com/
+      - https://skyhighdo.com/en/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Turismocity RD
+    url: https://www.turismocity.com.do/
+    type: comparison
+    scope: local
+    rank: 2
+    notes: "Dominican Republic flight comparison site comparing outbound airfares from Santo Domingo and Punta Cana in US dollars without login."
+    evidence:
+      - https://www.turismocity.com.do/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Viajes Alkasa
+    url: https://www.viajesalkasa.com/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Santo Domingo travel agency selling international tour packages, flights and hotels in US dollars without login."
+    evidence:
+      - https://www.viajesalkasa.com/
+      - https://www.viajesalkasa.com/Tours-Internacionales
+    status: verified
+    last_verified: 2026-12-31
+  - name: Tour Center Dominicana
+    url: https://tourcenterdominicana.com/
+    type: package
+    scope: local
+    rank: 4
+    notes: "MITUR-certified Santo Domingo agency selling guaranteed-departure international tour packages, flights and cruises in US dollars."
+    evidence:
+      - https://tourcenterdominicana.com/
+      - https://tourcenterdominicana.com/home-page/paquetes-turisticos/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Travel Viajes RD
+    url: https://travelviajesdo.com/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Dominican travel agency listing outbound international tour packages from Santo Domingo with US dollar prices without login."
+    evidence:
+      - https://travelviajesdo.com/
+      - https://travelviajesdo.com/viajes/buscar
+    status: verified
+    last_verified: 2026-12-31
+  - name: Copa Airlines Dominican Republic
+    url: https://www.copaair.com/es/vuelos-desde-republica-dominicana
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Regional airline serving SDQ, PUJ and STI with Dominican Republic outbound fare pages in US dollars."
+    evidence:
+      - https://www.copaair.com/es/vuelos-desde-republica-dominicana
+    status: verified
+    last_verified: 2026-12-31
+  - name: TBEO Tours
+    url: https://tbeotours.com/
+    type: package
+    scope: local
+    rank: 7
+    notes: "Santo Domingo travel agency offering outbound international circuits and Caribbean cruises in US dollars without login."
+    evidence:
+      - https://tbeotours.com/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Arajet
+    url: https://vacaciones.arajet.com/
+    type: flights
+    scope: local
+    rank: 8
+    notes: "Dominican low-cost airline based at SDQ and PUJ; main domain triggers Cloudflare verification while vacations portal loads."
+    evidence:
+      - https://vacaciones.arajet.com/
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-31
