@@ -1,0 +1,112 @@
+country: Bangladesh
+code: BD
+currency: BDT
+languages: [bn, en]
+airports:
+  - iata: DAC
+    name: Hazrat Shahjalal International Airport
+    country: BD
+    serves: Dhaka and central Bangladesh
+    evidence:
+      - https://hsia.gov.bd/
+      - https://new.caab.gov.bd/airports/shahjalal.html
+  - iata: CGP
+    name: Shah Amanat International Airport
+    country: BD
+    serves: Chattogram and southeastern Bangladesh
+    evidence:
+      - https://new.caab.gov.bd/airports/chittagong.html
+  - iata: ZYL
+    name: Osmani International Airport
+    country: BD
+    serves: Sylhet and northeastern Bangladesh
+    evidence:
+      - https://new.caab.gov.bd/airports/osmani.html
+sites:
+  - name: ShareTrip
+    url: https://sharetrip.net/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Bangladeshi online travel agency (MoCAT/IATA licensed) selling outbound flights, hotels, holiday packages and visas in taka without login."
+    evidence:
+      - https://sharetrip.net/
+      - https://sharetrip.net/holiday
+      - https://sharetrip.net/flight
+    status: verified
+    last_verified: 2026-12-31
+  - name: GoZayaan
+    url: https://gozayaan.com/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Bangladeshi online travel agency selling outbound flights, hotels, tours and visas with taka fares without login."
+    evidence:
+      - https://gozayaan.com/
+      - https://gozayaan.com/offer/id/363
+    status: verified
+    last_verified: 2026-12-31
+  - name: Firsttrip
+    url: https://firsttrip.com/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Bangladeshi online travel agency offering international flights, hotels, visas and outbound holiday packages in taka without login."
+    evidence:
+      - https://firsttrip.com/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Amy
+    url: https://www.amybd.com/
+    type: flights
+    scope: local
+    rank: 4
+    notes: "Bangladeshi online travel agency (Be Fresh PLC) selling international flights, hotels and holiday packages in taka without login."
+    evidence:
+      - https://www.amybd.com/
+      - https://www.amybd.com/destination?city=Dubai
+    status: verified
+    last_verified: 2026-12-31
+  - name: Shohoz Air
+    url: https://www.shohoz.com/air-tickets
+    type: package
+    scope: local
+    rank: 5
+    notes: "Bangladeshi ticketing platform selling domestic and international flights plus outbound holiday packages in taka without login."
+    evidence:
+      - https://www.shohoz.com/air-tickets
+    status: verified
+    last_verified: 2026-12-31
+  - name: IonTrip
+    url: https://www.iontrip.com/
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Bangladeshi IATA-accredited online travel agency selling international flights and holiday packages with live taka search results without login."
+    evidence:
+      - https://www.iontrip.com/
+    status: verified
+    last_verified: 2026-12-31
+  - name: US-Bangla Airlines
+    url: https://usbair.com/
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Bangladeshi private airline operating outbound routes from Dhaka; flight search triggers Google reCAPTCHA."
+    evidence:
+      - https://usbair.com/
+      - https://usbair.com/plan-your-dream-holidays
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-31
+  - name: Biman Bangladesh Airlines
+    url: https://www.biman-airlines.com/
+    type: flights
+    scope: local
+    rank: 8
+    notes: "Bangladesh's national airline; homepage triggers Cloudflare Turnstile bot verification."
+    evidence:
+      - https://www.biman-airlines.com/
+    status: blocked
+    bot_check: true
+    last_verified: 2026-12-31
