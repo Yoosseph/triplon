@@ -1,0 +1,159 @@
+country: India
+code: IN
+currency: INR
+languages: [en, hi]
+airports:
+  - iata: DEL
+    name: Indira Gandhi International Airport
+    country: IN
+    serves: Delhi, National Capital Region and northern India
+    evidence:
+      - https://en.wikipedia.org/wiki/Indira_Gandhi_International_Airport
+      - https://en.wikipedia.org/wiki/List_of_busiest_airports_in_India
+  - iata: BOM
+    name: Chhatrapati Shivaji Maharaj International Airport
+    country: IN
+    serves: Mumbai, Maharashtra and western India
+    evidence:
+      - https://en.wikipedia.org/wiki/Chhatrapati_Shivaji_Maharaj_International_Airport
+  - iata: BLR
+    name: Kempegowda International Airport
+    country: IN
+    serves: Bengaluru and Karnataka
+    evidence:
+      - https://en.wikipedia.org/wiki/Kempegowda_International_Airport
+  - iata: HYD
+    name: Rajiv Gandhi International Airport
+    country: IN
+    serves: Hyderabad and Telangana
+    evidence:
+      - https://en.wikipedia.org/wiki/Rajiv_Gandhi_International_Airport
+  - iata: MAA
+    name: Chennai International Airport
+    country: IN
+    serves: Chennai and Tamil Nadu
+    evidence:
+      - https://en.wikipedia.org/wiki/Chennai_International_Airport
+  - iata: CCU
+    name: Netaji Subhas Chandra Bose International Airport
+    country: IN
+    serves: Kolkata, West Bengal and eastern India
+    evidence:
+      - https://en.wikipedia.org/wiki/Netaji_Subhas_Chandra_Bose_International_Airport
+  - iata: COK
+    name: Cochin International Airport
+    country: IN
+    serves: Kochi and Kerala
+    evidence:
+      - https://en.wikipedia.org/wiki/Cochin_International_Airport
+  - iata: AMD
+    name: Sardar Vallabhbhai Patel International Airport
+    country: IN
+    serves: Ahmedabad and Gujarat
+    evidence:
+      - https://en.wikipedia.org/wiki/Sardar_Vallabhbhai_Patel_International_Airport
+sites:
+  - name: MakeMyTrip
+    url: https://www.makemytrip.com/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Indian online travel agency selling international holiday packages and flights with rupee pricing without login."
+    evidence:
+      - https://www.makemytrip.com/holidays-international/
+    status: verified
+    last_verified: 2026-12-31
+  - name: EaseMyTrip
+    url: https://www.easemytrip.com/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Indian online travel agency selling flights, hotels and international tour packages in rupees without login."
+    evidence:
+      - https://www.easemytrip.com/holidays/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Thomas Cook India
+    url: https://www.thomascook.in/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Indian tour operator selling international holiday packages in rupees across English and Hindi pages."
+    evidence:
+      - https://www.thomascook.in/holidays/international-tour-packages
+      - https://www.thomascook.in/hindi/holidays/international-tour-packages
+    status: verified
+    last_verified: 2026-12-31
+  - name: SOTC
+    url: https://www.sotc.in/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Indian outbound tour operator listing group and customized international holiday packages in rupees without login."
+    evidence:
+      - https://www.sotc.in/international-tour-packages
+    status: verified
+    last_verified: 2026-12-31
+  - name: Cleartrip
+    url: https://www.cleartrip.com/
+    type: flights
+    scope: local
+    rank: 5
+    notes: "Flipkart-owned Indian online travel agency booking domestic and international flights in rupees; holidays section may block scripts."
+    evidence:
+      - https://www.cleartrip.com/
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-31
+  - name: Pickyourtrail
+    url: https://pickyourtrail.com/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Indian custom international holiday planner displaying per-person rupee package starting prices without login."
+    evidence:
+      - https://pickyourtrail.com/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Kesari Tours
+    url: https://www.kesari.in/
+    type: package
+    scope: local
+    rank: 7
+    notes: "Indian escorted group tour operator selling worldwide outbound packages with rupee pricing without login."
+    evidence:
+      - https://www.kesari.in/
+      - https://www.kesari.in/all-group-tours
+    status: verified
+    last_verified: 2026-12-31
+  - name: TravelTriangle
+    url: https://traveltriangle.com/
+    type: package
+    scope: local
+    rank: 8
+    notes: "Indian holiday marketplace connecting travellers with agencies for international packages priced in rupees."
+    evidence:
+      - https://traveltriangle.com/tour-packages/international
+    status: verified
+    last_verified: 2026-12-31
+  - name: Veena World
+    url: https://www.veenaworld.com/
+    type: package
+    scope: local
+    rank: 9
+    notes: "Indian tour operator listing worldwide outbound holiday packages from India in rupees."
+    evidence:
+      - https://www.veenaworld.com/world
+    status: verified
+    last_verified: 2026-12-31
+  - name: Air India
+    url: https://www.airindia.com/
+    type: flights
+    scope: local
+    rank: 10
+    notes: "India's national airline operating nonstop international flights from Indian hubs; fares require a route search."
+    evidence:
+      - https://www.airindia.com/
+      - https://www.airindia.com/in/en/destinations.html
+    status: verified
+    last_verified: 2026-12-31
