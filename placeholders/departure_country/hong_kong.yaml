@@ -1,0 +1,121 @@
+country: Hong Kong
+code: HK
+currency: HKD
+languages: [zh, en]
+airports:
+  - iata: HKG
+    name: Hong Kong International Airport
+    country: HK
+    serves: All of Hong Kong
+    evidence:
+      - https://www.hongkongairport.com/en/
+      - https://flights.cathaypacific.com/destinations/en_HK/flights-from-hong-kong
+  - iata: SZX
+    name: Shenzhen Bao'an International Airport
+    country: CN
+    serves: Hong Kong travellers using cross-border ferry and land links to Shenzhen
+    evidence:
+      - https://www.hongkongairport.com/en/transport/mainland-connection/hk-sz-airports-link.page
+  - iata: MFM
+    name: Macau International Airport
+    country: MO
+    serves: Hong Kong travellers using cross-border bridge and ferry links to Macau
+    evidence:
+      - https://www.macau-airport.com/en
+      - https://www.hongkongairport.com/en/transport/mainland-connection/airline-check-in-at-prd-and-macao.page
+sites:
+  - name: Wing On Travel
+    url: https://www.wingontravel.com/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Hong Kong outbound travel agency selling guided tours, flights, hotels and cruises priced in Hong Kong dollars without login."
+    evidence:
+      - https://www.wingontravel.com/tours/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Cathay Pacific
+    url: https://www.cathaypacific.com/cx/en_HK.html
+    type: flights
+    scope: local
+    rank: 2
+    notes: "Hong Kong flagship airline selling outbound flights from HKG with Hong Kong dollar fares without login."
+    evidence:
+      - https://www.cathaypacific.com/cx/en_HK.html
+      - https://flights.cathaypacific.com/destinations/en_HK/flights-from-hong-kong
+    status: verified
+    last_verified: 2026-12-31
+  - name: Hutchgo
+    url: https://www.hutchgo.com.hk/
+    type: flights
+    scope: local
+    rank: 3
+    notes: "CK Hutchison Hong Kong online travel agency selling outbound flights, hotels and packages in Hong Kong dollars without login."
+    evidence:
+      - https://www.hutchgo.com.hk/zh-hk/
+      - https://www.hutchgo.com.hk/zh-hk/flights/student
+    status: verified
+    last_verified: 2026-12-31
+  - name: Miramar Travel
+    url: https://tour.hkmiramartravel.com/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Licensed Hong Kong outbound tour and cruise operator (licence 352742) listing packages in Hong Kong dollars."
+    evidence:
+      - https://tour.hkmiramartravel.com/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Big Line Holiday
+    url: https://www.bigline.hk/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Licensed Hong Kong tour operator (licence 352829) offering China and Asia holiday packages in Hong Kong dollars."
+    evidence:
+      - https://www.bigline.hk/search-results
+      - https://www.bigline.hk/tour-group/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Jetour
+    url: https://www.jetour.com.hk/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Hong Kong travel agency selling long-haul guided holiday tours priced in Hong Kong dollars without login."
+    evidence:
+      - https://www.jetour.com.hk/tour
+    status: verified
+    last_verified: 2026-12-31
+  - name: HK Express
+    url: https://www.hkexpress.com/
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Hong Kong low-cost airline serving more than 30 Asian cities from HKG; fares appear upon route search."
+    evidence:
+      - https://www.hkexpress.com/
+      - https://www.hkexpress.com/destinations
+    status: verified
+    last_verified: 2026-12-31
+  - name: Hong Kong Airlines
+    url: https://www.hongkongairlines.com/
+    type: flights
+    scope: local
+    rank: 8
+    notes: "Hong Kong full-service airline operating regional and long-haul flights from HKG; fares appear upon route search."
+    evidence:
+      - https://www.hongkongairlines.com/portal/en_HK/homepage
+    status: verified
+    last_verified: 2026-12-31
+  - name: WWPKG
+    url: https://www.wwpkg.com.hk/
+    type: package
+    scope: local
+    rank: 9
+    notes: "Hong Kong package tour operator; automated browser requests hit a Cloudflare security verification challenge."
+    evidence:
+      - https://www.wwpkg.com.hk/
+    status: blocked
+    bot_check: true
+    last_verified: 2026-12-31
