@@ -1,0 +1,143 @@
+country: China
+code: CN
+currency: CNY
+languages: [zh]
+airports:
+  - iata: PVG
+    name: Shanghai Pudong International Airport
+    country: CN
+    serves: Shanghai and eastern China international flights
+    evidence:
+      - https://en.wikipedia.org/wiki/Shanghai_Pudong_International_Airport
+      - https://en.wikipedia.org/wiki/List_of_the_busiest_airports_in_China
+  - iata: SHA
+    name: Shanghai Hongqiao International Airport
+    country: CN
+    serves: Shanghai regional and East Asia flights
+    evidence:
+      - https://en.wikipedia.org/wiki/Shanghai_Hongqiao_International_Airport
+  - iata: PEK
+    name: Beijing Capital International Airport
+    country: CN
+    serves: Beijing and northern China
+    evidence:
+      - https://en.wikipedia.org/wiki/Beijing_Capital_International_Airport
+  - iata: PKX
+    name: Beijing Daxing International Airport
+    country: CN
+    serves: Beijing, Tianjin and Hebei
+    evidence:
+      - https://en.wikipedia.org/wiki/Beijing_Daxing_International_Airport
+  - iata: CAN
+    name: Guangzhou Baiyun International Airport
+    country: CN
+    serves: Guangzhou and the Pearl River Delta
+    evidence:
+      - https://en.wikipedia.org/wiki/Guangzhou_Baiyun_International_Airport
+  - iata: SZX
+    name: Shenzhen Bao'an International Airport
+    country: CN
+    serves: Shenzhen and southern Guangdong
+    evidence:
+      - https://en.wikipedia.org/wiki/Shenzhen_Bao%27an_International_Airport
+  - iata: TFU
+    name: Chengdu Tianfu International Airport
+    country: CN
+    serves: Chengdu and Sichuan international flights
+    evidence:
+      - https://en.wikipedia.org/wiki/Chengdu_Tianfu_International_Airport
+  - iata: HGH
+    name: Hangzhou Xiaoshan International Airport
+    country: CN
+    serves: Hangzhou and Zhejiang
+    evidence:
+      - https://en.wikipedia.org/wiki/Hangzhou_Xiaoshan_International_Airport
+  - iata: CKG
+    name: Chongqing Jiangbei International Airport
+    country: CN
+    serves: Chongqing and southwestern China
+    evidence:
+      - https://en.wikipedia.org/wiki/Chongqing_Jiangbei_International_Airport
+sites:
+  - name: Fliggy
+    url: https://www.fliggy.com/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Alibaba-backed Chinese travel platform selling outbound flights, hotels, visas and holiday packages in yuan without login."
+    evidence:
+      - https://www.fliggy.com/
+      - https://www.fliggy.com/dujia/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Mafengwo
+    url: https://www.mafengwo.cn/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Chinese travel platform offering outbound independent and group holiday packages priced in yuan without login."
+    evidence:
+      - https://www.mafengwo.cn/
+      - https://www.mafengwo.cn/sales/
+    status: verified
+    last_verified: 2026-12-31
+  - name: CYTS Aoyou
+    url: https://www.aoyou.com/
+    type: package
+    scope: local
+    rank: 3
+    notes: "State-listed Chinese outbound tour operator selling Europe, island and cruise packages in yuan without login."
+    evidence:
+      - https://www.aoyou.com/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Spring Tour
+    url: https://www.springtour.com/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Shanghai-based travel agency selling outbound group tours and flight-plus-hotel packages in yuan without login."
+    evidence:
+      - https://www.springtour.com/
+    status: verified
+    last_verified: 2026-12-31
+  - name: China Tourism Group
+    url: https://www.ourtour.com/zl/
+    type: package
+    scope: local
+    rank: 5
+    notes: "China Tourism Group official platform selling outbound tours, international rail and packages in yuan without login."
+    evidence:
+      - https://www.ourtour.com/zl/
+    status: verified
+    last_verified: 2026-12-31
+  - name: XiamenAir
+    url: https://www.xiamenair.com/zh-cn/
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Chinese airline displaying regional and Southeast Asia outbound flight fares in yuan without login."
+    evidence:
+      - https://www.xiamenair.com/zh-cn/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Juneyao Air
+    url: https://www.juneyaoair.com/
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Shanghai-based airline selling international flights and Southeast Asia flight-plus-hotel packages in yuan without login."
+    evidence:
+      - https://www.juneyaoair.com/home
+    status: verified
+    last_verified: 2026-12-31
+  - name: Hainan Airlines
+    url: https://www.hnair.com/
+    type: flights
+    scope: local
+    rank: 8
+    notes: "Chinese international airline offering route search and outbound fares in yuan without login."
+    evidence:
+      - https://www.hnair.com/
+    status: verified
+    last_verified: 2026-12-31
