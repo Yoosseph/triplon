@@ -1,0 +1,102 @@
+country: Ecuador
+code: EC
+currency: USD
+languages: [es]
+airports:
+  - iata: UIO
+    name: Mariscal Sucre International Airport
+    country: EC
+    serves: Quito and northern and central Ecuador
+    evidence:
+      - https://www.aeropuertoquito.aero/
+      - https://www.aeropuertoquito.aero/itinerarios-internacionales/
+  - iata: GYE
+    name: José Joaquín de Olmedo International Airport
+    country: EC
+    serves: Guayaquil and coastal Ecuador
+    evidence:
+      - https://www.tagsa.aero/
+      - https://www.tagsa.aero/vuelos.html?filtro=D-I
+sites:
+  - name: Turismocity Ecuador
+    url: https://www.turismocity.com.ec/
+    type: comparison
+    scope: local
+    rank: 1
+    notes: "Ecuadorian flight and travel comparison site comparing outbound airfares in US dollars without login."
+    evidence:
+      - https://www.turismocity.com.ec/
+    status: verified
+    last_verified: 2026-12-31
+  - name: LATAM Airlines Ecuador
+    url: https://www.latamairlines.com/ec/es
+    type: flights
+    scope: local
+    rank: 2
+    notes: "Airline operating international routes from Quito and Guayaquil with outbound US dollar fares and holiday packages."
+    evidence:
+      - https://www.latamairlines.com/ec/es
+    status: verified
+    last_verified: 2026-12-31
+  - name: Copa Airlines Ecuador
+    url: https://www.copaair.com/es-ec/
+    type: flights
+    scope: local
+    rank: 3
+    notes: "Regional airline connecting Quito and Guayaquil via Panama to the Americas and Caribbean with US dollar fares without login."
+    evidence:
+      - https://www.copaair.com/es-ec/
+      - https://www.copaair.com/es-ec/vuelos-desde-quito
+      - https://www.copaair.com/es-ec/vuelos-desde-guayaquil
+    status: verified
+    last_verified: 2026-12-31
+  - name: Avianca Ecuador
+    url: https://www.avianca.com/ec/es/
+    type: flights
+    scope: local
+    rank: 4
+    notes: "International airline offering outbound flights from Ecuador in US dollars on Ecuador route pages without login."
+    evidence:
+      - https://www.avianca.com/ec/es/vuelos-desde-quito-a-bogota
+    status: verified
+    last_verified: 2026-12-31
+  - name: Viajala Ecuador
+    url: https://viajala.com.ec/
+    type: comparison
+    scope: local
+    rank: 5
+    notes: "Local flight comparison engine showing outbound international airfares from Ecuadorian airports in US dollars without login."
+    evidence:
+      - https://viajala.com.ec/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Metropolitan Touring Ecuador
+    url: https://metropolitantouring.com.ec/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Ecuadorian tour operator selling international holiday packages in US dollars without login alongside flights and hotels."
+    evidence:
+      - https://metropolitantouring.com.ec/paquetes/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Speedtravel Ecuador
+    url: https://www.speedtravel.com.ec/
+    type: package
+    scope: local
+    rank: 7
+    notes: "Ecuadorian online travel agency offering international flight-plus-hotel packages and airfares priced in US dollars without login."
+    evidence:
+      - https://www.speedtravel.com.ec/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Itiner Ecuador
+    url: https://www.itiner.com.ec/
+    type: package
+    scope: local
+    rank: 8
+    notes: "Ecuadorian travel agency selling outbound flight, hotel and tour packages priced in US dollars without login."
+    evidence:
+      - https://www.itiner.com.ec/paquetes
+    status: verified
+    last_verified: 2026-12-31
