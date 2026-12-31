@@ -1,0 +1,108 @@
+country: Sri Lanka
+code: LK
+currency: LKR
+languages: [si, en]
+airports:
+  - iata: CMB
+    name: Bandaranaike International Airport
+    country: LK
+    serves: Colombo and most of Sri Lanka
+    evidence:
+      - https://www.airport.lk/main
+  - iata: HRI
+    name: Mattala Rajapaksa International Airport
+    country: LK
+    serves: Hambantota and southern Sri Lanka
+    evidence:
+      - https://www.airport.lk/mria/index
+      - https://www.airport.lk/mria/flight_info/international_airlines
+  - iata: JAF
+    name: Jaffna International Airport
+    country: LK
+    serves: Jaffna and northern Sri Lanka with flights to southern India
+    evidence:
+      - https://www.airport.lk/jaf/index
+      - https://www.airport.lk/jaf/flight_info/flight_schedule
+sites:
+  - name: SriLankan Airlines
+    url: https://www.srilankan.com/en_uk/lk
+    type: flights
+    scope: local
+    rank: 1
+    notes: "National airline offering direct and connecting outbound flights from Colombo in Sri Lankan rupees across English and Sinhala sites."
+    evidence:
+      - https://www.srilankan.com/en_uk/lk
+      - https://www.srilankan.com/si-lk/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Findmyfare
+    url: https://www.findmyfare.com/
+    type: flights
+    scope: local
+    rank: 2
+    notes: "Sri Lankan online travel agency selling outbound international flights and holiday packages in rupees without login."
+    evidence:
+      - https://www.findmyfare.com/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Wego Sri Lanka
+    url: https://www.wego.lk/
+    type: comparison
+    scope: local
+    rank: 3
+    notes: "Localized Sri Lankan travel comparison site comparing outbound flight fares from Colombo in rupees without login."
+    evidence:
+      - https://www.wego.lk/
+    status: verified
+    last_verified: 2026-12-31
+  - name: FitsAir
+    url: https://fitsair.com/
+    type: flights
+    scope: local
+    rank: 4
+    notes: "Sri Lankan private international airline selling outbound flights and holiday packages from Colombo in rupees."
+    evidence:
+      - https://fitsair.com/
+    status: verified
+    last_verified: 2026-12-31
+  - name: SriLankan Holidays
+    url: https://www.srilankanholidays.com/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Outbound holiday division of SriLankan Airlines selling flight-and-hotel packages with rupee pricing via currency selector."
+    evidence:
+      - https://www.srilankanholidays.com/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Let's Fly
+    url: https://letsfly.lk/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Colombo-based outbound travel agency listing flight-inclusive international tour packages in Sri Lankan rupees without login."
+    evidence:
+      - https://letsfly.lk/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Gabo Travels
+    url: https://www.gabos.com/
+    type: package
+    scope: local
+    rank: 7
+    notes: "Colombo travel agency (CAASL A-241) listing outbound group holiday packages in Sri Lankan rupees without login."
+    evidence:
+      - https://www.gabos.com/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Aitken Spence Holidays
+    url: https://www.aitkenspenceholidays.lk/
+    type: package
+    scope: local
+    rank: 8
+    notes: "Sri Lankan outbound travel agency publishing international holiday packages with rupee pricing on its packages page."
+    evidence:
+      - https://www.aitkenspenceholidays.lk/
+      - https://www.aitkenspenceholidays.lk/packages.html
+    status: verified
+    last_verified: 2026-12-31
