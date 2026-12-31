@@ -1,0 +1,111 @@
+country: South Africa
+code: ZA
+currency: ZAR
+languages: [en]
+airports:
+  - iata: JNB
+    name: O. R. Tambo International Airport
+    country: ZA
+    serves: Johannesburg, Pretoria and Gauteng
+    evidence:
+      - https://en.wikipedia.org/wiki/O._R._Tambo_International_Airport
+      - https://www.travelwings.com/za/en/offers/cheap-flights-deals-from-south-africa.html
+  - iata: CPT
+    name: Cape Town International Airport
+    country: ZA
+    serves: Cape Town and the Western Cape
+    evidence:
+      - https://en.wikipedia.org/wiki/Cape_Town_International_Airport
+      - https://www.travelstart.co.za/lp/travel-deals
+  - iata: DUR
+    name: King Shaka International Airport
+    country: ZA
+    serves: Durban and KwaZulu-Natal
+    evidence:
+      - https://en.wikipedia.org/wiki/King_Shaka_International_Airport
+      - https://www.travelstart.co.za/lp/travel-deals
+sites:
+  - name: Travelstart
+    url: https://www.travelstart.co.za/
+    type: flights
+    scope: local
+    rank: 1
+    notes: "Cape Town-based South African online travel agency selling domestic and international flights plus holiday packages in rand."
+    evidence:
+      - https://www.travelstart.co.za/
+      - https://www.travelstart.co.za/lp/travel-deals
+      - https://packages.travelstart.co.za/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Pentravel
+    url: https://www.pentravel.co.za/
+    type: package
+    scope: local
+    rank: 2
+    notes: "South African travel agency offering outbound holiday packages, cruises and flights with rand pricing without login."
+    evidence:
+      - https://www.pentravel.co.za/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Flight Centre South Africa
+    url: https://www.flightcentre.co.za/
+    type: package
+    scope: local
+    rank: 3
+    notes: "South African retail and online travel agency selling outbound fly-stay holiday packages and international flights in rand."
+    evidence:
+      - https://www.flightcentre.co.za/holidays
+      - https://www.flightcentre.co.za/flights
+    status: verified
+    last_verified: 2026-12-31
+  - name: Thompsons Holidays
+    url: https://www.thompsons.co.za/
+    type: package
+    scope: local
+    rank: 4
+    notes: "South African outbound tour operator selling international beach, island and multi-destination holiday packages in rand."
+    evidence:
+      - https://www.thompsons.co.za/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Travelwings South Africa
+    url: https://www.travelwings.com/za/en/
+    type: deals
+    scope: local
+    rank: 5
+    notes: "Online travel agency serving South Africa with outbound flight deals from Johannesburg, Cape Town and Durban in rand."
+    evidence:
+      - https://www.travelwings.com/za/en/offers/cheap-flights-deals-from-south-africa.html
+    status: verified
+    last_verified: 2026-12-31
+  - name: Cheapflights South Africa
+    url: https://www.cheapflights.co.za/
+    type: comparison
+    scope: local
+    rank: 6
+    notes: "South African localized flight comparison site displaying outbound airfares in rand without login; booking happens elsewhere."
+    evidence:
+      - https://www.cheapflights.co.za/
+      - https://www.cheapflights.co.za/flights-to-London/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Quintrip
+    url: https://www.quintrip.co.za/
+    type: package
+    scope: local
+    rank: 7
+    notes: "ASATA-member South African outbound tour operator bundling international flights, hotels and transfers in rand."
+    evidence:
+      - https://www.quintrip.co.za/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Webtours
+    url: https://www.webtours.co.za/
+    type: package
+    scope: local
+    rank: 8
+    notes: "South African online travel agency specializing in outbound island and beach holiday packages priced in rand."
+    evidence:
+      - https://www.webtours.co.za/holiday-packages/
+    status: verified
+    last_verified: 2026-12-31
