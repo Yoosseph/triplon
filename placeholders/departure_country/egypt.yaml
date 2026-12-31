@@ -1,0 +1,125 @@
+country: Egypt
+code: EG
+currency: EGP
+languages: [ar, en]
+airports:
+  - iata: CAI
+    name: Cairo International Airport
+    country: EG
+    serves: Greater Cairo and northern Egypt
+    evidence:
+      - https://en.wikipedia.org/wiki/Cairo_International_Airport
+  - iata: SPX
+    name: Sphinx International Airport
+    country: EG
+    serves: Western Greater Cairo and Giza for regional international flights
+    evidence:
+      - https://flights.airarabia.com/en-eg/flights-from-egypt
+      - https://www.nileair.com/
+  - iata: ALY
+    name: Alexandria International Airport
+    country: EG
+    serves: Alexandria and the Nile Delta
+    evidence:
+      - https://en.wikipedia.org/wiki/Alexandria_International_Airport_(Egypt)
+  - iata: HRG
+    name: Hurghada International Airport
+    country: EG
+    serves: Hurghada and the Red Sea coast
+    evidence:
+      - https://en.wikipedia.org/wiki/Hurghada_International_Airport
+  - iata: SSH
+    name: Sharm El Sheikh International Airport
+    country: EG
+    serves: Sharm El Sheikh and South Sinai
+    evidence:
+      - https://en.wikipedia.org/wiki/Sharm_El_Sheikh_International_Airport
+sites:
+  - name: Rehlat Egypt
+    url: https://www.rehlat.com.eg/
+    type: flights
+    scope: local
+    rank: 1
+    notes: "Egyptian online travel agency selling international flights and hotels with Egyptian pound airfares without login."
+    evidence:
+      - https://www.rehlat.com.eg/
+      - https://www.rehlat.com.eg/en/cheap-flights/cairo-to-istanbul-airfares-cai-ist
+    status: verified
+    last_verified: 2026-12-31
+  - name: Nile Air
+    url: https://www.nileair.com/
+    type: flights
+    scope: local
+    rank: 2
+    notes: "Private Egyptian airline selling direct outbound flights to the Gulf and Europe in Egyptian pounds without login."
+    evidence:
+      - https://www.nileair.com/
+      - https://www.nileair.com/promotions-n-offers
+    status: verified
+    last_verified: 2026-12-31
+  - name: Air Arabia Egypt
+    url: https://flights.airarabia.com/en-eg/flights-from-egypt
+    type: flights
+    scope: local
+    rank: 3
+    notes: "Egypt-based low-cost airline selling outbound flights from Cairo, Sphinx and Alexandria in Egyptian pounds without login."
+    evidence:
+      - https://flights.airarabia.com/en-eg/flights-from-egypt
+      - https://flights.airarabia.com/ar-eg/flights-from-egypt
+    status: verified
+    last_verified: 2026-12-31
+  - name: Flyin Egypt
+    url: https://eg.flyin.com/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Regional Arabic-English online travel agency Egypt portal selling outbound flights, hotels and packages in Egyptian pounds."
+    evidence:
+      - https://eg.flyin.com/ar
+      - https://eg.flyin.com/en/offers
+    status: verified
+    last_verified: 2026-12-31
+  - name: Sky Egypt Tours
+    url: https://skyegtours.com/eg/ar/Outgoing-Offers
+    type: package
+    scope: local
+    rank: 5
+    notes: "Cairo-based tour operator selling outbound holiday packages and airfares to Egyptian residents priced in Egyptian pounds."
+    evidence:
+      - https://skyegtours.com/eg/ar/Outgoing-Offers
+      - https://skyegtours.com/eg/en/outgoing
+    status: verified
+    last_verified: 2026-12-31
+  - name: Tickets.eg
+    url: https://tickets.eg/
+    type: comparison
+    scope: local
+    rank: 6
+    notes: "Egyptian flight comparison site comparing outbound airfares from Egyptian airports in Egyptian pounds without login."
+    evidence:
+      - https://tickets.eg/
+      - https://tickets.eg/en
+    status: verified
+    last_verified: 2026-12-31
+  - name: Wego Egypt
+    url: https://eg.wego.com/
+    type: comparison
+    scope: local
+    rank: 7
+    notes: "Licensed Egyptian flight and hotel comparison site (licence 730); deal pages trigger Cloudflare verification."
+    evidence:
+      - https://eg.wego.com/en
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-31
+  - name: EgyptAir
+    url: https://www.egyptair.com/
+    type: flights
+    scope: local
+    rank: 8
+    notes: "Egypt's national airline operating international routes from Cairo; subpages trigger Cloudflare verification."
+    evidence:
+      - https://www.egyptair.com/en/Pages/HomePage.aspx
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-31
