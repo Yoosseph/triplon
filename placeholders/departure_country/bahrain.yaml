@@ -1,0 +1,103 @@
+country: Bahrain
+code: BH
+currency: BHD
+languages: [ar, en]
+airports:
+  - iata: BAH
+    name: Bahrain International Airport
+    country: BH
+    serves: Manama, Muharraq and all of Bahrain
+    evidence:
+      - https://www.bahrainairport.bh/
+      - https://www.bahrainairport.bh/flight-departures
+  - iata: DMM
+    name: King Fahd International Airport
+    country: SA
+    serves: Bahrain travellers crossing the King Fahd Causeway to Dammam
+    evidence:
+      - https://www.rome2rio.com/s/King-Fahd-Causeway/Dammam-Airport-DMM
+      - https://www.bahrainairport.bh/flight-departures
+sites:
+  - name: Gulf Air
+    url: https://www.gulfair.com/
+    type: flights
+    scope: local
+    rank: 1
+    notes: "Bahrain's national airline selling outbound flights from Bahrain (BAH) with Bahraini dinar fares without login."
+    evidence:
+      - https://www.gulfair.com/
+      - https://www.gulfair.com/ar
+    status: verified
+    last_verified: 2026-12-31
+  - name: Wego Bahrain
+    url: https://bh.wego.com/en
+    type: comparison
+    scope: local
+    rank: 2
+    notes: "Regional flight and hotel comparison site for Bahrain comparing outbound trips from Manama in Bahraini dinars without login."
+    evidence:
+      - https://bh.wego.com/en
+      - https://bh.wego.com/
+    status: verified
+    last_verified: 2026-12-31
+  - name: flydubai Bahrain
+    url: https://www.flydubai.com/en-bh/
+    type: flights
+    scope: local
+    rank: 3
+    notes: "Regional airline serving Bahrain and selling outbound flights from BAH with Bahraini dinar fares without login."
+    evidence:
+      - https://www.flydubai.com/en-bh/
+    status: verified
+    last_verified: 2026-12-31
+  - name: flydubai Holidays Bahrain
+    url: https://holidays.flydubai.com/en-bh/cheap-holiday-packages/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Airline holiday portal selling flight-plus-hotel outbound packages from Bahrain in Bahraini dinars without login."
+    evidence:
+      - https://holidays.flydubai.com/en-bh/cheap-holiday-packages/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Air Arabia Bahrain
+    url: https://flights.airarabia.com/en-bh/
+    type: flights
+    scope: local
+    rank: 5
+    notes: "Low-cost airline selling outbound flights from Bahrain (BAH) with Bahraini dinar fares without login."
+    evidence:
+      - https://flights.airarabia.com/en-bh/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Cleartrip Bahrain
+    url: https://www.cleartrip.bh/en
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Bahrain-localized online travel agency for outbound flights and hotels defaulting to Bahraini dinars without login."
+    evidence:
+      - https://www.cleartrip.bh/en
+    status: verified
+    last_verified: 2026-12-31
+  - name: Rehlat Bahrain
+    url: https://www.rehlat.bh/
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Regional online travel agency with a Bahrain storefront supporting Bahraini dinars in Arabic and English without login."
+    evidence:
+      - https://www.rehlat.bh/
+      - https://www.rehlat.bh/en/cheap-flights
+    status: verified
+    last_verified: 2026-12-31
+  - name: Ahla Safar Bahrain
+    url: https://www.ahlasafar.com/ar/from/bh
+    type: deals
+    scope: local
+    rank: 8
+    notes: "GCC deal site listing outbound flight offers from Bahrain in Bahraini dinars without login; booking happens elsewhere."
+    evidence:
+      - https://www.ahlasafar.com/ar/from/bh
+    status: verified
+    last_verified: 2026-12-31
