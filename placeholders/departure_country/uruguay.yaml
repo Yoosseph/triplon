@@ -1,0 +1,116 @@
+country: Uruguay
+code: UY
+currency: UYU
+languages: [es]
+airports:
+  - iata: MVD
+    name: Carrasco International Airport
+    country: UY
+    serves: Montevideo and most of Uruguay
+    evidence:
+      - https://aeropuertodecarrasco.com.uy/
+      - https://en.wikipedia.org/wiki/Carrasco_International_Airport
+  - iata: PDP
+    name: Punta del Este International Airport
+    country: UY
+    serves: Punta del Este, Maldonado and eastern Uruguay
+    evidence:
+      - https://aeropuertodepuntadeleste.com.uy/
+      - https://en.wikipedia.org/wiki/Capit%C3%A1n_de_Corbeta_Carlos_A._Curbelo_International_Airport
+  - iata: EZE
+    name: Ministro Pistarini International Airport
+    country: AR
+    serves: Uruguayan travellers crossing by ferry to Buenos Aires for long-haul flights
+    evidence:
+      - https://www.turismocity.com.uy/
+      - https://www.buquebus.com/uy
+  - iata: AEP
+    name: Aeroparque Jorge Newbery
+    country: AR
+    serves: Uruguayan travellers crossing by ferry to Buenos Aires for regional flights
+    evidence:
+      - https://www.turismocity.com.uy/
+      - https://www.coloniaexpress.com/es/uy/
+sites:
+  - name: TocTocViajes
+    url: https://www.toctocviajes.com/
+    type: package
+    scope: local
+    rank: 1
+    notes: "MINTUR-registered Uruguayan online travel agency defaulting to Montevideo (MVD), displaying US dollar flight and package prices without login."
+    evidence:
+      - https://www.toctocviajes.com/
+      - https://www.toctocviajes.com/ttv/viajar/Brasil/Rio-de-Janeiro-RIO/vuelos
+    status: verified
+    last_verified: 2026-12-31
+  - name: Hiperviajes
+    url: https://hiperviajes.com.uy/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Uruguayan online travel agency selling outbound flights, hotels and holiday packages with US dollar and euro prices without login."
+    evidence:
+      - https://hiperviajes.com.uy/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Turismocity Uruguay
+    url: https://www.turismocity.com.uy/
+    type: comparison
+    scope: local
+    rank: 3
+    notes: "Uruguay flight and travel comparison site comparing round-trip fares from Montevideo and Buenos Aires in US dollars without login."
+    evidence:
+      - https://www.turismocity.com.uy/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Quéviaje.uy
+    url: https://queviaje.uy/
+    type: package
+    scope: local
+    rank: 4
+    notes: "MINTUR-registered Montevideo online travel agency quoting outbound packages from MVD in US dollars without login."
+    evidence:
+      - https://queviaje.uy/
+      - https://queviaje.uy/promociones
+    status: verified
+    last_verified: 2026-12-31
+  - name: Abtour
+    url: https://www.abtour.com.uy/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Uruguayan travel agency selling international multi-day packages and cruises in US dollars without login."
+    evidence:
+      - https://www.abtour.com.uy/13705/Inicio
+    status: verified
+    last_verified: 2026-12-31
+  - name: Volamos Uruguay
+    url: https://volamos.com/uy
+    type: package
+    scope: local
+    rank: 6
+    notes: "Travel platform for Uruguayans selling flight-plus-hotel outbound packages from Montevideo in US dollars without login."
+    evidence:
+      - https://volamos.com/uy
+    status: verified
+    last_verified: 2026-12-31
+  - name: Andamos Volando
+    url: https://andamosvolando.com/
+    type: package
+    scope: local
+    rank: 7
+    notes: "Montevideo-based agency selling outbound flights and holiday packages to Brazil, the Caribbean, the US and Europe in US dollars."
+    evidence:
+      - https://andamosvolando.com/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Destinico
+    url: https://www.destinico.com.uy/
+    type: package
+    scope: local
+    rank: 8
+    notes: "Registered Montevideo travel agency selling all-inclusive outbound packages, group tours and cruises priced in US dollars without login."
+    evidence:
+      - https://www.destinico.com.uy/
+    status: verified
+    last_verified: 2026-12-31
