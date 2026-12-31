@@ -6,7 +6,7 @@
 
 Better trips, from travel sites AI agents often miss.
 
-### [Explore the site →](https://yoosseph.github.io/triplon/)
+### [Explore the site →](https://yoosseph.github.io/triplon/) · [Watch 30s demo →](docs/triplon-ad-30s.mp4)
 
 [![Live Site](https://img.shields.io/badge/Live%20Site-yoosseph.github.io%2Ftriplon-b8431b?style=for-the-badge)](https://yoosseph.github.io/triplon/)
 [![Countries](https://img.shields.io/badge/Countries-58%20verified-2f6f4e?style=for-the-badge)](placeholders/departure_country)
