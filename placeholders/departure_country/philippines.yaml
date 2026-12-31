@@ -1,0 +1,129 @@
+country: Philippines
+code: PH
+currency: PHP
+languages: [en, tl]
+airports:
+  - iata: MNL
+    name: Ninoy Aquino International Airport
+    country: PH
+    serves: Metro Manila and Luzon
+    evidence:
+      - https://newnaia.com.ph/
+      - https://www.miaa.gov.ph/
+  - iata: CEB
+    name: Mactan-Cebu International Airport
+    country: PH
+    serves: Cebu and the Visayas
+    evidence:
+      - https://mciaa.gov.ph/
+      - https://www.mactancebuairport.com/
+  - iata: CRK
+    name: Clark International Airport
+    country: PH
+    serves: Pampanga, Central Luzon and northern Metro Manila
+    evidence:
+      - https://clarkinternationalairport.com/
+  - iata: DVO
+    name: Francisco Bangoy International Airport
+    country: PH
+    serves: Davao and Mindanao
+    evidence:
+      - https://www.caap.gov.ph/
+      - https://davaoairport.net/
+sites:
+  - name: Traveloka PH
+    url: https://www.traveloka.com/en-ph
+    type: flights
+    scope: local
+    rank: 1
+    notes: "Southeast Asian online travel agency localized for the Philippines showing international flights from Manila in pesos without login."
+    evidence:
+      - https://www.traveloka.com/en-ph/flight
+    status: verified
+    last_verified: 2026-12-31
+  - name: TravelOnline
+    url: https://www.travelonline.ph/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Philippine travel agency selling international group tour packages with peso pricing without login."
+    evidence:
+      - https://www.travelonline.ph/
+      - https://www.travelonline.ph/international/japan
+    status: verified
+    last_verified: 2026-12-31
+  - name: Worldmaster International Travel
+    url: https://worldmasteritravel.com/
+    type: package
+    scope: local
+    rank: 3
+    notes: "DOT-accredited Quezon City agency selling escorted outbound group packages from Manila in pesos without login."
+    evidence:
+      - https://worldmasteritravel.com/
+      - https://worldmasteritravel.com/tour-packages/korea
+    status: verified
+    last_verified: 2026-12-31
+  - name: TripHappy.ph
+    url: https://triphappy.ph/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Cebu-based agency listing all-in Manila outbound tour packages priced in Philippine pesos without login."
+    evidence:
+      - https://triphappy.ph/korea/tour-packages-from-manila/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Travelique Travel and Tours
+    url: https://travelique.com.ph/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Philippine travel agency selling outbound packages from Manila with peso pricing and Philippine Travel Tax details."
+    evidence:
+      - https://travelique.com.ph/
+      - https://travelique.com.ph/Tokyo-Discovery-2027/
+    status: verified
+    last_verified: 2026-12-31
+  - name: AirAsia MOVE PH
+    url: https://www.airasia.com/flights/philippines/
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Airline booking platform operating Philippines AirAsia routes from Manila and Cebu with peso fares."
+    evidence:
+      - https://www.airasia.com/flights/philippines/
+      - https://www.airasia.com/flights/from-manila-mnl-to-bangkok-dmk/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Philippine Airlines
+    url: https://www.philippineairlines.com/
+    type: flights
+    scope: local
+    rank: 7
+    notes: "National airline selling domestic peso fares and outbound international flights quoted in US dollars without login."
+    evidence:
+      - https://flights.philippineairlines.com/en-ph/
+      - https://flights.philippineairlines.com/en-ph/flights-from-manila-to-tokyo
+    status: verified
+    last_verified: 2026-12-31
+  - name: Rajah Travel
+    url: https://www.rajahtravel.com/
+    type: package
+    scope: local
+    rank: 8
+    notes: "Philippine travel operator listing international outbound tour packages quoted in US dollars without login."
+    evidence:
+      - https://www.rajahtravel.com/tour
+    status: verified
+    last_verified: 2026-12-31
+  - name: Cebu Pacific
+    url: https://www.cebupacificair.com/
+    type: flights
+    scope: local
+    rank: 9
+    notes: "Philippine low-cost airline; automated browser requests hit a security verification challenge."
+    evidence:
+      - https://www.cebupacificair.com/
+    status: blocked
+    bot_check: true
+    last_verified: 2026-12-31
