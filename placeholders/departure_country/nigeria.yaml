@@ -1,0 +1,107 @@
+country: Nigeria
+code: NG
+currency: NGN
+languages: [en]
+airports:
+  - iata: LOS
+    name: Murtala Muhammed International Airport
+    country: NG
+    serves: Lagos and southwestern Nigeria
+    evidence:
+      - https://faan.gov.ng/international-airports/
+      - https://en.wikipedia.org/wiki/List_of_airports_in_Nigeria
+  - iata: ABV
+    name: Nnamdi Azikiwe International Airport
+    country: NG
+    serves: Abuja and central Nigeria
+    evidence:
+      - https://faan.gov.ng/international-airports/
+  - iata: PHC
+    name: Port Harcourt International Airport
+    country: NG
+    serves: Port Harcourt and the Niger Delta
+    evidence:
+      - https://faan.gov.ng/international-airports/
+  - iata: KAN
+    name: Mallam Aminu Kano International Airport
+    country: NG
+    serves: Kano and northern Nigeria
+    evidence:
+      - https://faan.gov.ng/international-airports/
+sites:
+  - name: Wakanow
+    url: https://www.wakanow.com/
+    type: package
+    scope: local
+    rank: 1
+    notes: "IATA-certified Nigerian online travel agency selling international flights, hotels and holiday packages in naira without login."
+    evidence:
+      - https://www.wakanow.com/
+      - https://www.wakanow.com/packages
+    status: verified
+    last_verified: 2026-12-31
+  - name: Travelbeta
+    url: https://travelbeta.com/
+    type: package
+    scope: local
+    rank: 2
+    notes: "IATA-accredited Nigerian online travel agency offering outbound flights, holiday packages, hotels and visa assistance in naira."
+    evidence:
+      - https://travelbeta.com/
+      - https://travelbeta.com/deals
+      - https://travelbeta.com/packages
+    status: verified
+    last_verified: 2026-12-31
+  - name: Travelwings Nigeria
+    url: https://www.travelwings.com/ng/en
+    type: flights
+    scope: local
+    rank: 3
+    notes: "Nigeria-localized online travel agency displaying outbound international flight deals in naira without login."
+    evidence:
+      - https://www.travelwings.com/ng/en
+      - https://www.travelwings.com/ng/en/offers/cheap-flights-deals-from-nigeria.html
+    status: verified
+    last_verified: 2026-12-31
+  - name: Air Peace
+    url: https://flyairpeace.com/
+    type: flights
+    scope: local
+    rank: 4
+    notes: "Nigeria's largest airline operating direct outbound international flights from Lagos and Owerri with naira fares online."
+    evidence:
+      - https://flyairpeace.com/
+      - https://flights.flyairpeace.com/en/flights-from-lagos-to-united-kingdom
+    status: verified
+    last_verified: 2026-12-31
+  - name: FlyBoku
+    url: https://www.flyboku.com/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Lagos-based IATA-accredited tour operator and online travel agency selling international holiday packages, flights and hotels in naira."
+    evidence:
+      - https://www.flyboku.com/
+      - https://www.flyboku.com/tours
+    status: verified
+    last_verified: 2026-12-31
+  - name: SkyKoda
+    url: https://www.skykoda.com/
+    type: flights
+    scope: local
+    rank: 6
+    notes: "IATA-accredited Nigerian flight agency offering international routes and installment pricing in naira without login."
+    evidence:
+      - https://www.skykoda.com/
+    status: verified
+    last_verified: 2026-12-31
+  - name: PriceRadar Nigeria
+    url: https://www.priceradar.ng/flights
+    type: comparison
+    scope: local
+    rank: 7
+    notes: "Lagos-built flight comparison site listing domestic and international outbound fares in naira across airlines."
+    evidence:
+      - https://www.priceradar.ng/flights
+    status: verified
+    last_verified: 2026-12-31
