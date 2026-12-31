@@ -1,0 +1,127 @@
+country: Colombia
+code: CO
+currency: COP
+languages: [es]
+airports:
+  - iata: BOG
+    name: El Dorado International Airport
+    country: CO
+    serves: Bogotá and central Colombia
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_airports_in_Colombia
+      - https://jetsmart.com/ofertas/es-co/vuelos-internacionales-colombia
+  - iata: MDE
+    name: José María Córdova International Airport
+    country: CO
+    serves: Medellín and Antioquia
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_airports_in_Colombia
+      - https://jetsmart.com/ofertas/es-co/vuelos-internacionales-colombia
+  - iata: CLO
+    name: Alfonso Bonilla Aragón International Airport
+    country: CO
+    serves: Cali and Valle del Cauca
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_airports_in_Colombia
+      - https://www.wingo.com/promociones-wingo
+  - iata: CTG
+    name: Rafael Núñez International Airport
+    country: CO
+    serves: Cartagena and the Caribbean coast
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_airports_in_Colombia
+      - https://www.wingo.com/promociones-wingo
+  - iata: BAQ
+    name: Ernesto Cortissoz International Airport
+    country: CO
+    serves: Barranquilla and Atlántico
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_airports_in_Colombia
+      - https://www.wingo.com/promociones-wingo
+sites:
+  - name: Turismocity Colombia
+    url: https://www.turismocity.com.co/
+    type: comparison
+    scope: local
+    rank: 1
+    notes: "Colombian travel comparison site comparing outbound flights and tour packages in Colombian pesos without login."
+    evidence:
+      - https://www.turismocity.com.co/
+      - https://www.turismocity.com.co/paquetes-turisticos
+    status: verified
+    last_verified: 2026-12-31
+  - name: TiquetesBaratos
+    url: https://www.tiquetesbaratos.com/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Bogotá-based online travel agency (RNT 44091) selling outbound flights, hotels and packages in Colombian pesos without login."
+    evidence:
+      - https://www.tiquetesbaratos.com/
+      - https://www.tiquetesbaratos.com/es/alojamientos-en-orlando-florida_d56043
+    status: verified
+    last_verified: 2026-12-31
+  - name: Avianca
+    url: https://www.avianca.com/es?poscode=CO
+    type: flights
+    scope: local
+    rank: 3
+    notes: "Colombia's national airline selling international flights from Bogotá in Colombian pesos."
+    evidence:
+      - https://www.avianca.com/es?poscode=CO
+      - https://www.avianca.com/es/ofertas/ofertas-vuelos?poscode=CO
+    status: verified
+    last_verified: 2026-12-31
+  - name: JetSMART Colombia
+    url: https://www.jetsmart.com/fly/co/es
+    type: flights
+    scope: local
+    rank: 4
+    notes: "Low-cost airline operating outbound routes from Colombia with Colombian peso fares shown without login."
+    evidence:
+      - https://www.jetsmart.com/fly/co/es
+      - https://jetsmart.com/ofertas/es-co/vuelos-internacionales-colombia
+    status: verified
+    last_verified: 2026-12-31
+  - name: On Vacation
+    url: https://www.onvacation.com/co/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Colombian tour operator selling domestic and international flight-plus-hotel packages in Colombian pesos without login."
+    evidence:
+      - https://www.onvacation.com/co/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Wingo
+    url: https://www.wingo.com/
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Colombian low-cost airline (RNT 198458) serving Caribbean and Latin American routes with peso and US dollar fares."
+    evidence:
+      - https://www.wingo.com/
+      - https://www.wingo.com/promociones-wingo
+    status: verified
+    last_verified: 2026-12-31
+  - name: Atrápalo Colombia
+    url: https://www.atrapalo.com.co/
+    type: package
+    scope: local
+    rank: 7
+    notes: "Bogotá-registered travel agency (RNT 23637) selling outbound packages, flights and hotels; interactive search required for prices."
+    evidence:
+      - https://www.atrapalo.com.co/
+      - https://www.atrapalo.com.co/viajes/
+    status: verified
+    last_verified: 2026-12-31
+  - name: LATAM Colombia
+    url: https://www.latamairlines.com/co/es
+    type: flights
+    scope: local
+    rank: 8
+    notes: "Airline portal for Colombia offering international flights and packages; route search required for peso fares."
+    evidence:
+      - https://www.latamairlines.com/co/es
+    status: verified
+    last_verified: 2026-12-31
