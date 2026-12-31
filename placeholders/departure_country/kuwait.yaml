@@ -1,0 +1,102 @@
+country: Kuwait
+code: KW
+currency: KWD
+languages: [ar, en]
+airports:
+  - iata: KWI
+    name: Kuwait International Airport
+    country: KW
+    serves: Kuwait City and all of Kuwait
+    evidence:
+      - https://www.kuwaitairport.gov.kw/en/
+      - https://www.dgca.gov.kw/
+      - https://www.kuwaitairways.com/en
+sites:
+  - name: Kuwait Airways
+    url: https://www.kuwaitairways.com/
+    type: flights
+    scope: local
+    rank: 1
+    notes: "Kuwait's national airline operating international flights and holiday packages from Kuwait (KWI) in Kuwaiti dinars without login."
+    evidence:
+      - https://www.kuwaitairways.com/en
+      - https://www.kuwaitairways.com/en/Holidays/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Jazeera Airways
+    url: https://www.jazeeraairways.com/en-kw
+    type: flights
+    scope: local
+    rank: 2
+    notes: "Kuwait low-cost airline based at KWI offering Arabic and English flight booking in Kuwaiti dinars without login."
+    evidence:
+      - https://www.jazeeraairways.com/en-kw
+      - https://www.jazeeraairways.com/ar-kw
+    status: verified
+    last_verified: 2026-12-31
+  - name: Booksultan
+    url: https://www.booksultan.com/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Kuwait online travel agency by Sultan Travel selling flights, hotels and holiday packages in Kuwaiti dinars with K-Net support."
+    evidence:
+      - https://www.booksultan.com/en
+      - https://www.booksultan.com/en/holidays/results
+    status: verified
+    last_verified: 2026-12-31
+  - name: Q'go Online
+    url: https://www.qgoonline.com/
+    type: flights
+    scope: local
+    rank: 4
+    notes: "Kuwait online travel agency displaying outbound flights, hotels and holiday packages in Kuwaiti dinars without login."
+    evidence:
+      - https://www.qgoonline.com/
+      - https://www.qgoonline.com/ar
+    status: verified
+    last_verified: 2026-12-31
+  - name: Rehlat
+    url: https://www.rehlat.com/
+    type: flights
+    scope: local
+    rank: 5
+    notes: "GCC online travel agency displaying outbound airfares from Kuwait in Kuwaiti dinars without login."
+    evidence:
+      - https://www.rehlat.com/
+      - https://www.rehlat.com/en/cheap-flights/kuwait-to-london-airfares-kwi-lhr
+    status: verified
+    last_verified: 2026-12-31
+  - name: 24Flights
+    url: https://www.24flights.com/
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Kuwait online travel agency (IATA 42213253) selling outbound flights and holiday packages in Kuwaiti dinars."
+    evidence:
+      - https://www.24flights.com/
+      - https://www.24flights.com/package/kuwait-london
+    status: verified
+    last_verified: 2026-12-31
+  - name: Alghanim Travel
+    url: https://www.alghanimtravel.com/
+    type: package
+    scope: local
+    rank: 7
+    notes: "Kuwait travel operator listing international outbound holiday packages in Kuwaiti dinars without login."
+    evidence:
+      - https://www.alghanimtravel.com/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Wego Kuwait
+    url: https://kw.wego.com/
+    type: comparison
+    scope: local
+    rank: 8
+    notes: "Kuwait travel comparison site showing Kuwaiti dinar fares on homepage; route pages trigger Cloudflare verification."
+    evidence:
+      - https://kw.wego.com/en
+      - https://kw.wego.com/en/flights
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-31
