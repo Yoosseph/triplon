@@ -1,0 +1,127 @@
+country: Pakistan
+code: PK
+currency: PKR
+languages: [ur, en]
+airports:
+  - iata: KHI
+    name: Jinnah International Airport
+    country: PK
+    serves: Karachi and Sindh
+    evidence:
+      - https://en.wikipedia.org/wiki/Jinnah_International_Airport
+      - https://en.wikipedia.org/wiki/List_of_airports_in_Pakistan
+  - iata: LHE
+    name: Allama Iqbal International Airport
+    country: PK
+    serves: Lahore and eastern Punjab
+    evidence:
+      - https://en.wikipedia.org/wiki/Allama_Iqbal_International_Airport
+  - iata: ISB
+    name: Islamabad International Airport
+    country: PK
+    serves: Islamabad, Rawalpindi and northern Punjab
+    evidence:
+      - https://islamabadairport.com.pk/
+      - https://en.wikipedia.org/wiki/List_of_airports_in_Pakistan
+  - iata: PEW
+    name: Bacha Khan International Airport
+    country: PK
+    serves: Peshawar and Khyber Pakhtunkhwa
+    evidence:
+      - https://peshawarairport.com.pk/
+  - iata: MUX
+    name: Multan International Airport
+    country: PK
+    serves: Multan and southern Punjab
+    evidence:
+      - https://en.wikipedia.org/wiki/Multan_International_Airport
+  - iata: SKT
+    name: Sialkot International Airport
+    country: PK
+    serves: Sialkot and northeastern Punjab
+    evidence:
+      - https://en.wikipedia.org/wiki/Sialkot_International_Airport
+sites:
+  - name: Sastaticket.pk
+    url: https://www.sastaticket.pk/
+    type: flights
+    scope: local
+    rank: 1
+    notes: "Pakistani online travel agency selling international flights, holiday packages, Umrah and visas with rupee fares without login."
+    evidence:
+      - https://www.sastaticket.pk/
+      - https://www.sastaticket.pk/flights-booking
+    status: verified
+    last_verified: 2026-12-31
+  - name: Bookme.pk
+    url: https://bookme.pk/
+    type: flights
+    scope: local
+    rank: 2
+    notes: "Pakistani online booking platform selling outbound flights in rupees via Easypaisa, JazzCash, Raast and cards."
+    evidence:
+      - https://bookme.pk/
+      - https://bookme.pk/lahore-to-dubai-flights
+    status: verified
+    last_verified: 2026-12-31
+  - name: Trips.pk
+    url: https://www.trips.pk/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Licensed Pakistani travel agency (licence 11128) selling outbound tour packages, Umrah, visas and flights in rupees."
+    evidence:
+      - https://www.trips.pk/tours
+      - https://www.trips.pk/tours/uae
+    status: verified
+    last_verified: 2026-12-31
+  - name: Faremakers
+    url: https://www.faremakers.com/
+    type: flights
+    scope: local
+    rank: 4
+    notes: "IATA-accredited Pakistani travel agency offering live international flight bookings with rupee fares without login."
+    evidence:
+      - https://www.faremakers.com/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Wego Pakistan
+    url: https://www.wego.pk/
+    type: comparison
+    scope: local
+    rank: 5
+    notes: "Pakistani-localized flight and hotel comparison portal (DTS licence 10334) displaying outbound rupee fares without login."
+    evidence:
+      - https://www.wego.pk/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Pakistan International Airlines
+    url: https://www.piac.com.pk/
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Pakistan's national airline selling direct international outbound flights in Pakistani rupees without login."
+    evidence:
+      - https://www.piac.com.pk/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Airblue
+    url: https://www.airblue.com/
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Pakistani private airline selling direct outbound flights to the Middle East and Baku in Pakistani rupees."
+    evidence:
+      - https://www.airblue.com/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Fly Jinnah
+    url: https://www.flyjinnah.com/
+    type: flights
+    scope: local
+    rank: 8
+    notes: "Pakistani low-cost airline operating international outbound flights from major Pakistani cities with a rupee currency option."
+    evidence:
+      - https://www.flyjinnah.com/
+    status: verified
+    last_verified: 2026-12-31
