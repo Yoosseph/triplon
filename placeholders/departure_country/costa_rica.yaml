@@ -1,0 +1,92 @@
+country: Costa Rica
+code: CR
+currency: CRC
+languages: [es]
+airports:
+  - iata: SJO
+    name: Juan Santamaría International Airport
+    country: CR
+    serves: San José, Alajuela and central Costa Rica
+    evidence:
+      - https://www.sjoairport.com/?lang=en
+      - https://www.visitcostarica.com/planning-your-trip/airlines
+  - iata: LIR
+    name: Guanacaste Airport
+    country: CR
+    serves: Liberia, Guanacaste and northwestern Costa Rica
+    evidence:
+      - https://www.guanacasteairport.com/en
+      - https://www.visitcostarica.com/planning-your-trip/airlines
+sites:
+  - name: Turismocity Costa Rica
+    url: https://www.turismocity.co.cr/
+    type: comparison
+    scope: local
+    rank: 1
+    notes: "Costa Rican comparison site comparing outbound flights from San José in US dollars without login across regional agencies."
+    evidence:
+      - https://www.turismocity.co.cr/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Copa Airlines Costa Rica
+    url: https://www.copaair.com/es-cr/
+    type: flights
+    scope: local
+    rank: 2
+    notes: "Regional airline storefront for Costa Rica displaying outbound round-trip fares in colones from SJO and LIR without login."
+    evidence:
+      - https://www.copaair.com/es-cr/vuelos-desde-costa-rica
+      - https://www.copaair.com/es-cr/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Volaris Costa Rica
+    url: https://www.volaris.com/es-cr/
+    type: flights
+    scope: local
+    rank: 3
+    notes: "Low-cost airline operating in Costa Rica showing outbound flights from San José (SJO) in US dollars without login."
+    evidence:
+      - https://www.volaris.com/es-cr/vuelos-desde-costa-rica
+    status: verified
+    last_verified: 2026-12-31
+  - name: Avianca Costa Rica
+    url: https://www.avianca.com/es?poscode=CR
+    type: flights
+    scope: local
+    rank: 4
+    notes: "Airline Costa Rica storefront defaulting to San José (SJO) with outbound round-trip US dollar fares without login."
+    evidence:
+      - https://www.avianca.com/es?poscode=CR
+      - https://www.avianca.com/es/ofertas/ofertas-vuelos?poscode=CR
+    status: verified
+    last_verified: 2026-12-31
+  - name: Dandeleon
+    url: https://www.dandeleon.com/
+    type: package
+    scope: local
+    rank: 5
+    notes: "San José travel agency selling international tours and circuits with US dollar and euro prices without login."
+    evidence:
+      - https://www.dandeleon.com/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Blue Travel Costa Rica
+    url: https://www.bluetravelcr.com/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Heredia-based travel agency listing outbound international packages and cruises with US dollar prices without login."
+    evidence:
+      - https://www.bluetravelcr.com/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Pavitur
+    url: https://pavitur.com/
+    type: package
+    scope: local
+    rank: 7
+    notes: "Costa Rican travel agency publishing daily colón exchange rates and international package prices in US dollars without login."
+    evidence:
+      - https://pavitur.com/
+    status: verified
+    last_verified: 2026-12-31
