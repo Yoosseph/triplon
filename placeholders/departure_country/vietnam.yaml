@@ -1,0 +1,124 @@
+country: Vietnam
+code: VN
+currency: VND
+languages: [vi]
+airports:
+  - iata: SGN
+    name: Tan Son Nhat International Airport
+    country: VN
+    serves: Ho Chi Minh City and southern Vietnam
+    evidence:
+      - https://en.wikipedia.org/wiki/Tan_Son_Nhat_International_Airport
+      - https://en.wikipedia.org/wiki/List_of_airports_in_Vietnam
+  - iata: HAN
+    name: Noi Bai International Airport
+    country: VN
+    serves: Hanoi and northern Vietnam
+    evidence:
+      - https://en.wikipedia.org/wiki/Noi_Bai_International_Airport
+  - iata: DAD
+    name: Da Nang International Airport
+    country: VN
+    serves: Da Nang and central Vietnam
+    evidence:
+      - https://en.wikipedia.org/wiki/Da_Nang_International_Airport
+  - iata: CXR
+    name: Cam Ranh International Airport
+    country: VN
+    serves: Nha Trang and south-central Vietnam
+    evidence:
+      - https://en.wikipedia.org/wiki/Cam_Ranh_International_Airport
+  - iata: PQC
+    name: Phu Quoc International Airport
+    country: VN
+    serves: Phu Quoc Island and southwestern Vietnam
+    evidence:
+      - https://en.wikipedia.org/wiki/Phu_Quoc_International_Airport
+sites:
+  - name: Saigontourist Travel
+    url: https://saigontourist.net/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Licensed Vietnamese tour operator offering outbound group packages departing Ho Chi Minh City in dong without login."
+    evidence:
+      - https://saigontourist.net/
+      - https://saigontourist.net/the-loai/tet-am-lich-2027
+    status: verified
+    last_verified: 2026-12-31
+  - name: BestPrice.vn
+    url: https://www.bestprice.vn/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Vietnamese online travel agency selling international tour packages, outbound flights, visas and cruises in dong without login."
+    evidence:
+      - https://www.bestprice.vn/
+      - https://www.bestprice.vn/tour/chau-au
+      - https://www.bestprice.vn/ve-may-bay
+    status: verified
+    last_verified: 2026-12-31
+  - name: Traveloka Vietnam
+    url: https://www.traveloka.com/vi-vn
+    type: flights
+    scope: local
+    rank: 3
+    notes: "Vietnamese-localized Southeast Asian online travel agency displaying flights, hotels and travel deals in dong without login."
+    evidence:
+      - https://www.traveloka.com/vi-vn
+      - https://www.traveloka.com/vi-vn/flight
+    status: verified
+    last_verified: 2026-12-31
+  - name: Vietnam Booking
+    url: https://www.vietnambooking.com/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Vietnamese online travel agency and tour operator selling international package tours, flights, hotels and visas in dong."
+    evidence:
+      - https://www.vietnambooking.com/du-lich-nuoc-ngoai.html
+      - https://www.vietnambooking.com/ve-may-bay
+    status: verified
+    last_verified: 2026-12-31
+  - name: Hanoitourist
+    url: https://hanoitourist.vn/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Hanoi-based tour operator selling outbound packages to Asia, Europe and the Middle East in dong without login."
+    evidence:
+      - https://hanoitourist.vn/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Vietluxtour
+    url: https://vietluxtour.com/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Vietnamese outbound tour operator listing international holiday packages across Asia and Europe in dong without login."
+    evidence:
+      - https://vietluxtour.com/
+      - https://vietluxtour.com/du-lich-nuoc-ngoai.html
+    status: verified
+    last_verified: 2026-12-31
+  - name: Mytour.vn
+    url: https://mytour.vn/
+    type: hotels
+    scope: local
+    rank: 7
+    notes: "Vietnamese online travel agency listing hotels, flights and international tours in dong; prices load on search."
+    evidence:
+      - https://mytour.vn/
+      - https://mytour.vn/ve-may-bay
+    status: verified
+    last_verified: 2026-12-31
+  - name: BenThanh Tourist
+    url: https://benthanhtourist.com/
+    type: package
+    scope: local
+    rank: 8
+    notes: "Vietnamese tour operator listing international outbound packages; category overviews omit numeric prices until an offer is opened."
+    evidence:
+      - https://benthanhtourist.com/diem-den/tour-nuoc-ngoai
+    status: verified
+    last_verified: 2026-12-31
