@@ -1,0 +1,138 @@
+country: Argentina
+code: AR
+currency: ARS
+languages: [es]
+airports:
+  - iata: EZE
+    name: Ministro Pistarini International Airport
+    country: AR
+    serves: Buenos Aires and long-haul international flights
+    evidence:
+      - https://www.argentina.gob.ar/orsna
+      - https://es.wikipedia.org/wiki/Anexo:Aeropuertos_de_Argentina
+  - iata: AEP
+    name: Aeroparque Jorge Newbery
+    country: AR
+    serves: Central Buenos Aires for domestic and regional South American flights
+    evidence:
+      - https://www.argentina.gob.ar/orsna
+      - https://jetsmart.com/ar/es/sites/destinos
+  - iata: COR
+    name: Ingeniero Aeronáutico Ambrosio L.V. Taravella International Airport
+    country: AR
+    serves: Córdoba and central Argentina
+    evidence:
+      - https://www.argentina.gob.ar/orsna/aeropuertos-0
+      - https://es.wikipedia.org/wiki/Anexo:Aeropuertos_de_Argentina
+  - iata: MDZ
+    name: Governor Francisco Gabrielli International Airport
+    country: AR
+    serves: Mendoza and western Argentina
+    evidence:
+      - https://www.argentina.gob.ar/orsna/aeropuertos-0
+      - https://es.wikipedia.org/wiki/Anexo:Aeropuertos_de_Argentina
+  - iata: ROS
+    name: Rosario Islas Malvinas International Airport
+    country: AR
+    serves: Rosario and Santa Fe province
+    evidence:
+      - https://aeropuertorosario.com/
+      - https://es.wikipedia.org/wiki/Anexo:Aeropuertos_de_Argentina
+sites:
+  - name: Turismocity Argentina
+    url: https://www.turismocity.com.ar/
+    type: comparison
+    scope: local
+    rank: 1
+    notes: "Argentine flight comparison and package marketplace showing outbound trip prices in Argentine pesos and US dollars without login."
+    evidence:
+      - https://www.turismocity.com.ar/
+      - https://www.turismocity.com.ar/paquetes-turisticos
+    status: verified
+    last_verified: 2026-12-31
+  - name: Almundo
+    url: https://almundo.com.ar/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Argentine online travel agency (Legajo 8362) selling outbound flight-plus-hotel packages in Argentine pesos and US dollars without login."
+    evidence:
+      - https://almundo.com.ar/
+      - https://almundo.com.ar/paquetes
+    status: verified
+    last_verified: 2026-12-31
+  - name: Viajobien
+    url: https://www.viajobien.com/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Argentine online travel agency (Marcaba SRL) listing international flight-and-hotel packages in US dollars without login."
+    evidence:
+      - https://www.viajobien.com/
+      - https://www.viajobien.com/paquetes/landing/inspirate-bien
+    status: verified
+    last_verified: 2026-12-31
+  - name: Sí, Viajo
+    url: https://www.siviajo.com/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Argentine travel agency (Legajo 19159) selling accompanied outbound group packages from Ezeiza in US dollars without login."
+    evidence:
+      - https://www.siviajo.com/
+      - https://grupales.siviajo.com/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Noma Viajes
+    url: https://nomaviajes.com/
+    type: deals
+    scope: local
+    rank: 5
+    notes: "Argentine flight and package deal site displaying outbound Buenos Aires fares in US dollars without login."
+    evidence:
+      - https://nomaviajes.com/
+    status: verified
+    last_verified: 2026-12-31
+  - name: JetSMART Argentina
+    url: https://jetsmart.com/ar/es
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Low-cost airline operating in Argentina showing Argentine peso fares from Buenos Aires Aeroparque without login."
+    evidence:
+      - https://jetsmart.com/fly/ar/es
+      - https://jetsmart.com/ar/es/sites/destinos
+    status: verified
+    last_verified: 2026-12-31
+  - name: Aerolíneas Argentinas
+    url: https://www.aerolineas.com.ar/
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Argentina's national airline selling domestic and international flights in Argentine pesos and US dollars."
+    evidence:
+      - https://www.aerolineas.com.ar/
+      - https://www.aerolineas.com.ar/viaja-con-descuento
+    status: verified
+    last_verified: 2026-12-31
+  - name: Atrápalo Argentina
+    url: https://www.atrapalo.com.ar/
+    type: package
+    scope: local
+    rank: 8
+    notes: "Argentine online travel agency (Legajo 15735) selling flights, hotels, cruises and packages; search required for prices."
+    evidence:
+      - https://www.atrapalo.com.ar/
+      - https://www.atrapalo.com.ar/vuelos/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Lozada Viajes
+    url: https://www.lozadaviajes.com/
+    type: package
+    scope: local
+    rank: 9
+    notes: "Córdoba-based Argentine travel agency selling outbound holiday packages; search required for prices."
+    evidence:
+      - https://www.lozadaviajes.com/
+    status: verified
+    last_verified: 2026-12-31
