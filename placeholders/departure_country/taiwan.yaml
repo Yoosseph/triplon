@@ -1,0 +1,105 @@
+country: Taiwan
+code: TW
+currency: TWD
+languages: [zh]
+airports:
+  - iata: TPE
+    name: Taiwan Taoyuan International Airport
+    country: TW
+    serves: Taipei and northern Taiwan
+    evidence:
+      - https://www.taoyuan-airport.com/
+      - https://en.wikipedia.org/wiki/List_of_airports_in_Taiwan
+  - iata: KHH
+    name: Kaohsiung International Airport
+    country: TW
+    serves: Kaohsiung and southern Taiwan
+    evidence:
+      - https://en.wikipedia.org/wiki/Kaohsiung_International_Airport
+      - https://www.evaair.com/zh-tw/index.html
+  - iata: TSA
+    name: Taipei Songshan Airport
+    country: TW
+    serves: Central Taipei for Northeast Asia and regional flights
+    evidence:
+      - https://en.wikipedia.org/wiki/Taipei_Songshan_Airport
+  - iata: RMQ
+    name: Taichung International Airport
+    country: TW
+    serves: Taichung and central Taiwan
+    evidence:
+      - https://en.wikipedia.org/wiki/Taichung_International_Airport
+sites:
+  - name: ezTravel
+    url: https://www.eztravel.com.tw/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Taiwan online travel agency selling international flights, group tours, flight-plus-hotel packages, cruises and hotels in Taiwan dollars without login."
+    evidence:
+      - https://www.eztravel.com.tw/
+    status: verified
+    last_verified: 2026-12-31
+  - name: EVA Air
+    url: https://www.evaair.com/zh-tw/index.html
+    type: flights
+    scope: local
+    rank: 2
+    notes: "Taiwan full-service airline displaying round-trip international fares from Taipei (TPE) and Kaohsiung (KHH) in Taiwan dollars without login."
+    evidence:
+      - https://www.evaair.com/zh-tw/index.html
+    status: verified
+    last_verified: 2026-12-31
+  - name: Travel4u
+    url: https://www.travel4u.com.tw/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Licensed Taiwan tour operator selling international group tours, cruises and flights in Taiwan dollars without login."
+    evidence:
+      - https://www.travel4u.com.tw/
+      - https://www.travel4u.com.tw/group/product/IST10270130C/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Phoenix Tours
+    url: https://www.travel.com.tw/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Taiwan outbound tour operator selling worldwide group holiday packages and cruises in Taiwan dollars without login."
+    evidence:
+      - https://www.travel.com.tw/
+    status: verified
+    last_verified: 2026-12-31
+  - name: StarTravel
+    url: https://www.startravel.com.tw/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Taiwan travel agency offering outbound tours from Taipei, Taichung and Kaohsiung in Taiwan dollars without login."
+    evidence:
+      - https://www.startravel.com.tw/
+    status: verified
+    last_verified: 2026-12-31
+  - name: KKday
+    url: https://www.kkday.com/zh-tw
+    type: deals
+    scope: local
+    rank: 6
+    notes: "Taipei-headquartered travel platform selling outbound tours, transport passes and activities in Taiwan dollars without login."
+    evidence:
+      - https://www.kkday.com/zh-tw
+      - https://www.kkday.com/zh-tw/promo/kkday-signature-tour
+    status: verified
+    last_verified: 2026-12-31
+  - name: AsiaYo
+    url: https://asiayo.com/zh-tw/
+    type: package
+    scope: local
+    rank: 7
+    notes: "Taiwan-based travel agency selling outbound group tours, cruises from Keelung and overseas packages in Taiwan dollars without login."
+    evidence:
+      - https://asiayo.com/zh-tw/
+      - https://asiayo.com/zh-tw/cruise/list/port/KEE/route/all/
+    status: verified
+    last_verified: 2026-12-31
