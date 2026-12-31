@@ -1,0 +1,85 @@
+country: Israel
+code: IL
+currency: ILS
+languages: [he]
+airports:
+  - iata: TLV
+    name: Ben Gurion Airport
+    country: IL
+    serves: Tel Aviv, Jerusalem and central Israel
+    evidence:
+      - https://www.iaa.gov.il/en/
+      - https://en.wikipedia.org/wiki/Ben_Gurion_Airport
+  - iata: ETM
+    name: Ramon Airport
+    country: IL
+    serves: Eilat and southern Israel
+    evidence:
+      - https://en.wikipedia.org/wiki/Ramon_Airport
+      - https://www.gov.il/en/departments/airport_authority/govil-landing-page
+sites:
+  - name: Issta
+    url: https://www.issta.co.il/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Israeli travel agency selling outbound holiday packages and flights quoted in US dollars without login."
+    evidence:
+      - https://www.issta.co.il/
+      - https://www.issta.co.il/packages
+    status: verified
+    last_verified: 2026-12-31
+  - name: Eshet Tours
+    url: https://www.eshet.com/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Israeli tour operator selling outbound holiday packages and last-minute trips quoted in US dollars without login."
+    evidence:
+      - https://www.eshet.com/
+      - https://www.eshet.com/deals/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Travelist
+    url: https://www.travelist.co.il/
+    type: comparison
+    scope: local
+    rank: 3
+    notes: "Hebrew travel comparison site aggregating outbound flights, hotels and packages quoted in US dollars without login."
+    evidence:
+      - https://www.travelist.co.il/
+      - https://www.travelist.co.il/packages
+    status: verified
+    last_verified: 2026-12-31
+  - name: EL AL
+    url: https://www.elal.com/
+    type: flights
+    scope: local
+    rank: 4
+    notes: "Israel's national airline selling Tel Aviv outbound flights and seasonal fares in US dollars without login."
+    evidence:
+      - https://www.elal.com/eng/israel/deals
+      - https://www.elal.com/heb/israel/deals
+    status: verified
+    last_verified: 2026-12-31
+  - name: Hulyo
+    url: https://www.hulyo.co.il/
+    type: deals
+    scope: local
+    rank: 5
+    notes: "Israeli last-minute flight and holiday deals platform showing US dollar and euro fares without login."
+    evidence:
+      - https://www.hulyo.co.il/
+      - https://www.hulyo.co.il/flights
+    status: verified
+    last_verified: 2026-12-31
+  - name: Xplorer
+    url: https://www.xplorer.co.il/
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Israeli flight search and last-minute airfare deals site displaying outbound US dollar fares without login."
+    evidence:
+      - https://www.xplorer.co.il/tmarket/deals/last_minute
+    status: verified
+    last_verified: 2026-12-31
