@@ -1,0 +1,108 @@
+country: Morocco
+code: MA
+currency: MAD
+languages: [ar, fr]
+airports:
+  - iata: CMN
+    name: Mohammed V International Airport
+    country: MA
+    serves: Casablanca and central Morocco
+    evidence:
+      - https://en.wikipedia.org/wiki/Mohammed_V_International_Airport
+      - https://en.wikipedia.org/wiki/List_of_airports_in_Morocco
+  - iata: RAK
+    name: Marrakesh Menara Airport
+    country: MA
+    serves: Marrakesh and south-central Morocco
+    evidence:
+      - https://en.wikipedia.org/wiki/Marrakesh_Menara_Airport
+  - iata: RBA
+    name: Rabat-Salé Airport
+    country: MA
+    serves: Rabat, Salé and northwestern Morocco
+    evidence:
+      - https://en.wikipedia.org/wiki/Rabat%E2%80%93Sal%C3%A9_Airport
+  - iata: TNG
+    name: Tangier Ibn Battouta Airport
+    country: MA
+    serves: Tangier and northern Morocco
+    evidence:
+      - https://en.wikipedia.org/wiki/Tangier_Ibn_Battouta_Airport
+  - iata: AGA
+    name: Agadir-Al Massira Airport
+    country: MA
+    serves: Agadir and southern Morocco
+    evidence:
+      - https://en.wikipedia.org/wiki/Agadir%E2%80%93Al_Massira_Airport
+  - iata: FEZ
+    name: Fès-Saïss Airport
+    country: MA
+    serves: Fez, Meknes and north-central Morocco
+    evidence:
+      - https://en.wikipedia.org/wiki/F%C3%A8s%E2%80%93Sa%C3%AFs_Airport
+sites:
+  - name: Air Arabia Maroc
+    url: https://flights.airarabia.com/fr-ma/
+    type: flights
+    scope: local
+    rank: 1
+    notes: "Moroccan low-cost airline selling outbound international flights from Moroccan airports in dirhams without login."
+    evidence:
+      - https://flights.airarabia.com/fr-ma/
+      - https://flights.airarabia.com/en-ma/
+    status: verified
+    last_verified: 2026-12-31
+  - name: AjiNsafro
+    url: https://www.ajinsafro.ma/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Moroccan online travel agency selling international organized trips departing Casablanca, Rabat and Tangier in dirhams."
+    evidence:
+      - https://www.ajinsafro.ma/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Guichet Travel
+    url: https://guichet.com/ma-fr/travel
+    type: package
+    scope: local
+    rank: 3
+    notes: "Moroccan ticketing and travel marketplace listing organized international packages, hotels and last-minute trips in dirhams."
+    evidence:
+      - https://guichet.com/ma-fr/travel
+      - https://guichet.com/ma-fr/travel/voyage-organise
+    status: verified
+    last_verified: 2026-12-31
+  - name: Transatour Maroc
+    url: https://www.transatour.ma/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Licensed Moroccan IATA travel agency selling outbound holiday packages and hotels online in dirhams without login."
+    evidence:
+      - https://www.transatour.ma/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Royal Air Maroc
+    url: https://www.royalairmaroc.com/ma-fr
+    type: flights
+    scope: local
+    rank: 5
+    notes: "Morocco's national airline operating international flights from Moroccan hubs in French and Arabic."
+    evidence:
+      - https://www.royalairmaroc.com/ma-fr
+      - https://www.royalairmaroc.com/ma-ar
+    status: verified
+    last_verified: 2026-12-31
+  - name: Wego Morocco
+    url: https://www.wegotravel.ma/
+    type: comparison
+    scope: local
+    rank: 6
+    notes: "Morocco-localized flight and hotel comparison site; route fare pages trigger Cloudflare verification."
+    evidence:
+      - https://www.wegotravel.ma/
+      - https://www.wegotravel.ma/vols
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-31
