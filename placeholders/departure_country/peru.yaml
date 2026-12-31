@@ -1,0 +1,112 @@
+country: Peru
+code: PE
+currency: PEN
+languages: [es]
+airports:
+  - iata: LIM
+    name: Jorge Chávez International Airport
+    country: PE
+    serves: Lima, Callao and central Peru
+    evidence:
+      - https://www.lima-airport.com/
+  - iata: CUZ
+    name: Alejandro Velasco Astete International Airport
+    country: PE
+    serves: Cusco and southeastern Peru
+    evidence:
+      - https://en.wikipedia.org/wiki/Alejandro_Velasco_Astete_International_Airport
+  - iata: AQP
+    name: Rodríguez Ballón International Airport
+    country: PE
+    serves: Arequipa and southern Peru
+    evidence:
+      - https://en.wikipedia.org/wiki/Rodr%C3%ADguez_Ball%C3%B3n_International_Airport
+sites:
+  - name: Nuevo Mundo Viajes
+    url: https://www.nmviajes.com/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Peruvian travel agency (MINCETUR-registered) selling outbound flights and packages from Lima with US dollar fares without login."
+    evidence:
+      - https://www.nmviajes.com/
+      - https://www.nmviajes.com/vuelos/vuelos-baratos-miami
+      - https://www.nmviajes.com/paquetes
+    status: verified
+    last_verified: 2026-12-31
+  - name: Costamar Travel
+    url: https://www.costamar.com.pe/es
+    type: package
+    scope: local
+    rank: 2
+    notes: "Peruvian online travel agency and tour operator selling international holiday packages in US dollars without login."
+    evidence:
+      - https://www.costamar.com.pe/es
+      - https://www.costamar.com.pe/es/tour/explorer/supplier/1721/style/bloqueos
+    status: verified
+    last_verified: 2026-12-31
+  - name: LATAM Airlines Perú
+    url: https://www.latamairlines.com/pe/es
+    type: flights
+    scope: local
+    rank: 3
+    notes: "Peru's largest airline selling direct and connecting outbound flights from Lima in US dollars without login."
+    evidence:
+      - https://www.latamairlines.com/pe/es
+      - https://www.latamairlines.com/pe/es/destinos/estados-unidos
+    status: verified
+    last_verified: 2026-12-31
+  - name: JetSMART Perú
+    url: https://jetsmart.com/fly/pe/es
+    type: flights
+    scope: local
+    rank: 4
+    notes: "Low-cost airline operating outbound flights from Lima and Cusco, displaying Peruvian sol fares without login."
+    evidence:
+      - https://jetsmart.com/fly/pe/es
+      - https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima-a-santiago
+    status: verified
+    last_verified: 2026-12-31
+  - name: Turismocity Perú
+    url: https://www.turismocity.com.pe/
+    type: comparison
+    scope: local
+    rank: 5
+    notes: "Flight comparison site for Peru comparing outbound fares from Lima and regional hubs in US dollars without login."
+    evidence:
+      - https://www.turismocity.com.pe/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Viajala Perú
+    url: https://viajala.com.pe/
+    type: comparison
+    scope: local
+    rank: 6
+    notes: "Peruvian flight comparison site aggregating local agencies and airlines with tax-inclusive US dollar fares without login."
+    evidence:
+      - https://viajala.com.pe/
+      - https://viajala.com.pe/promociones/ofertas-vuelos-cyber-days-peru
+    status: verified
+    last_verified: 2026-12-31
+  - name: Atrápalo Perú
+    url: https://www.atrapalo.pe/
+    type: package
+    scope: local
+    rank: 7
+    notes: "Peruvian online travel agency selling outbound flights and packages; interactive search required for prices."
+    evidence:
+      - https://www.atrapalo.pe/
+      - https://www.atrapalo.pe/vuelos/
+    status: verified
+    last_verified: 2026-12-31
+  - name: SKY Airline Perú
+    url: https://www.skyairline.com/es/peru
+    type: flights
+    scope: local
+    rank: 8
+    notes: "Low-cost airline serving Lima (LIM); interactive route search required for live fares."
+    evidence:
+      - https://www.skyairline.com/es/peru
+      - https://www.skyairline.com/es/peru/vuelos-baratos
+    status: verified
+    last_verified: 2026-12-31
