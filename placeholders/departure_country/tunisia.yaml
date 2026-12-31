@@ -1,0 +1,122 @@
+country: Tunisia
+code: TN
+currency: TND
+languages: [ar, fr]
+airports:
+  - iata: TUN
+    name: Tunis-Carthage International Airport
+    country: TN
+    serves: Tunis and northern Tunisia
+    evidence:
+      - https://www.oaca.nat.tn/web/aeroport-tunis-carthage
+  - iata: MIR
+    name: Monastir Habib Bourguiba International Airport
+    country: TN
+    serves: Monastir, Sousse and the Sahel coast
+    evidence:
+      - https://habibbourguibaairport.com/
+  - iata: DJE
+    name: Djerba-Zarzis International Airport
+    country: TN
+    serves: Djerba and southern Tunisia
+    evidence:
+      - https://www.oaca.nat.tn/web/aeroport-djerba
+  - iata: NBE
+    name: Enfidha-Hammamet International Airport
+    country: TN
+    serves: Hammamet, Sousse and central-coastal Tunisia
+    evidence:
+      - https://enfidhahammametairport.com/
+  - iata: SFA
+    name: Sfax-Thyna International Airport
+    country: TN
+    serves: Sfax and east-central Tunisia
+    evidence:
+      - https://www.oaca.nat.tn/fr/web/aeroport-sfax
+sites:
+  - name: Traveltodo
+    url: https://www.traveltodo.com/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Tunisian online travel agency selling outbound group packages, international flights and hotels priced in Tunisian dinars without login."
+    evidence:
+      - https://www.traveltodo.com/sejours-etrangers/voyages-groupe/
+      - https://www.traveltodo.com/vol/
+    status: verified
+    last_verified: 2026-12-31
+  - name: TunisieBooking
+    url: https://tn.tunisiebooking.com/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Tunisian online travel agency selling outbound packages and flights with Tunisian dinar pricing on its Tunisia subdomain."
+    evidence:
+      - https://tn.tunisiebooking.com/voyage_organise/turquie.html
+      - https://tn.tunisiebooking.com/vol/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Tunisair
+    url: https://www.tunisair.com/fr
+    type: flights
+    scope: local
+    rank: 3
+    notes: "Tunisia's national airline selling international outbound flights from Tunis, Monastir and Djerba with dinar fares without login."
+    evidence:
+      - https://www.tunisair.com/fr
+    status: verified
+    last_verified: 2026-12-31
+  - name: Nouvelair
+    url: https://www.nouvelair.com/fr
+    type: flights
+    scope: local
+    rank: 4
+    notes: "Private Tunisian airline operating international outbound flights; switching market to Tunisia displays fares in Tunisian dinars without login."
+    evidence:
+      - https://www.nouvelair.com/fr
+      - https://www.nouvelair.com/fr/reservation
+    status: verified
+    last_verified: 2026-12-31
+  - name: Liberta Travel
+    url: https://liberta.travel/fr-tn
+    type: package
+    scope: local
+    rank: 5
+    notes: "Tunis travel agency selling outbound organized tours, Omra and hotels priced in Tunisian dinars without login."
+    evidence:
+      - https://liberta.travel/fr-tn/prix-voyages-organises
+      - https://liberta.travel/fr-tn/search-package
+    status: verified
+    last_verified: 2026-12-31
+  - name: TTA
+    url: https://www.tta.tn/
+    type: package
+    scope: local
+    rank: 6
+    notes: "IATA-accredited Tunisian travel agency selling outbound organized packages, custom trips and flights with dinar prices without login."
+    evidence:
+      - https://www.tta.tn/
+      - https://www.tta.tn/voyages-organises/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Jektis Travel
+    url: https://www.jektistravel.com/
+    type: package
+    scope: local
+    rank: 7
+    notes: "IATA-accredited Tunisian travel agency selling outbound organized tours and international flights priced in dinars without login."
+    evidence:
+      - https://www.jektistravel.com/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Wego Tunisia
+    url: https://tn.wego.com/
+    type: comparison
+    scope: local
+    rank: 8
+    notes: "Tunisia-localized flight and hotel comparison site showing Tunis fares in dinars; deep route URLs trigger Cloudflare verification."
+    evidence:
+      - https://tn.wego.com/vols
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-31
