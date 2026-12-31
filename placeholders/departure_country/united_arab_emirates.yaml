@@ -1,0 +1,128 @@
+country: United Arab Emirates
+code: AE
+currency: AED
+languages: [ar, en]
+airports:
+  - iata: DXB
+    name: Dubai International Airport
+    country: AE
+    serves: Dubai and the northern Emirates
+    evidence:
+      - https://dubaiairports.ae/
+      - https://www.emirates.com/ae/english/book/featured-fares/
+  - iata: AUH
+    name: Zayed International Airport
+    country: AE
+    serves: Abu Dhabi and western UAE
+    evidence:
+      - https://www.zayedinternationalairport.ae/en
+      - https://www.etihad.com/en-ae/flights/flights-from-abu-dhabi
+  - iata: SHJ
+    name: Sharjah International Airport
+    country: AE
+    serves: Sharjah, Ajman and the northern Emirates
+    evidence:
+      - https://www.sharjahairport.ae/en/
+      - https://holidays.airarabia.com/
+  - iata: DWC
+    name: Al Maktoum International Airport
+    country: AE
+    serves: Southern Dubai and charter or low-cost flights
+    evidence:
+      - https://dwc.dubaiairports.ae/
+sites:
+  - name: Emirates
+    url: https://www.emirates.com/ae/english/
+    type: flights
+    scope: local
+    rank: 1
+    notes: "Dubai-based airline selling direct outbound flights worldwide with dirham fares displayed without login."
+    evidence:
+      - https://www.emirates.com/ae/english/book/featured-fares/
+      - https://www.emirates.com/ae/arabic/book/featured-fares/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Emirates Holidays
+    url: https://www.emiratesholidays.com/ae_en/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Emirates Group tour operator selling flight-plus-hotel outbound holiday packages from the UAE in dirhams."
+    evidence:
+      - https://www.emiratesholidays.com/ae_en/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Etihad Airways
+    url: https://www.etihad.com/en-ae/
+    type: flights
+    scope: local
+    rank: 3
+    notes: "UAE national airline operating from Abu Dhabi (AUH) with dirham outbound fares visible without login."
+    evidence:
+      - https://www.etihad.com/en-ae/
+      - https://www.etihad.com/en-ae/flights/flights-from-abu-dhabi
+    status: verified
+    last_verified: 2026-12-31
+  - name: flydubai Holidays
+    url: https://holidays.flydubai.com/en-ae/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Dubai-based holiday arm of flydubai selling flight-and-hotel outbound packages from the UAE in dirhams."
+    evidence:
+      - https://holidays.flydubai.com/en-ae/cheap-holiday-packages/
+      - https://www.flydubai.com/en-ae/flights/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Air Arabia Holidays
+    url: https://holidays.airarabia.com/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Low-cost airline package operator departing Sharjah and Abu Dhabi with UAE outbound holidays in dirhams."
+    evidence:
+      - https://holidays.airarabia.com/
+    status: verified
+    last_verified: 2026-12-31
+  - name: dnata Travel
+    url: https://www.dnatatravel.com/holidays
+    type: package
+    scope: local
+    rank: 6
+    notes: "UAE travel agency under Emirates Group offering outbound holiday packages and local support."
+    evidence:
+      - https://www.dnatatravel.com/holidays
+      - https://www.dnatatravel.com/winter-holidays
+    status: verified
+    last_verified: 2026-12-31
+  - name: Rehlat.ae
+    url: https://www.rehlat.ae/
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Middle East online travel agency localized for UAE residents offering flights, hotels and e-visas in dirhams."
+    evidence:
+      - https://www.rehlat.ae/
+    status: verified
+    last_verified: 2026-12-31
+  - name: TravelWings UAE
+    url: https://www.travelwings.com/ae/en
+    type: package
+    scope: local
+    rank: 8
+    notes: "Dubai-focused online travel agency selling international holiday packages, flights and hotel deals in dirhams without login."
+    evidence:
+      - https://www.travelwings.com/ae/en
+      - https://www.travelwings.com/ae/en/holidays/index.html
+    status: verified
+    last_verified: 2026-12-31
+  - name: Sharaf Travel
+    url: https://www.sharaftravel.com/
+    type: package
+    scope: local
+    rank: 9
+    notes: "UAE travel agency selling outbound flights and international holiday packages with dirham prices without login."
+    evidence:
+      - https://www.sharaftravel.com/
+    status: verified
+    last_verified: 2026-12-31
