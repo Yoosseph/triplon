@@ -1,0 +1,134 @@
+country: Chile
+code: CL
+currency: CLP
+languages: [es]
+airports:
+  - iata: SCL
+    name: Arturo Merino Benítez International Airport
+    country: CL
+    serves: Santiago and central Chile
+    evidence:
+      - https://en.wikipedia.org/wiki/Arturo_Merino_Ben%C3%ADtez_International_Airport
+      - https://en.wikipedia.org/wiki/List_of_airports_in_Chile
+  - iata: ANF
+    name: Andrés Sabella Gálvez International Airport
+    country: CL
+    serves: Antofagasta and northern Chile
+    evidence:
+      - https://en.wikipedia.org/wiki/Andr%C3%A9s_Sabella_G%C3%A1lvez_International_Airport
+  - iata: IQQ
+    name: Diego Aracena International Airport
+    country: CL
+    serves: Iquique and far northern Chile
+    evidence:
+      - https://en.wikipedia.org/wiki/Diego_Aracena_International_Airport
+  - iata: CCP
+    name: Carriel Sur International Airport
+    country: CL
+    serves: Concepción and south-central Chile
+    evidence:
+      - https://en.wikipedia.org/wiki/Carriel_Sur_International_Airport
+  - iata: PMC
+    name: El Tepual International Airport
+    country: CL
+    serves: Puerto Montt and southern Chile
+    evidence:
+      - https://en.wikipedia.org/wiki/El_Tepual_Airport
+sites:
+  - name: COCHA
+    url: https://www.cocha.com/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Chilean travel agency selling outbound holiday packages, flights and hotels in Chilean pesos without login."
+    evidence:
+      - https://www.cocha.com/
+      - https://www.cocha.com/paquetes
+    status: verified
+    last_verified: 2026-12-31
+  - name: Turismocity Chile
+    url: https://www.turismocity.cl/
+    type: comparison
+    scope: local
+    rank: 2
+    notes: "Chilean travel comparison site comparing outbound flights and packages from Santiago in Chilean pesos without login."
+    evidence:
+      - https://www.turismocity.cl/
+      - https://www.turismocity.cl/paquetes-turisticos
+    status: verified
+    last_verified: 2026-12-31
+  - name: LATAM Airlines Chile
+    url: https://www.latamairlines.com/cl/es
+    type: flights
+    scope: local
+    rank: 3
+    notes: "Chile's flagship airline selling outbound flights and packages from Santiago in Chilean pesos with taxes included."
+    evidence:
+      - https://www.latamairlines.com/cl/es
+      - https://www.latamairlines.com/cl/es/ofertas/ofertas-latam
+    status: verified
+    last_verified: 2026-12-31
+  - name: Turavion
+    url: https://turavion.com/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Chilean travel agency and tour operator selling outbound holiday packages in Chilean pesos without login."
+    evidence:
+      - https://turavion.com/
+      - https://turavion.com/paquetes-vacacionales/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Viajala Chile
+    url: https://viajala.cl/
+    type: comparison
+    scope: local
+    rank: 5
+    notes: "Flight comparison site for Chile displaying recent fare searches in Chilean pesos without login; booking happens elsewhere."
+    evidence:
+      - https://viajala.cl/
+    status: verified
+    last_verified: 2026-12-31
+  - name: JetSMART Chile
+    url: https://jetsmart.com/cl/es/
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Chilean low-cost airline operating outbound regional routes from Santiago and Antofagasta in Chilean pesos."
+    evidence:
+      - https://jetsmart.com/cl/es/
+      - https://jetsmart.com/ofertas/es-cl/vuelos-internacionales-chile
+    status: verified
+    last_verified: 2026-12-31
+  - name: SKY Airline Chile
+    url: https://www.skyairline.com/es/chile
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Santiago-based low-cost airline selling outbound flights from Chile; dynamic search needed for Chilean peso fares."
+    evidence:
+      - https://www.skyairline.com/es/chile
+      - https://www.skyairline.com/es/chile/ofertas
+    status: verified
+    last_verified: 2026-12-31
+  - name: Atrápalo Chile
+    url: https://www.atrapalo.cl/
+    type: package
+    scope: local
+    rank: 8
+    notes: "Chilean online travel agency selling outbound packages, flights and hotels; interactive search needed for prices."
+    evidence:
+      - https://www.atrapalo.cl/
+      - https://www.atrapalo.cl/viajes/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Travel Security
+    url: https://viajes.travelsecurity.cl/
+    type: package
+    scope: local
+    rank: 9
+    notes: "Chilean travel agency selling outbound holiday packages, flights and hotels; interactive search needed for prices."
+    evidence:
+      - https://viajes.travelsecurity.cl/
+    status: verified
+    last_verified: 2026-12-31
