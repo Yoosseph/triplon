@@ -1,0 +1,127 @@
+country: Saudi Arabia
+code: SA
+currency: SAR
+languages: [ar, en]
+airports:
+  - iata: RUH
+    name: King Khalid International Airport
+    country: SA
+    serves: Riyadh and central Saudi Arabia
+    evidence:
+      - https://en.wikipedia.org/wiki/King_Khalid_International_Airport
+  - iata: JED
+    name: King Abdulaziz International Airport
+    country: SA
+    serves: Jeddah, Makkah and western Saudi Arabia
+    evidence:
+      - https://en.wikipedia.org/wiki/King_Abdulaziz_International_Airport
+  - iata: DMM
+    name: King Fahd International Airport
+    country: SA
+    serves: Dammam, Khobar, Dhahran and the Eastern Province
+    evidence:
+      - https://en.wikipedia.org/wiki/King_Fahd_International_Airport
+  - iata: MED
+    name: Prince Mohammad bin Abdulaziz International Airport
+    country: SA
+    serves: Madinah and northwestern Saudi Arabia
+    evidence:
+      - https://www.tibahairports.com/
+      - https://en.wikipedia.org/wiki/Prince_Mohammad_bin_Abdulaziz_International_Airport
+sites:
+  - name: Almosafer
+    url: https://www.almosafer.com/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Saudi-licensed OTA (licence 73103013) selling flights, hotels and holiday packages in Saudi riyals without login."
+    evidence:
+      - https://global.almosafer.com/en/flights-home
+      - https://global.almosafer.com/ar/flights-home
+    status: verified
+    last_verified: 2026-12-31
+  - name: flynas
+    url: https://www.flynas.com/
+    type: flights
+    scope: local
+    rank: 2
+    notes: "Saudi low-cost airline selling outbound flights in Saudi riyals without login, plus bundled holiday packages."
+    evidence:
+      - https://www.flynas.com/en/flights-to-dubai
+      - https://www.flynas.com/en
+    status: verified
+    last_verified: 2026-12-31
+  - name: Flyin
+    url: https://www.flyin.com/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Saudi online travel agency (licence 73100559) selling flights, hotels and holiday deals in riyals."
+    evidence:
+      - https://www.flyin.com/en/flights
+      - https://www.flyin.com/en/offers
+    status: verified
+    last_verified: 2026-12-31
+  - name: Almatar
+    url: https://almatar.com/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Saudi online travel agency selling hotels, flights and travel offers in Arabic and English."
+    evidence:
+      - https://almatar.com/en/
+      - https://almatar.com/ar/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Rehlat Saudi Arabia
+    url: https://www.rehlat.com.sa/
+    type: flights
+    scope: local
+    rank: 5
+    notes: "Saudi-localized online travel agency selling outbound flights and hotels in riyals without login."
+    evidence:
+      - https://www.rehlat.com.sa/en
+    status: verified
+    last_verified: 2026-12-31
+  - name: flyadeal
+    url: https://www.flyadeal.com/
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Saudi low-cost airline selling domestic and international flights in Arabic and English without login."
+    evidence:
+      - https://www.flyadeal.com/en/search-flight
+    status: verified
+    last_verified: 2026-12-31
+  - name: Fursan Travel
+    url: https://fursantravels.com/
+    type: package
+    scope: local
+    rank: 7
+    notes: "Saudi travel agency selling outbound flights and hotels with Saudi riyals selected without login."
+    evidence:
+      - https://fursantravels.com/SA-EN
+    status: verified
+    last_verified: 2026-12-31
+  - name: Wego Saudi Arabia
+    url: https://sa.wego.com/
+    type: comparison
+    scope: local
+    rank: 8
+    notes: "Saudi-licensed comparison site (licence 73105825); homepage loads live while deep flight routes trigger bot checks."
+    evidence:
+      - https://sa.wego.com/en
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-31
+  - name: Saudia
+    url: https://www.saudia.com/
+    type: flights
+    scope: local
+    rank: 9
+    notes: "Saudi national carrier; automated browser requests hit a bot-shield stub page."
+    evidence:
+      - https://www.saudia.com/
+    status: blocked
+    bot_check: true
+    last_verified: 2026-12-31
