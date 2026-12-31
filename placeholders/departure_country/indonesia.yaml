@@ -1,0 +1,103 @@
+country: Indonesia
+code: ID
+currency: IDR
+languages: [id]
+airports:
+  - iata: CGK
+    name: Soekarno-Hatta International Airport
+    country: ID
+    serves: Jakarta, Banten and western Java
+    evidence:
+      - https://www.traveloka.com/id-id/tiket-pesawat
+      - https://en.wikipedia.org/wiki/Soekarno%E2%80%93Hatta_International_Airport
+  - iata: DPS
+    name: I Gusti Ngurah Rai International Airport
+    country: ID
+    serves: Bali and Nusa Tenggara
+    evidence:
+      - https://en.wikipedia.org/wiki/I_Gusti_Ngurah_Rai_International_Airport
+  - iata: SUB
+    name: Juanda International Airport
+    country: ID
+    serves: Surabaya and East Java
+    evidence:
+      - https://en.wikipedia.org/wiki/Juanda_International_Airport
+  - iata: KNO
+    name: Kualanamu International Airport
+    country: ID
+    serves: Medan and North Sumatra
+    evidence:
+      - https://en.wikipedia.org/wiki/Kualanamu_International_Airport
+  - iata: UPG
+    name: Sultan Hasanuddin International Airport
+    country: ID
+    serves: Makassar, South Sulawesi and eastern Indonesia
+    evidence:
+      - https://en.wikipedia.org/wiki/Sultan_Hasanuddin_International_Airport
+sites:
+  - name: Traveloka
+    url: https://www.traveloka.com/id-id
+    type: flights
+    scope: local
+    rank: 1
+    notes: "Indonesian online travel agency selling domestic and international flights, hotels and activities with rupiah pricing without login."
+    evidence:
+      - https://www.traveloka.com/id-id
+      - https://www.traveloka.com/id-id/tiket-pesawat
+    status: verified
+    last_verified: 2026-12-31
+  - name: NusaTrip
+    url: https://www.nusatrip.com/id
+    type: flights
+    scope: local
+    rank: 2
+    notes: "Jakarta-based IATA-accredited online travel agency selling domestic and outbound international flights and hotels in rupiah without login."
+    evidence:
+      - https://www.nusatrip.com/id
+    status: verified
+    last_verified: 2026-12-31
+  - name: Dwidayatour
+    url: https://www.dwidayatour.co.id/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Indonesian travel agency founded 1967 selling outbound international tour packages, flights, hotels and cruises in rupiah."
+    evidence:
+      - https://www.dwidayatour.co.id/
+      - https://www.dwidayatour.co.id/tours?lang=id
+    status: verified
+    last_verified: 2026-12-31
+  - name: Antavaya
+    url: https://www.antavaya.com/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Jakarta-based tour operator selling outbound group holiday packages, flights and hotels in rupiah without login."
+    evidence:
+      - https://www.antavaya.com/
+      - https://www.antavaya.com/tour
+    status: verified
+    last_verified: 2026-12-31
+  - name: tiket.com
+    url: https://www.tiket.com/id-id
+    type: flights
+    scope: local
+    rank: 5
+    notes: "Indonesian online travel agency (PT Global Tiket Network) selling flights and hotels; interactive currency switching may trigger bot checks."
+    evidence:
+      - https://www.tiket.com/en-id
+      - https://www.tiket.com/en-id/flights
+    status: verified
+    bot_check: true
+    last_verified: 2026-12-31
+  - name: Garuda Indonesia
+    url: https://www.garuda-indonesia.com/id/id
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Indonesia's national airline; automated browser requests hit a Cloudflare security verification challenge."
+    evidence:
+      - https://www.garuda-indonesia.com/id/id
+    status: blocked
+    bot_check: true
+    last_verified: 2026-12-31
