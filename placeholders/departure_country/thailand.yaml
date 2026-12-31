@@ -1,0 +1,129 @@
+country: Thailand
+code: TH
+currency: THB
+languages: [th]
+airports:
+  - iata: BKK
+    name: Suvarnabhumi Airport
+    country: TH
+    serves: Bangkok and central Thailand
+    evidence:
+      - https://www.airportthai.co.th/en/aots-business/
+      - https://en.wikipedia.org/wiki/List_of_airports_in_Thailand
+  - iata: DMK
+    name: Don Mueang International Airport
+    country: TH
+    serves: Bangkok low-cost and regional international flights
+    evidence:
+      - https://www.airportthai.co.th/en/aots-business/
+      - https://en.wikipedia.org/wiki/List_of_airports_in_Thailand
+  - iata: HKT
+    name: Phuket International Airport
+    country: TH
+    serves: Phuket and southern Thailand
+    evidence:
+      - https://www.airportthai.co.th/en/aots-business/
+      - https://en.wikipedia.org/wiki/List_of_airports_in_Thailand
+  - iata: CNX
+    name: Chiang Mai International Airport
+    country: TH
+    serves: Chiang Mai and northern Thailand
+    evidence:
+      - https://www.airportthai.co.th/en/aots-business/
+      - https://en.wikipedia.org/wiki/List_of_airports_in_Thailand
+sites:
+  - name: Traveloka Thailand
+    url: https://www.traveloka.com/th-th
+    type: flights
+    scope: local
+    rank: 1
+    notes: "Thai-localized OTA selling outbound flights from Bangkok, hotels and activities with baht fares without login."
+    evidence:
+      - https://www.traveloka.com/th-th
+      - https://www.traveloka.com/th-th/flight
+    status: verified
+    last_verified: 2026-12-31
+  - name: Agoda Thailand
+    url: https://www.agoda.com/th-th/
+    type: hotels
+    scope: local
+    rank: 2
+    notes: "Thai-language accommodation and travel portal supporting baht pricing without login; defaults to IP currency until switched."
+    evidence:
+      - https://www.agoda.com/th-th/
+      - https://www.agoda.com/th-th/city/tokyo-jp.html
+    status: verified
+    last_verified: 2026-12-31
+  - name: Thai Airways
+    url: https://www.thaiairways.com/th-th/
+    type: flights
+    scope: local
+    rank: 3
+    notes: "Thailand's national airline selling direct international flights from Bangkok (BKK) with baht round-trip fares without login."
+    evidence:
+      - https://www.thaiairways.com/th-th/
+      - https://www.thaiairways.com/en-th/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Bangkok Airways
+    url: https://www.bangkokair.com/
+    type: flights
+    scope: local
+    rank: 4
+    notes: "Thai regional airline selling domestic and regional outbound flights in Thai baht without login."
+    evidence:
+      - https://www.bangkokair.com/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Tourkrub
+    url: https://tourkrub.co/
+    type: package
+    scope: local
+    rank: 5
+    notes: "TAT-licensed Thai outbound package tour marketplace (licence 11/13224) listing international group tours from Bangkok in baht."
+    evidence:
+      - https://tourkrub.co/
+      - https://tourkrub.co/japan-tour
+    status: verified
+    last_verified: 2026-12-31
+  - name: Mushroom Travel
+    url: https://www.mushroomtravel.com/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Thai outbound tour operator displaying international group tour schedules and baht prices without login."
+    evidence:
+      - https://www.mushroomtravel.com/
+      - https://www.mushroomtravel.com/tour/outbound
+    status: verified
+    last_verified: 2026-12-31
+  - name: Quality Express
+    url: https://www.qualityexpress.co.th/
+    type: package
+    scope: local
+    rank: 7
+    notes: "Thai outbound package tour operator listing confirmed international departures in Thai baht without login."
+    evidence:
+      - https://www.qualityexpress.co.th/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Next Trip Holiday
+    url: https://www.nexttripholiday.com/
+    type: package
+    scope: local
+    rank: 8
+    notes: "TAT-licensed Thai outbound tour agency (licence 11/07440) displaying international group packages in baht without login."
+    evidence:
+      - https://www.nexttripholiday.com/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Gother
+    url: https://www.gother.com/th-th
+    type: deals
+    scope: local
+    rank: 9
+    notes: "Thai online travel platform offering flights, hotels and tours with a baht currency selector."
+    evidence:
+      - https://www.gother.com/th-th
+    status: verified
+    last_verified: 2026-12-31
