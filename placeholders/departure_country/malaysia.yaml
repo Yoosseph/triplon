@@ -1,0 +1,126 @@
+country: Malaysia
+code: MY
+currency: MYR
+languages: [ms, en]
+airports:
+  - iata: KUL
+    name: Kuala Lumpur International Airport
+    country: MY
+    serves: Kuala Lumpur, Selangor and central Peninsular Malaysia
+    evidence:
+      - https://www.malaysiaairports.com.my/en/klia1
+      - https://www.malaysiaairports.com.my/en/klia2
+  - iata: PEN
+    name: Penang International Airport
+    country: MY
+    serves: Penang and northern Peninsular Malaysia
+    evidence:
+      - https://www.malaysiaairports.com.my/en/penang
+  - iata: BKI
+    name: Kota Kinabalu International Airport
+    country: MY
+    serves: Kota Kinabalu and Sabah
+    evidence:
+      - https://www.malaysiaairports.com.my/en/kota-kinabalu
+  - iata: KCH
+    name: Kuching International Airport
+    country: MY
+    serves: Kuching and Sarawak
+    evidence:
+      - https://www.malaysiaairports.com.my/en/kuching
+  - iata: JHB
+    name: Senai International Airport
+    country: MY
+    serves: Johor Bahru and southern Peninsular Malaysia
+    evidence:
+      - https://www.senaiairport.com/
+  - iata: SIN
+    name: Singapore Changi Airport
+    country: SG
+    serves: Johor Bahru and southern Malaysia travellers using cross-border airport coaches
+    evidence:
+      - https://www.changiairport.com/en/at-changi/transport-and-directions/coach-to-johor-bahru.html
+sites:
+  - name: AirAsia MOVE
+    url: https://www.airasia.com/flights/
+    type: flights
+    scope: local
+    rank: 1
+    notes: "Malaysian low-cost airline and OTA (KPK/LN 8287) selling domestic and international flights in ringgit without login."
+    evidence:
+      - https://www.airasia.com/flights/
+      - https://www.airasia.com/flights/ms/my/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Malaysia Airlines
+    url: https://www.malaysiaairlines.com/my/en/home.html
+    type: flights
+    scope: local
+    rank: 2
+    notes: "Malaysian national airline selling domestic and outbound international flights from Malaysia in ringgit without login."
+    evidence:
+      - https://www.malaysiaairlines.com/my/en/home.html
+    status: verified
+    last_verified: 2026-12-31
+  - name: Traveloka Malaysia
+    url: https://www.traveloka.com/en-my
+    type: flights
+    scope: local
+    rank: 3
+    notes: "Southeast Asian OTA with a Malaysian portal showing ringgit flight, hotel and activity prices without login."
+    evidence:
+      - https://www.traveloka.com/en-my
+    status: verified
+    last_verified: 2026-12-31
+  - name: Golden Destinations
+    url: https://www.gd.my/web
+    type: package
+    scope: local
+    rank: 4
+    notes: "Malaysian outbound tour operator (ICE Holidays, MOTAC/IATA) listing group packages from Kuala Lumpur and Penang in ringgit."
+    evidence:
+      - https://www.gd.my/web
+      - https://www.gd.my/web/listing?type=series
+    status: verified
+    last_verified: 2026-12-31
+  - name: Apple Vacations Malaysia
+    url: https://www.applevacations.my/en/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Licensed Malaysian tour operator selling international group and charter holiday packages in ringgit without login."
+    evidence:
+      - https://www.applevacations.my/en/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Holiday Tours & Travel
+    url: https://www.holidaytourstravel.com/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Licensed Malaysian travel agency (KPK/LN 0424) selling outbound holiday packages, cruises and flights in ringgit."
+    evidence:
+      - https://www.holidaytourstravel.com/
+      - https://www.holidaytourstravel.com/malaysia-airlines-sales/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Sedunia Travel
+    url: https://seduniatravel.com/
+    type: package
+    scope: local
+    rank: 7
+    notes: "Malaysian travel agency selling outbound holidays, cruises and tour packages in ringgit without login."
+    evidence:
+      - https://seduniatravel.com/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Parlo Tours
+    url: https://parlotours.com.my/
+    type: package
+    scope: local
+    rank: 8
+    notes: "Licensed Malaysian outbound tour agency (KPL 0218) selling international group and cruise packages in ringgit."
+    evidence:
+      - https://parlotours.com.my/
+    status: verified
+    last_verified: 2026-12-31
