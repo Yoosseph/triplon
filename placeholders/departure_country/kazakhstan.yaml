@@ -1,0 +1,122 @@
+country: Kazakhstan
+code: KZ
+currency: KZT
+languages: [kk, ru]
+airports:
+  - iata: ALA
+    name: Almaty International Airport
+    country: KZ
+    serves: Almaty and southeastern Kazakhstan
+    evidence:
+      - https://en.wikipedia.org/wiki/Almaty_International_Airport
+      - https://bestfares.airastana.com/kk-kz/
+  - iata: NQZ
+    name: Nursultan Nazarbayev International Airport
+    country: KZ
+    serves: Astana and northern Kazakhstan
+    evidence:
+      - https://www.nn-airport.kz/
+      - https://bestfares.airastana.com/kk-kz/
+  - iata: CIT
+    name: Shymkent International Airport
+    country: KZ
+    serves: Shymkent and southern Kazakhstan
+    evidence:
+      - https://en.wikipedia.org/wiki/%C5%9Eymkent_International_Airport
+      - https://tickets.kz/
+  - iata: SCO
+    name: Aktau International Airport
+    country: KZ
+    serves: Aktau, Mangystau and the Caspian coast
+    evidence:
+      - https://en.wikipedia.org/wiki/Aktau_International_Airport
+      - https://freedom-travel.kz/routes/aktau-baku/
+  - iata: AKX
+    name: Aliya Moldagulova International Airport
+    country: KZ
+    serves: Aktobe and western Kazakhstan
+    evidence:
+      - https://en.wikipedia.org/wiki/Aktobe_International_Airport
+      - https://freedom-travel.kz/tours/
+sites:
+  - name: Tickets.kz
+    url: https://tickets.kz/
+    type: flights
+    scope: local
+    rank: 1
+    notes: "Kazakhstan online travel agency selling outbound flights from Astana and Almaty in tenge without login."
+    evidence:
+      - https://tickets.kz/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Freedom Travel
+    url: https://freedom-travel.kz/
+    type: flights
+    scope: local
+    rank: 2
+    notes: "Kazakhstan online travel agency (formerly Aviata) selling outbound flights and package tours in tenge without login."
+    evidence:
+      - https://freedom-travel.kz/
+      - https://freedom-travel.kz/tours/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Aviasales.kz
+    url: https://www.aviasales.kz/
+    type: comparison
+    scope: local
+    rank: 3
+    notes: "Kazakhstan flight comparison site defaulting to tenge and Russian without login; booking happens elsewhere."
+    evidence:
+      - https://www.aviasales.kz/
+    status: verified
+    last_verified: 2026-12-31
+  - name: HT.kz
+    url: https://ht.kz/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Kazakhstan travel agency selling outbound holiday packages to Turkey, India and Oman in tenge without login."
+    evidence:
+      - https://ht.kz/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Poehalisnami.kz
+    url: https://www.poehalisnami.kz/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Kazakhstan travel agency network selling outbound package tours from Almaty, Astana and Shymkent in tenge."
+    evidence:
+      - https://www.poehalisnami.kz/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Poedem.kz
+    url: https://poedem.kz/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Licensed Kazakhstan travel agency (TA-438) offering outbound holiday packages and last-minute trips in tenge without login."
+    evidence:
+      - https://poedem.kz/hotoffers
+    status: verified
+    last_verified: 2026-12-31
+  - name: Air Astana
+    url: https://airastana.com/
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Kazakhstan's national airline selling international flights from Almaty, Astana, Shymkent and Aktau in tenge without login."
+    evidence:
+      - https://bestfares.airastana.com/kk-kz/
+    status: verified
+    last_verified: 2026-12-31
+  - name: SCAT Airlines
+    url: https://www.scat.kz/
+    type: flights
+    scope: local
+    rank: 8
+    notes: "Kazakhstan airline selling outbound flights from Almaty, Astana and Shymkent in tenge without login."
+    evidence:
+      - https://www.scat.kz/ru/
+    status: verified
+    last_verified: 2026-12-31
