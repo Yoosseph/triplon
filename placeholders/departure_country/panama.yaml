@@ -1,0 +1,86 @@
+country: Panama
+code: PA
+currency: USD
+languages: [es]
+airports:
+  - iata: PTY
+    name: Tocumen International Airport
+    country: PA
+    serves: Panama City and most of Panama
+    evidence:
+      - https://www.copaair.com/es-pa/vuelos-desde-panama
+  - iata: BLB
+    name: Panamá Pacífico International Airport
+    country: PA
+    serves: Panama City low-cost regional international flights
+    evidence:
+      - https://www.wingo.com/es/vuelos-de-panama
+  - iata: DAV
+    name: Enrique Malek International Airport
+    country: PA
+    serves: David, Chiriquí and western Panama
+    evidence:
+      - https://www.copaair.com/es-pa/vuelos-desde-panama
+sites:
+  - name: Copa Airlines
+    url: https://www.copaair.com/es-pa/
+    type: flights
+    scope: local
+    rank: 1
+    notes: "Flagship Panamanian airline operating from Tocumen (PTY) and displaying US dollar fares without login."
+    evidence:
+      - https://www.copaair.com/es-pa/
+      - https://www.copaair.com/es-pa/vuelos-desde-panama
+    status: verified
+    last_verified: 2026-12-31
+  - name: Turismocity Panamá
+    url: https://www.turismocity.com.pa/
+    type: comparison
+    scope: local
+    rank: 2
+    notes: "Panama flight and travel comparison site set to US dollars, comparing international fares without login."
+    evidence:
+      - https://www.turismocity.com.pa/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Wingo
+    url: https://www.wingo.com/es/vuelos-de-panama
+    type: flights
+    scope: local
+    rank: 3
+    notes: "Copa Holdings low-cost airline flying outbound from Panamá Pacífico (BLB) with US dollar fares without login."
+    evidence:
+      - https://www.wingo.com/es/vuelos-de-panama
+    status: verified
+    last_verified: 2026-12-31
+  - name: Allegro Tours
+    url: https://www.allegropanama.com/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Panamanian travel agency selling outbound flights, hotels, cruises and tour packages in US dollars without login."
+    evidence:
+      - https://www.allegropanama.com/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Viajes Jazmine
+    url: https://viajesjazmine.com/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Panamanian travel agency selling outbound group tours, cruises and holiday packages in US dollars."
+    evidence:
+      - https://viajesjazmine.com/
+      - https://viajesjazmine.com/salidas-grupales/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Mega Travel Panamá
+    url: https://www.megatravel.pa/es/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Panama outbound tour operator listing international circuits, flight-plus-hotel packages and cruises."
+    evidence:
+      - https://www.megatravel.pa/es/
+    status: verified
+    last_verified: 2026-12-31
