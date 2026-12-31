@@ -1,0 +1,102 @@
+country: Jordan
+code: JO
+currency: JOD
+languages: [ar, en]
+airports:
+  - iata: AMM
+    name: Queen Alia International Airport
+    country: JO
+    serves: Amman and most of Jordan
+    evidence:
+      - https://www.qaiairport.com/en/
+  - iata: AQJ
+    name: King Hussein International Airport
+    country: JO
+    serves: Aqaba and southern Jordan
+    evidence:
+      - https://aac.jo/en/about
+sites:
+  - name: Wego Jordan
+    url: https://jo.wego.com/en
+    type: comparison
+    scope: local
+    rank: 1
+    notes: "Jordan-localized flight and hotel comparison site comparing round-trip Amman fares in Jordanian dinars without login."
+    evidence:
+      - https://jo.wego.com/en
+    status: verified
+    last_verified: 2026-12-31
+  - name: flydubai Jordan
+    url: https://www.flydubai.com/en-jo/
+    type: flights
+    scope: local
+    rank: 2
+    notes: "Airline Jordan portal selling outbound flights and flight-plus-hotel packages from Amman in Jordanian dinars without login."
+    evidence:
+      - https://www.flydubai.com/en-jo/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Air Arabia Jordan
+    url: https://flights.airarabia.com/en-jo/
+    type: flights
+    scope: local
+    rank: 3
+    notes: "Low-cost airline Jordan storefront displaying outbound Amman flights in Jordanian dinars without login."
+    evidence:
+      - https://flights.airarabia.com/en-jo/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Rehlat Jordan
+    url: https://jo.rehlat.com/en
+    type: flights
+    scope: local
+    rank: 4
+    notes: "Regional Arabic-English online travel agency Jordan edition displaying airline and hotel fares in Jordanian dinars without login."
+    evidence:
+      - https://jo.rehlat.com/en
+      - https://jo.rehlat.com/en/airlines/royal-jordanian-airline-flight-booking-rj
+    status: verified
+    last_verified: 2026-12-31
+  - name: Jude Holidays
+    url: https://holidays.judextravel.com/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Amman-based travel agency listing flight-inclusive outbound holiday packages from Amman in Jordanian dinars without login."
+    evidence:
+      - https://holidays.judextravel.com/
+      - https://judextravel.com/en/
+    status: verified
+    last_verified: 2026-12-31
+  - name: GTC Travel Jordan
+    url: https://gtctravel.net/jo/en/packages
+    type: package
+    scope: local
+    rank: 6
+    notes: "Jordan travel portal offering customizable outbound packages from Amman with Royal Jordanian flights priced in Jordanian dinars."
+    evidence:
+      - https://gtctravel.net/jo/en/packages
+      - https://gtctravel.net/jo/ar/packages
+    status: verified
+    last_verified: 2026-12-31
+  - name: Al Sabeel Travel
+    url: https://sabeeltravel.com/
+    type: package
+    scope: local
+    rank: 7
+    notes: "Jordanian travel agency publishing regional and international outbound holiday packages from Amman in Jordanian dinars without login."
+    evidence:
+      - https://sabeeltravel.com/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Tickets.jo
+    url: https://tickets.jo/
+    type: comparison
+    scope: local
+    rank: 8
+    notes: "Jordan-focused flight comparison site comparing airlines and agencies from Amman and Aqaba in Jordanian dinars without login."
+    evidence:
+      - https://tickets.jo/
+      - https://tickets.jo/destinations
+    status: verified
+    last_verified: 2026-12-31
