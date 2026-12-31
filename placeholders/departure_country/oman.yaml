@@ -1,0 +1,100 @@
+country: Oman
+code: OM
+currency: OMR
+languages: [ar, en]
+airports:
+  - iata: MCT
+    name: Muscat International Airport
+    country: OM
+    serves: Muscat and northern Oman
+    evidence:
+      - https://www.omanairports.co.om/en/content/airports
+      - https://www.muscatairport.co.om/
+  - iata: SLL
+    name: Salalah Airport
+    country: OM
+    serves: Salalah, Dhofar and southern Oman
+    evidence:
+      - https://www.omanairports.co.om/en/content/airports
+      - https://www.salalahairport.co.om/
+sites:
+  - name: Oman Air
+    url: https://www.omanair.com/om/en
+    type: flights
+    scope: local
+    rank: 1
+    notes: "Oman's national airline selling direct outbound flights from Muscat and Salalah in Omani rials without login."
+    evidence:
+      - https://www.omanair.com/flights/en-om/
+    status: verified
+    last_verified: 2026-12-31
+  - name: SalamAir
+    url: https://www.salamair.com/en/
+    type: flights
+    scope: local
+    rank: 2
+    notes: "Oman's low-cost airline operating international and domestic routes from Muscat and Salalah in Omani rials without login."
+    evidence:
+      - https://www.salamair.com/en/flights
+    status: verified
+    last_verified: 2026-12-31
+  - name: Wego Oman
+    url: https://om.wego.com/en
+    type: comparison
+    scope: local
+    rank: 3
+    notes: "Regional flight and hotel comparison site localized for Oman displaying outbound round-trip prices in Omani rials."
+    evidence:
+      - https://om.wego.com/en
+    status: verified
+    last_verified: 2026-12-31
+  - name: Cleartrip Oman
+    url: https://www.cleartrip.om/en
+    type: flights
+    scope: local
+    rank: 4
+    notes: "Dedicated Oman online travel agency selling outbound flights and hotels to Oman residents in Omani rials."
+    evidence:
+      - https://www.cleartrip.om/en
+    status: verified
+    last_verified: 2026-12-31
+  - name: SkySouq
+    url: https://www.skysouq.com/
+    type: flights
+    scope: local
+    rank: 5
+    notes: "Oman-based bilingual online travel agency offering flights, hotels, holiday packages and car rentals in Omani rials."
+    evidence:
+      - https://www.skysouq.com/
+    status: verified
+    last_verified: 2026-12-31
+  - name: flydubai Holidays Oman
+    url: https://holidays.flydubai.com/en-om/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Airline holiday arm selling flight-plus-hotel outbound packages from Oman in Omani rials without login."
+    evidence:
+      - https://holidays.flydubai.com/en-om/cheap-holiday-packages/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Rehlat Oman
+    url: https://om.rehlat.com/
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Regional online travel agency operating a dedicated Oman portal selling flights and hotels in Omani rials."
+    evidence:
+      - https://om.rehlat.com/
+    status: verified
+    last_verified: 2026-12-31
+  - name: Zahara Holidays
+    url: https://www.zaharaholidays.com/
+    type: package
+    scope: local
+    rank: 8
+    notes: "Muscat-based tour operator selling outbound holiday packages from Oman with Omani rial pricing."
+    evidence:
+      - https://www.zaharaholidays.com/
+    status: verified
+    last_verified: 2026-12-31
