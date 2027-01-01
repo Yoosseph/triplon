@@ -1,0 +1,116 @@
+country: Algeria
+code: DZ
+currency: DZD
+languages: [ar, fr]
+airports:
+  - iata: ALG
+    name: Houari Boumediene Airport
+    country: DZ
+    serves: Algiers and central Algeria
+    evidence:
+      - https://www.aeroportalger.dz/
+      - https://en.wikipedia.org/wiki/List_of_airports_in_Algeria
+  - iata: ORN
+    name: Ahmed Ben Bella Airport
+    country: DZ
+    serves: Oran and western Algeria
+    evidence:
+      - https://en.wikipedia.org/wiki/List_of_airports_in_Algeria
+  - iata: CZL
+    name: Mohamed Boudiaf International Airport
+    country: DZ
+    serves: Constantine and eastern Algeria
+    evidence:
+      - https://egsa-constantine.dz/
+      - https://en.wikipedia.org/wiki/List_of_airports_in_Algeria
+  - iata: AAE
+    name: Rabah Bitat Airport
+    country: DZ
+    serves: Annaba and northeastern Algeria
+    evidence:
+      - https://egsa-constantine.dz/esapace_passager.html
+      - https://en.wikipedia.org/wiki/List_of_airports_in_Algeria
+sites:
+  - name: Air Algérie
+    url: https://airalgerie.dz/
+    type: flights
+    scope: local
+    rank: 1
+    notes: "National flag carrier offering international outbound flights and online booking in Algerian dinars without login."
+    evidence:
+      - https://airalgerie.dz/
+      - https://airalgerie.dz/ar/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Evasion
+    url: https://www.evasion-dz.com/fr
+    type: flights
+    scope: local
+    rank: 2
+    notes: "Algerian online travel agency displaying outbound fares in Algerian dinars without login with local card payment."
+    evidence:
+      - https://www.evasion-dz.com/fr
+    status: verified
+    last_verified: 2027-01-01
+  - name: H24Voyages
+    url: https://www.h24voyages.com/
+    type: flights
+    scope: local
+    rank: 3
+    notes: "Algerian online travel agency selling outbound flights and hotels with round-trip Algerian dinar fares without login."
+    evidence:
+      - https://www.h24voyages.com/
+    status: verified
+    last_verified: 2027-01-01
+  - name: HayyaDZ
+    url: https://hayyadz.com/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Algerian organized-trip comparator listing outbound flight-included packages priced in Algerian dinars without login."
+    evidence:
+      - https://hayyadz.com/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Nreservi
+    url: https://www.nreservi.com/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Algiers-based online agency offering outbound flight-plus-hotel packages, hotels, and flights with Algerian dinar payment."
+    evidence:
+      - https://www.nreservi.com/
+      - https://www.nreservi.com/voyage-organise
+    status: verified
+    last_verified: 2027-01-01
+  - name: DuneVoyages
+    url: https://www.dunevoyages.com/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Algerian travel agency selling outbound flights, hotels, and organized trips with dinar starting prices without login."
+    evidence:
+      - https://www.dunevoyages.com/
+    status: verified
+    last_verified: 2027-01-01
+  - name: DoyoufBooking
+    url: https://doyoufbooking.com/fr
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Algerian online agency for outbound flights, hotels, and e-visas accepting local CIB and Edahabia dinar cards."
+    evidence:
+      - https://doyoufbooking.com/fr
+    status: verified
+    last_verified: 2027-01-01
+  - name: TuiStay
+    url: https://www.tuistay.com/fr
+    type: flights
+    scope: local
+    rank: 8
+    notes: "Algerian online travel agency comparing outbound flights and hotels with Algerian dinar payment without login."
+    evidence:
+      - https://www.tuistay.com/fr
+      - https://www.tuistay.com/fr/flights
+    status: verified
+    last_verified: 2027-01-01
