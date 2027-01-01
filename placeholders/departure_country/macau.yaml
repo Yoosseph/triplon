@@ -1,0 +1,110 @@
+country: Macau
+code: MO
+currency: MOP
+languages: [zh, pt, en]
+airports:
+  - iata: MFM
+    name: Macau International Airport
+    country: MO
+    serves: Macau SAR
+    evidence:
+      - https://www.macau-airport.com/en
+      - https://en.wikipedia.org/wiki/Macau_International_Airport
+  - iata: HKG
+    name: Hong Kong International Airport
+    country: HK
+    serves: Macau long-haul departures via the Hong Kong–Zhuhai–Macau Bridge and ferries
+    evidence:
+      - https://www.hongkongairport.com/en/
+      - https://en.wikipedia.org/wiki/Hong_Kong_International_Airport
+  - iata: ZUH
+    name: Zhuhai Jinwan Airport
+    country: CN
+    serves: Macau travelers for Mainland China routes across the border in Zhuhai
+    evidence:
+      - https://en.wikipedia.org/wiki/Zhuhai_Jinwan_Airport
+sites:
+  - name: Air Macau
+    url: https://www.airmacau.com.mo/
+    type: flights
+    scope: local
+    rank: 1
+    notes: "Macau flag carrier operating regional outbound flights from Macau with pataca fares displayed without login."
+    evidence:
+      - https://www.airmacau.com.mo/
+      - https://en.wikipedia.org/wiki/Macau_International_Airport
+    status: verified
+    last_verified: 2027-01-01
+  - name: EVA Air Hong Kong and Macau
+    url: https://www.evaair.com/zh-hk/index.html
+    type: flights
+    scope: local
+    rank: 2
+    notes: "Regional airline with a Hong Kong and Macau portal displaying Macau outbound fares in patacas without login."
+    evidence:
+      - https://www.evaair.com/zh-hk/index.html
+    status: verified
+    last_verified: 2027-01-01
+  - name: hutchgo
+    url: https://www.hutchgo.com.hk/zh-hk/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Regional online travel agency supporting Macau departures for flights, hotels, and packages in Hong Kong dollars without login."
+    evidence:
+      - https://www.hutchgo.com.hk/zh-hk/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Wing On Travel
+    url: https://www.wingontravel.com/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Regional online travel agency offering flights from Macau, tours, and packages priced in Hong Kong dollars without login."
+    evidence:
+      - https://www.wingontravel.com/
+      - https://www.wingontravel.com/flight/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Cathay Pacific
+    url: https://www.cathaypacific.com/cx/en_HK.html
+    type: flights
+    scope: local
+    rank: 5
+    notes: "Major regional carrier serving Macau travelers via Hong Kong with Hong Kong dollar fares displayed without login."
+    evidence:
+      - https://www.cathaypacific.com/cx/en_HK.html
+    status: verified
+    last_verified: 2027-01-01
+  - name: HK Express
+    url: https://www.hkexpress.com/zh-hk
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Hong Kong low-cost carrier serving cross-border Macau travelers from Hong Kong with Hong Kong dollar fares without login."
+    evidence:
+      - https://www.hkexpress.com/zh-hk
+    status: verified
+    last_verified: 2027-01-01
+  - name: AirAsia MOVE
+    url: https://www.airasia.com/flights/zh/hk/
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Regional low-cost airline serving Macau routes with fares displayed without login."
+    evidence:
+      - https://www.airasia.com/flights/zh/hk/
+      - https://en.wikipedia.org/wiki/Macau_International_Airport
+    status: verified
+    last_verified: 2027-01-01
+  - name: WWPKG
+    url: https://www.wwpkg.com.hk/
+    type: package
+    scope: local
+    rank: 8
+    notes: "Regional outbound tour operator; blocks automated browser access with a security check."
+    evidence:
+      - https://www.wwpkg.com.hk/
+    status: blocked
+    bot_check: true
+    last_verified: 2027-01-01
