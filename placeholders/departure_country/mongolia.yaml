@@ -1,0 +1,107 @@
+country: Mongolia
+code: MN
+currency: MNT
+languages: [mn, en]
+airports:
+  - iata: UBN
+    name: Chinggis Khaan International Airport
+    country: MN
+    serves: Ulaanbaatar and Mongolia
+    evidence:
+      - https://en.ulaanbaatar-airport.mn/
+      - https://en.wikipedia.org/wiki/Chinggis_Khaan_International_Airport
+sites:
+  - name: SkyTrip
+    url: https://skytrip.mn/
+    type: flights
+    scope: local
+    rank: 1
+    notes: "Mongolian online flight agency displaying live international fares from Ulaanbaatar in tugriks without login."
+    evidence:
+      - https://skytrip.mn/en
+    status: verified
+    last_verified: 2027-01-01
+  - name: MIAT Mongolian Airlines
+    url: https://www.miat.com/
+    type: flights
+    scope: local
+    rank: 2
+    notes: "National flag carrier operating direct international flights from Ulaanbaatar across Asia and Europe."
+    evidence:
+      - https://www.miat.com/mn
+      - https://www.miat.com/en
+    status: verified
+    last_verified: 2027-01-01
+  - name: Aero Mongolia
+    url: https://www.aeromongolia.com/
+    type: flights
+    scope: local
+    rank: 3
+    notes: "Mongolian airline operating regional international routes from Ulaanbaatar with tugrik and US dollar fares without login."
+    evidence:
+      - https://www.aeromongolia.com/en
+    status: verified
+    last_verified: 2027-01-01
+  - name: iTrip
+    url: https://www.itrip.mn/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Ulaanbaatar travel agency listing outbound tour packages priced in tugriks alongside international flights and hotels without login."
+    evidence:
+      - https://www.itrip.mn/en/tour/
+      - https://www.itrip.mn/en/flight/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Juulchin
+    url: https://juulchin.mn/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Mongolian tour operator selling outbound direct-flight holiday packages across Asia and Europe priced in tugriks without login."
+    evidence:
+      - https://juulchin.mn/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Tapa.mn
+    url: https://www.tapa.mn/
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Mongolian travel platform offering outbound flights, hotels, and travel services from Ulaanbaatar in tugriks and US dollars."
+    evidence:
+      - https://www.tapa.mn/en
+      - https://www.tapa.mn/en/flights
+    status: verified
+    last_verified: 2027-01-01
+  - name: Hunnu Air
+    url: https://www.hunnuair.com/
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Mongolian airline operating regional international and domestic flights from Ulaanbaatar across Northeast and Central Asia."
+    evidence:
+      - https://www.hunnuair.com/en
+    status: verified
+    last_verified: 2027-01-01
+  - name: AirMarket
+    url: https://airmarket.mn/
+    type: flights
+    scope: local
+    rank: 8
+    notes: "Mongolian air ticketing agency offering international flight search from Ulaanbaatar in Mongolian and English."
+    evidence:
+      - https://airmarket.mn/
+      - https://airmarket.mn/lang/en
+    status: verified
+    last_verified: 2027-01-01
+  - name: Nisleg.mn
+    url: https://nisleg.mn/
+    type: flights
+    scope: local
+    rank: 9
+    notes: "Mongolian consumer flight, tour, and hotel booking portal operated by AirMarket LLC."
+    evidence:
+      - https://nisleg.mn/mn
+    status: verified
+    last_verified: 2027-01-01
