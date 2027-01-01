@@ -1,0 +1,86 @@
+country: El Salvador
+code: SV
+currency: USD
+languages: [es]
+airports:
+  - iata: SAL
+    name: El Salvador International Airport
+    country: SV
+    serves: San Salvador and El Salvador
+    evidence:
+      - https://en.wikipedia.org/wiki/El_Salvador_International_Airport
+      - https://www.copaair.com/es/vuelos-desde-san-salvador
+sites:
+  - name: Turismocity El Salvador
+    url: https://www.turismocity.com.sv/
+    type: comparison
+    scope: local
+    rank: 1
+    notes: "Salvadoran comparison portal comparing outbound flights, hotels, and packages from San Salvador in US dollars without login."
+    evidence:
+      - https://www.turismocity.com.sv/
+      - https://www.turismocity.com.sv/hoteles
+      - https://www.turismocity.com.sv/paquetes-turisticos
+    status: verified
+    last_verified: 2027-01-01
+  - name: Avianca El Salvador
+    url: https://www.avianca.com/sv/es/
+    type: flights
+    scope: local
+    rank: 2
+    notes: "Primary hub airline at San Salvador offering direct and connecting outbound flights in US dollars without login."
+    evidence:
+      - https://www.avianca.com/sv/es/vuelos-desde-san-salvador-a-madrid
+      - https://www.avianca.com/sv/es/vuelos-desde-san-salvador-a-miami
+    status: verified
+    last_verified: 2027-01-01
+  - name: Volaris El Salvador
+    url: https://flights.volaris.com/es-sv/vuelos-desde-san-salvador
+    type: flights
+    scope: local
+    rank: 3
+    notes: "Low-cost carrier based in El Salvador operating outbound flights from San Salvador with US dollar fares without login."
+    evidence:
+      - https://flights.volaris.com/es-sv/vuelos-desde-san-salvador
+    status: verified
+    last_verified: 2027-01-01
+  - name: Copa Airlines El Salvador
+    url: https://www.copaair.com/es/vuelos-desde-san-salvador
+    type: flights
+    scope: local
+    rank: 4
+    notes: "Regional airline selling outbound round-trip flights from San Salvador via Panama in US dollars without login."
+    evidence:
+      - https://www.copaair.com/es/vuelos-desde-san-salvador
+    status: verified
+    last_verified: 2027-01-01
+  - name: Iberia El Salvador
+    url: https://www.iberia.com/sv/
+    type: flights
+    scope: local
+    rank: 5
+    notes: "Airline El Salvador portal offering direct transatlantic outbound flights from San Salvador in US dollars without login."
+    evidence:
+      - https://www.iberia.com/sv/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Geografía sin Límites
+    url: https://geografiasinlimites.com/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Salvadoran group tour operator listing outbound international packages departing San Salvador in US dollars without login."
+    evidence:
+      - https://geografiasinlimites.com/
+    status: verified
+    last_verified: 2027-01-01
+  - name: U Travel El Salvador
+    url: https://www.utravel.com.sv/
+    type: package
+    scope: local
+    rank: 7
+    notes: "San Salvador travel agency listing outbound international tour packages priced in US dollars without login."
+    evidence:
+      - https://www.utravel.com.sv/
+    status: verified
+    last_verified: 2027-01-01
