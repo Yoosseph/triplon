@@ -1,0 +1,108 @@
+country: Barbados
+code: BB
+currency: BBD
+languages: [en]
+airports:
+  - iata: BGI
+    name: Grantley Adams International Airport
+    country: BB
+    serves: Bridgetown and Barbados
+    evidence:
+      - https://gaia.bb/home/airline/
+      - https://en.wikipedia.org/wiki/Grantley_Adams_International_Airport
+sites:
+  - name: Virgin Atlantic Barbados
+    url: https://flights.virginatlantic.com/en-bb/flights-from-barbados
+    type: flights
+    scope: local
+    rank: 1
+    notes: "Barbados airline portal displaying outbound Bridgetown fares in Barbadian dollars without login."
+    evidence:
+      - https://flights.virginatlantic.com/en-bb/flights-from-barbados
+      - https://gaia.bb/home/airline/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Caribbean Airlines
+    url: https://flights.caribbean-airlines.com/en/flights-from-bridgetown
+    type: flights
+    scope: local
+    rank: 2
+    notes: "Regional carrier displaying outbound Bridgetown flight fares and holiday packages in US dollars without login."
+    evidence:
+      - https://flights.caribbean-airlines.com/en/flights-from-bridgetown
+      - https://vacations.caribbean-airlines.com/discovery/en
+    status: verified
+    last_verified: 2027-01-01
+  - name: interCaribbean Airways
+    url: https://www.intercaribbean.com/
+    type: flights
+    scope: local
+    rank: 3
+    notes: "Eastern Caribbean airline based at Bridgetown showing outbound island-hopping fares in US dollars without login."
+    evidence:
+      - https://www.intercaribbean.com/
+      - https://gaia.bb/home/airline/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Copa Airlines Barbados
+    url: https://www.copaair.com/en/flights-from-bridgetown
+    type: flights
+    scope: local
+    rank: 4
+    notes: "Regional airline portal displaying round-trip outbound Bridgetown fares via Panama in US dollars without login."
+    evidence:
+      - https://www.copaair.com/en/flights-from-bridgetown
+    status: verified
+    last_verified: 2027-01-01
+  - name: JetBlue Barbados
+    url: https://www.jetblue.com/en/flights-from-barbados
+    type: flights
+    scope: local
+    rank: 5
+    notes: "US airline portal showing outbound fares from Bridgetown to US cities in US dollars without login."
+    evidence:
+      - https://www.jetblue.com/en/flights-from-barbados
+    status: verified
+    last_verified: 2027-01-01
+  - name: Going Places Travel
+    url: https://www.goingplacestravel.com/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Barbadian travel agency with local branches offering outbound flights, cruises, and advisor-booked holiday packages."
+    evidence:
+      - https://www.goingplacestravel.com/
+      - https://www.goingplacestravel.com/offices-in/barbados.html
+    status: verified
+    last_verified: 2027-01-01
+  - name: American Airlines Barbados
+    url: https://www.aa.com/en-bb/flights-from-bridgetown
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Dedicated Barbados airline portal offering outbound Bridgetown flight search with US dollar budget filtering without login."
+    evidence:
+      - https://www.aa.com/en-bb/flights-from-bridgetown
+    status: verified
+    last_verified: 2027-01-01
+  - name: British Airways Barbados
+    url: https://www.britishairways.com/travel/home/public/en_bb/
+    type: flights
+    scope: local
+    rank: 8
+    notes: "Dedicated Barbados airline portal offering outbound flight and holiday searches without login."
+    evidence:
+      - https://www.britishairways.com/travel/home/public/en_bb/
+    status: verified
+    last_verified: 2027-01-01
+  - name: LIAT Air
+    url: https://www.flyliatair.com/
+    type: flights
+    scope: local
+    rank: 9
+    notes: "Regional Caribbean airline serving Bridgetown; blocks automated browser access with a security check."
+    evidence:
+      - https://www.flyliatair.com/
+    status: blocked
+    bot_check: true
+    last_verified: 2027-01-01
