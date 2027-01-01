@@ -1,0 +1,108 @@
+country: Bolivia
+code: BO
+currency: BOB
+languages: [es]
+airports:
+  - iata: VVI
+    name: Viru Viru International Airport
+    country: BO
+    serves: Santa Cruz de la Sierra and eastern Bolivia
+    evidence:
+      - https://naabol.gob.bo/aeropuerto-viruviru
+  - iata: LPB
+    name: El Alto International Airport
+    country: BO
+    serves: La Paz and western Bolivia
+    evidence:
+      - https://naabol.gob.bo/aeropuerto-elalto
+  - iata: CBB
+    name: Jorge Wilstermann International Airport
+    country: BO
+    serves: Cochabamba and central Bolivia
+    evidence:
+      - https://naabol.gob.bo/aeropuerto-wilstermann
+sites:
+  - name: Boliviana de Aviación
+    url: https://www.boa.bo/
+    type: flights
+    scope: local
+    rank: 1
+    notes: "National airline of Bolivia selling international outbound flights from Santa Cruz, La Paz, and Cochabamba without login."
+    evidence:
+      - https://www.boa.bo/
+      - https://www.boa.bo/Reserva/Inicio
+    status: verified
+    last_verified: 2027-01-01
+  - name: Turismocity Bolivia
+    url: https://www.turismocity.com.bo/
+    type: comparison
+    scope: local
+    rank: 2
+    notes: "Bolivian flight and hotel comparison site comparing outbound international routes in US dollars without login."
+    evidence:
+      - https://www.turismocity.com.bo/
+    status: verified
+    last_verified: 2027-01-01
+  - name: MeVuelo Bolivia
+    url: https://www.mevuelo.com.bo/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Santa Cruz registered online travel agency selling outbound holiday packages and flights in US dollars without login."
+    evidence:
+      - https://www.mevuelo.com.bo/
+      - https://www.mevuelo.com.bo/miami
+    status: verified
+    last_verified: 2027-01-01
+  - name: Copa Airlines Bolivia
+    url: https://www.copaair.com/es/vuelos-desde-santa-cruz
+    type: flights
+    scope: local
+    rank: 4
+    notes: "Regional carrier operating outbound flights from Santa Cruz across the Americas with US dollar fares without login."
+    evidence:
+      - https://www.copaair.com/es/vuelos-desde-santa-cruz
+    status: verified
+    last_verified: 2027-01-01
+  - name: Avianca Bolivia
+    url: https://www.avianca.com/es?poscode=BO
+    type: flights
+    scope: local
+    rank: 5
+    notes: "International airline serving La Paz and Santa Cruz with Bolivia storefront outbound fares in US dollars without login."
+    evidence:
+      - https://www.avianca.com/es?poscode=BO
+      - https://www.avianca.com/es/ofertas/ofertas-vuelos?poscode=BO
+    status: verified
+    last_verified: 2027-01-01
+  - name: EsTropical
+    url: https://www.estropical.com/es/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Bolivian online travel agency by Tropical Tours selling outbound packages with boliviano QR and card payment."
+    evidence:
+      - https://www.estropical.com/es/
+      - https://viajes.estropical.com/info/formas-de-pago/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Air Europa Bolivia
+    url: https://www.aireuropa.com/bo/es/home
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Bolivia storefront for Spanish airline operating outbound flights from Santa Cruz to Madrid with live search."
+    evidence:
+      - https://www.aireuropa.com/bo/es/home
+    status: verified
+    last_verified: 2027-01-01
+  - name: Aerolíneas Argentinas Bolivia
+    url: https://www.aerolineas.com.ar/es-bo
+    type: flights
+    scope: local
+    rank: 8
+    notes: "Bolivia storefront for Argentine flag carrier selling outbound flights from Bolivia to Argentina with live search."
+    evidence:
+      - https://www.aerolineas.com.ar/es-bo
+    status: verified
+    last_verified: 2027-01-01
