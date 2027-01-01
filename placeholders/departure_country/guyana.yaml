@@ -1,0 +1,112 @@
+country: Guyana
+code: GY
+currency: GYD
+languages: [en]
+airports:
+  - iata: GEO
+    name: Cheddi Jagan International Airport
+    country: GY
+    serves: Georgetown and Guyana
+    evidence:
+      - https://www.cjairport-gy.com/
+      - https://en.wikipedia.org/wiki/Cheddi_Jagan_International_Airport
+  - iata: OGL
+    name: Eugene F. Correia International Airport
+    country: GY
+    serves: Georgetown and regional Caribbean routes
+    evidence:
+      - https://en.wikipedia.org/wiki/Eugene_F._Correia_International_Airport
+sites:
+  - name: Caribbean Airlines
+    url: https://www.caribbean-airlines.com/
+    type: flights
+    scope: local
+    rank: 1
+    notes: "Regional Caribbean carrier operating outbound flights from Georgetown with US dollar fares displayed without login."
+    evidence:
+      - https://www.caribbean-airlines.com/
+      - https://flights.caribbean-airlines.com/en/flights-from-georgetown
+    status: verified
+    last_verified: 2027-01-01
+  - name: Copa Airlines Guyana
+    url: https://www.copaair.com/en/flights-from-georgetown
+    type: flights
+    scope: local
+    rank: 2
+    notes: "Airline operating outbound flights from Georgetown via Panama City with US dollar fares displayed without login."
+    evidence:
+      - https://www.copaair.com/en/flights-from-georgetown
+    status: verified
+    last_verified: 2027-01-01
+  - name: American Airlines Guyana
+    url: https://www.aa.com/en-gy/flights-from-guyana
+    type: flights
+    scope: local
+    rank: 3
+    notes: "Guyana airline storefront flying from Georgetown to US hubs with US dollar fares displayed without login."
+    evidence:
+      - https://www.aa.com/en-gy/flights-from-guyana
+    status: verified
+    last_verified: 2027-01-01
+  - name: JetBlue Guyana
+    url: https://www.jetblue.com/en/flights-from-guyana
+    type: flights
+    scope: local
+    rank: 4
+    notes: "Airline operating outbound flights from Georgetown to New York with US dollar fares displayed without login."
+    evidence:
+      - https://www.jetblue.com/en/flights-from-guyana
+      - https://www.jetblue.com/en/flights-from-georgetown
+    status: verified
+    last_verified: 2027-01-01
+  - name: Surinam Airways
+    url: https://www.flyslm.com/
+    type: flights
+    scope: local
+    rank: 5
+    notes: "Regional carrier operating outbound flights from Georgetown to Paramaribo, Miami, and Barbados in US dollars without login."
+    evidence:
+      - https://www.flyslm.com/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Trans Guyana Airways
+    url: https://booking.transguyana.net/
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Ogle-based Guyanese carrier operating regional Suriname routes with US dollar booking without login."
+    evidence:
+      - https://booking.transguyana.net/
+    status: verified
+    last_verified: 2027-01-01
+  - name: interCaribbean Airways
+    url: https://www.intercaribbean.com/
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Regional Caribbean airline serving Georgetown via Barbados with US dollar fares displayed without login."
+    evidence:
+      - https://www.intercaribbean.com/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Muneshwers Travel
+    url: https://muneshwerstravelgy.com/
+    type: package
+    scope: local
+    rank: 8
+    notes: "Georgetown travel agency listing outbound holiday package and tour prices in US dollars without login."
+    evidence:
+      - https://muneshwerstravelgy.com/
+    status: verified
+    last_verified: 2027-01-01
+  - name: SKYhigh Dominicana
+    url: https://skyhighdo.com/en/
+    type: flights
+    scope: local
+    rank: 9
+    notes: "Regional carrier serving Georgetown to Santo Domingo and Havana with US dollar fares displayed without login."
+    evidence:
+      - https://skyhighdo.com/en/
+      - https://skyhighdo.com/en/destinations/
+    status: verified
+    last_verified: 2027-01-01
