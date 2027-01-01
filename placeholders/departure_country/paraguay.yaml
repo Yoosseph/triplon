@@ -1,0 +1,122 @@
+country: Paraguay
+code: PY
+currency: PYG
+languages: [es]
+airports:
+  - iata: ASU
+    name: Silvio Pettirossi International Airport
+    country: PY
+    serves: Asunción and central Paraguay
+    evidence:
+      - https://es.wikipedia.org/wiki/Aeropuerto_Internacional_Silvio_Pettirossi
+      - https://www.copaair.com/es/vuelos-desde-asuncion
+  - iata: AGT
+    name: Guaraní International Airport
+    country: PY
+    serves: Ciudad del Este and Alto Paraná
+    evidence:
+      - https://es.wikipedia.org/wiki/Aeropuerto_Internacional_Guaran%C3%AD
+  - iata: IGU
+    name: Foz do Iguaçu International Airport
+    country: BR
+    serves: Ciudad del Este and the Triple Frontier across the border in Brazil
+    evidence:
+      - https://es.wikipedia.org/wiki/Aeropuerto_Internacional_de_Foz_do_Igua%C3%A7u
+      - https://www.turismocity.com.py/
+sites:
+  - name: Turismocity Paraguay
+    url: https://www.turismocity.com.py/
+    type: comparison
+    scope: local
+    rank: 1
+    notes: "Paraguayan flight comparison site showing round-trip US dollar fares from Asunción and Foz do Iguaçu without login."
+    evidence:
+      - https://www.turismocity.com.py/
+      - https://www.turismocity.com.py/feriados/2027
+    status: verified
+    last_verified: 2027-01-01
+  - name: MeVuelo Paraguay
+    url: https://www.mevuelo.com.py/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Asunción online travel agency selling outbound holiday packages, flights, and hotels from Asunción in US dollars without login."
+    evidence:
+      - https://www.mevuelo.com.py/
+      - https://www.mevuelo.com.py/promociones-en-paquetes-vacacionales/paquete/rio-de-janeiro/448
+    status: verified
+    last_verified: 2027-01-01
+  - name: Deluxe Travel Paraguay
+    url: https://www.deluxetravel.com.py/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Asunción tour operator registered with SENATUR listing outbound packages from Asunción in US dollars without login."
+    evidence:
+      - https://www.deluxetravel.com.py/
+      - https://www.deluxetravel.com.py/paquetes/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Más Viajes
+    url: https://www.masviajes.com.py/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Asunción travel agency registered with SENATUR offering outbound packages in US dollars, accepting US dollars or guaraníes."
+    evidence:
+      - https://www.masviajes.com.py/
+      - https://www.masviajes.com.py/paquetes/rio-de-janeiro-7-noches-desde-asuncion/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Copa Airlines Paraguay
+    url: https://www.copaair.com/es/vuelos-desde-paraguay
+    type: flights
+    scope: local
+    rank: 5
+    notes: "Regional airline serving Asunción with round-trip outbound fares in US dollars displayed without login."
+    evidence:
+      - https://www.copaair.com/es/vuelos-desde-paraguay
+      - https://www.copaair.com/es/vuelos-desde-asuncion
+    status: verified
+    last_verified: 2027-01-01
+  - name: MAGAVIAJES
+    url: https://magaviajes.com/
+    type: package
+    scope: local
+    rank: 6
+    notes: "SENATUR-registered agency in Alto Paraná selling outbound holiday packages from Paraguay in US dollars without login."
+    evidence:
+      - https://magaviajes.com/
+      - https://magaviajes.com/paquetes
+    status: verified
+    last_verified: 2027-01-01
+  - name: LATAM Airlines Paraguay
+    url: https://www.latamairlines.com/py/es
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Paraguayan country portal for LATAM offering outbound flights from Asunción with live search pricing."
+    evidence:
+      - https://www.latamairlines.com/py/es
+    status: verified
+    last_verified: 2027-01-01
+  - name: JetSMART Paraguay
+    url: https://jetsmart.com/fly/py/es
+    type: flights
+    scope: local
+    rank: 8
+    notes: "Low-cost airline Paraguay portal serving outbound routes from Asunción with live search pricing."
+    evidence:
+      - https://jetsmart.com/fly/py/es
+    status: verified
+    last_verified: 2027-01-01
+  - name: Aerolíneas Argentinas Paraguay
+    url: https://www.aerolineas.com.ar/es-py
+    type: flights
+    scope: local
+    rank: 9
+    notes: "Paraguay Spanish portal for Aerolíneas Argentinas serving outbound routes from Asunción with live search pricing."
+    evidence:
+      - https://www.aerolineas.com.ar/es-py
+    status: verified
+    last_verified: 2027-01-01
