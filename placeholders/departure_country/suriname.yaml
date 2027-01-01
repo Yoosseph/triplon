@@ -1,0 +1,122 @@
+country: Suriname
+code: SR
+currency: SRD
+languages: [nl, en]
+airports:
+  - iata: PBM
+    name: Johan Adolf Pengel International Airport
+    country: SR
+    serves: Paramaribo and Suriname
+    evidence:
+      - https://www.japi-airport.com/
+      - https://en.wikipedia.org/wiki/Johan_Adolf_Pengel_International_Airport
+  - iata: EAX
+    name: Eduard Alexander Gummels International Airport
+    country: SR
+    serves: Paramaribo regional flights to Georgetown
+    evidence:
+      - https://eagairport.sr/
+      - https://en.wikipedia.org/wiki/Eduard_Alexander_Gummels_Airport
+  - iata: ORG
+    name: Zorg en Hoop Airport
+    country: SR
+    serves: Paramaribo domestic and regional charter flights
+    evidence:
+      - https://en.wikipedia.org/wiki/Zorg_en_Hoop_Airport
+sites:
+  - name: Surinam Airways
+    url: https://www.flyslm.com/
+    type: flights
+    scope: local
+    rank: 1
+    notes: "Surinamese flag carrier operating international flights from Paramaribo with US dollar fares displayed without login."
+    evidence:
+      - https://www.flyslm.com/
+      - https://www.flyslm.com/nl/
+    status: verified
+    last_verified: 2027-01-01
+  - name: KLM Suriname
+    url: https://www.klm.sr/
+    type: flights
+    scope: local
+    rank: 2
+    notes: "Dedicated Suriname portal for KLM flights from Paramaribo displaying outbound US dollar fares without login."
+    evidence:
+      - https://www.klm.sr/nl-sr/vliegtickets
+      - https://www.klm.sr/en
+    status: verified
+    last_verified: 2027-01-01
+  - name: Copa Airlines Suriname
+    url: https://www.copaair.com/en/flights-from-paramaribo
+    type: flights
+    scope: local
+    rank: 3
+    notes: "Regional carrier connecting Paramaribo via Panama City with round-trip US dollar fares displayed without login."
+    evidence:
+      - https://www.copaair.com/en/flights-from-paramaribo
+    status: verified
+    last_verified: 2027-01-01
+  - name: Caribbean Airlines
+    url: https://flights.caribbean-airlines.com/en/flights-from-paramaribo
+    type: flights
+    scope: local
+    rank: 4
+    notes: "Caribbean carrier serving outbound routes from Paramaribo with US dollar fares displayed without login."
+    evidence:
+      - https://flights.caribbean-airlines.com/en/flights-from-paramaribo
+      - https://www.caribbean-airlines.com/
+    status: verified
+    last_verified: 2027-01-01
+  - name: GOL Linhas Aéreas
+    url: https://www.voegol.com.br/en/flights-from-paramaribo
+    type: flights
+    scope: local
+    rank: 5
+    notes: "Brazilian carrier operating outbound flights from Paramaribo to Brazil with US dollar fares displayed without login."
+    evidence:
+      - https://www.voegol.com.br/en/flights-from-paramaribo
+    status: verified
+    last_verified: 2027-01-01
+  - name: SKYhigh Dominicana
+    url: https://skyhighdo.com/en/destinations/paramaribo/
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Dominican carrier operating Paramaribo to Santo Domingo routes with US dollar fares displayed without login."
+    evidence:
+      - https://skyhighdo.com/en/
+      - https://skyhighdo.com/en/destinations/paramaribo/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Gum Air
+    url: https://gumair.sr/
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Surinamese carrier operating daily regional international flights from Paramaribo to Georgetown with online booking without login."
+    evidence:
+      - https://gumair.sr/en/guyana/
+      - https://booking.gumair.sr/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Trans Guyana Airways
+    url: https://booking.transguyana.net/
+    type: flights
+    scope: local
+    rank: 8
+    notes: "Regional carrier operating Paramaribo to Georgetown flights with US dollar booking without login."
+    evidence:
+      - https://booking.transguyana.net/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Ticketsuriname.nl
+    url: https://ticketsuriname.nl/
+    type: flights
+    scope: local
+    rank: 9
+    notes: "Suriname-focused flight agency website; blocks automated browser access with a security check."
+    evidence:
+      - https://ticketsuriname.nl/
+    status: blocked
+    bot_check: true
+    last_verified: 2027-01-01
