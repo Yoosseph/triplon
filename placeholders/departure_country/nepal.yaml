@@ -1,0 +1,108 @@
+country: Nepal
+code: NP
+currency: NPR
+languages: [ne, en]
+airports:
+  - iata: KTM
+    name: Tribhuvan International Airport
+    country: NP
+    serves: Kathmandu Valley and Nepal
+    evidence:
+      - https://en.wikipedia.org/wiki/Tribhuvan_International_Airport
+  - iata: BWA
+    name: Gautam Buddha International Airport
+    country: NP
+    serves: Bhairahawa and Lumbini Province
+    evidence:
+      - https://en.wikipedia.org/wiki/Gautam_Buddha_International_Airport
+  - iata: PHH
+    name: Pokhara International Airport
+    country: NP
+    serves: Pokhara and Gandaki Province
+    evidence:
+      - https://en.wikipedia.org/wiki/Pokhara_International_Airport
+sites:
+  - name: SastoTickets
+    url: https://sastotickets.com/
+    type: flights
+    scope: local
+    rank: 1
+    notes: "Nepalese online travel agency displaying outbound international flight fares from Kathmandu in Nepalese rupees without login."
+    evidence:
+      - https://sastotickets.com/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Himalaya Airlines
+    url: https://www.himalaya-airlines.com/
+    type: flights
+    scope: local
+    rank: 2
+    notes: "Nepalese international carrier serving outbound routes from Kathmandu with starting fares in US dollars without login."
+    evidence:
+      - https://www.himalaya-airlines.com/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Batuwa Travels
+    url: https://batuwatravels.com/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Kathmandu outbound agency offering international flights and tour packages with starting Nepalese rupee prices without login."
+    evidence:
+      - https://batuwatravels.com/
+      - https://batuwatravels.com/packages/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Kora Holidays
+    url: https://koraholidays.com/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Kathmandu travel agency listing outbound holiday packages and visa services priced in Nepalese rupees without login."
+    evidence:
+      - https://koraholidays.com/
+    status: verified
+    last_verified: 2027-01-01
+  - name: TSN Tourism
+    url: https://tsntourismnepal.com/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Kathmandu outbound tour operator listing multi-country international holiday packages in Nepalese rupees without login."
+    evidence:
+      - https://tsntourismnepal.com/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Jayanti Travels
+    url: https://www.jayantitravels.com/
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Nepalese travel agency displaying international flight deals and holiday starting fares from Kathmandu in US dollars without login."
+    evidence:
+      - https://www.jayantitravels.com/
+    status: verified
+    last_verified: 2027-01-01
+  - name: TripTurbo
+    url: https://tripturbo.com/
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Nepalese online travel agency offering international flight search and holiday packages; packages prompt sign-in for member discounts."
+    evidence:
+      - https://tripturbo.com/
+      - https://tripturbo.com/international-flights
+    status: verified
+    last_verified: 2027-01-01
+  - name: Nepal Airlines
+    url: https://www.nepalairlines.com.np/
+    type: flights
+    scope: local
+    rank: 8
+    notes: "National flag carrier serving international routes from Kathmandu; booking portal blocks automated fare lookup with a security check."
+    evidence:
+      - https://www.nepalairlines.com.np/
+      - https://book-nac.crane.aero/
+    status: blocked
+    bot_check: true
+    last_verified: 2027-01-01
