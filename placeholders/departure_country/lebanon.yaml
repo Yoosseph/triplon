@@ -1,0 +1,86 @@
+country: Lebanon
+code: LB
+currency: USD
+languages: [ar, en, fr]
+airports:
+  - iata: BEY
+    name: Beirut–Rafic Hariri International Airport
+    country: LB
+    serves: Beirut and Lebanon
+    evidence:
+      - https://www.beirutairport.gov.lb/index.php?lang=en
+sites:
+  - name: Nakhal
+    url: https://www.nakhal.com/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Lebanese tour operator established in 1959 displaying outbound holiday packages in US dollars without login."
+    evidence:
+      - https://www.nakhal.com/
+      - https://www.nakhal.com/Offers/packages-offers
+    status: verified
+    last_verified: 2027-01-01
+  - name: flydubai Lebanon
+    url: https://www.flydubai.com/en-lb/
+    type: flights
+    scope: local
+    rank: 2
+    notes: "Lebanon airline storefront displaying outbound Beirut flight fares in US dollars without login in English and Arabic."
+    evidence:
+      - https://www.flydubai.com/en-lb/
+      - https://www.flydubai.com/en-lb/flights-from-beirut/
+    status: verified
+    last_verified: 2027-01-01
+  - name: All-Ways Travel
+    url: https://allwaystravel.net/
+    type: package
+    scope: local
+    rank: 3
+    notes: "IATA-accredited Beirut travel agency listing outbound holiday packages priced in US dollars without login."
+    evidence:
+      - https://allwaystravel.net/
+    status: verified
+    last_verified: 2027-01-01
+  - name: CTS Travel & Tourism
+    url: https://www.cts.com.lb/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Lebanese tour operator listing outbound holiday and civil-wedding packages priced in US dollars without login."
+    evidence:
+      - https://www.cts.com.lb/Packages
+    status: verified
+    last_verified: 2027-01-01
+  - name: Middle East Airlines
+    url: https://www.mea.com.lb/
+    type: flights
+    scope: local
+    rank: 5
+    notes: "National flag carrier based at Beirut; online booking portal displays fares after selecting route and dates."
+    evidence:
+      - https://www.mea.com.lb/
+      - https://www.mea.com.lb/english/plan-and-book/special-offers
+    status: verified
+    last_verified: 2027-01-01
+  - name: Straight Line Travel & Tourism
+    url: https://straightline.com.lb/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Lebanese travel agency in Zouk Mosbeh listing outbound holiday packages in US dollars and euros without login."
+    evidence:
+      - https://straightline.com.lb/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Wego Lebanon
+    url: https://lb.wego.com/
+    type: comparison
+    scope: local
+    rank: 7
+    notes: "Lebanon flight and hotel comparison site in Arabic and English; flight route results trigger a bot check."
+    evidence:
+      - https://lb.wego.com/
+    status: blocked
+    bot_check: true
+    last_verified: 2027-01-01
