@@ -1,0 +1,81 @@
+country: Jamaica
+code: JM
+currency: JMD
+languages: [en]
+airports:
+  - iata: KIN
+    name: Norman Manley International Airport
+    country: JM
+    serves: Kingston and southeastern Jamaica
+    evidence:
+      - https://www.aeropuertosgap.com.mx/en/kingston-3.html
+      - https://flights.caribbean-airlines.com/en/flights-from-kingston
+  - iata: MBJ
+    name: Sangster International Airport
+    country: JM
+    serves: Montego Bay and western Jamaica
+    evidence:
+      - https://www.mbjairport.com/
+      - https://flights.caribbean-airlines.com/en/flights-from-montego-bay
+  - iata: OCJ
+    name: Ian Fleming International Airport
+    country: JM
+    serves: Ocho Rios and northern Jamaica
+    evidence:
+      - https://ifia.aero/
+      - https://ifia.aero/airline-flights/
+sites:
+  - name: Caribbean Airlines
+    url: https://www.caribbean-airlines.com/
+    type: flights
+    scope: local
+    rank: 1
+    notes: "Regional carrier operating outbound flights from Kingston and Montego Bay with US dollar fares without login."
+    evidence:
+      - https://www.caribbean-airlines.com/
+      - https://flights.caribbean-airlines.com/en/flights-from-jamaica
+    status: verified
+    last_verified: 2027-01-01
+  - name: Copa Airlines Jamaica
+    url: https://www.copaair.com/en/flights-from-jamaica
+    type: flights
+    scope: local
+    rank: 2
+    notes: "Airline selling outbound round-trip flights from Jamaica via Panama with US dollar fares without login."
+    evidence:
+      - https://www.copaair.com/en/flights-from-jamaica
+    status: verified
+    last_verified: 2027-01-01
+  - name: interCaribbean Airways
+    url: https://www.intercaribbean.com/
+    type: flights
+    scope: local
+    rank: 3
+    notes: "Regional Caribbean airline connecting Kingston and Ocho Rios with one-way US dollar fares without login."
+    evidence:
+      - https://www.intercaribbean.com/
+      - https://www.intercaribbean.com/destinations/jamaica.html
+    status: verified
+    last_verified: 2027-01-01
+  - name: Island Craze Travels
+    url: https://www.islandcrazetravels.com/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Jamaican online travel agency selling Caribbean flight-and-hotel packages and flights priced in US dollars without login."
+    evidence:
+      - https://www.islandcrazetravels.com/
+      - https://www.islandcrazetravels.com/flights
+    status: verified
+    last_verified: 2027-01-01
+  - name: Expressionz Travels
+    url: https://expressionztravels.com/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Jamaican travel agency publishing outbound resort and flight-addable package deals in US dollars without login."
+    evidence:
+      - https://expressionztravels.com/
+      - https://expressionztravels.com/social-deals/
+    status: verified
+    last_verified: 2027-01-01
