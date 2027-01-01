@@ -1,0 +1,100 @@
+country: Belize
+code: BZ
+currency: BZD
+languages: [en, es]
+airports:
+  - iata: BZE
+    name: Philip S. W. Goldson International Airport
+    country: BZ
+    serves: Belize City and Belize
+    evidence:
+      - https://www.pgiabelize.com/
+      - https://en.wikipedia.org/wiki/Philip_S._W._Goldson_International_Airport
+  - iata: CTM
+    name: Chetumal International Airport
+    country: MX
+    serves: Corozal, Orange Walk and northern Belize across the border in Mexico
+    evidence:
+      - https://en.wikipedia.org/wiki/Chetumal_International_Airport
+      - https://en.wikipedia.org/wiki/Belize%E2%80%93Mexico_border
+  - iata: CUN
+    name: Cancún International Airport
+    country: MX
+    serves: Northern Belize long-haul connections across the border in Mexico
+    evidence:
+      - https://en.wikipedia.org/wiki/Cancun_International_Airport
+      - https://flights.tropicair.com/en/flights-from-belize-city
+sites:
+  - name: Tropic Air
+    url: https://flights.tropicair.com/en/flights-from-belize-city
+    type: flights
+    scope: local
+    rank: 1
+    notes: "Belize carrier operating outbound regional flights from Belize City with US dollar fares displayed without login."
+    evidence:
+      - https://flights.tropicair.com/en/flights-from-belize-city
+      - https://www.tropicair.com/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Copa Airlines Belize
+    url: https://www.copaair.com/en/flights-from-belize-city
+    type: flights
+    scope: local
+    rank: 2
+    notes: "Regional airline connecting Belize City via Panama City with round-trip US dollar fares displayed without login."
+    evidence:
+      - https://www.copaair.com/en/flights-from-belize-city
+    status: verified
+    last_verified: 2027-01-01
+  - name: United Airlines Belize
+    url: https://www.united.com/en/bz/deals/flights-from-belize-city
+    type: flights
+    scope: local
+    rank: 3
+    notes: "Dedicated Belize airline portal selling outbound flights from Belize City via US hubs in US dollars without login."
+    evidence:
+      - https://www.united.com/en/bz/deals/flights-from-belize-city
+    status: verified
+    last_verified: 2027-01-01
+  - name: American Airlines Belize
+    url: https://www.aa.com/en-bz/flights-from-belize-city
+    type: flights
+    scope: local
+    rank: 4
+    notes: "Dedicated Belize airline portal selling outbound flights from Belize City to Miami and beyond in US dollars without login."
+    evidence:
+      - https://www.aa.com/en-bz/flights-from-belize-city
+      - https://www.aa.com/en-bz/flights-from-belize-city-to-miami
+    status: verified
+    last_verified: 2027-01-01
+  - name: Southwest Airlines Belize
+    url: https://www.southwest.com/en/flights/flights-from-belize-city
+    type: flights
+    scope: local
+    rank: 5
+    notes: "US carrier operating outbound flights from Belize City to Houston, Baltimore, and Denver in US dollars without login."
+    evidence:
+      - https://www.southwest.com/en/flights/flights-from-belize-city
+    status: verified
+    last_verified: 2027-01-01
+  - name: Alaska Airlines Belize
+    url: https://www.alaskaair.com/en/flights-from-belize-city
+    type: flights
+    scope: local
+    rank: 6
+    notes: "US carrier operating outbound flights from Belize City to Los Angeles and Seattle in US dollars without login."
+    evidence:
+      - https://www.alaskaair.com/en/flights-from-belize-city
+    status: verified
+    last_verified: 2027-01-01
+  - name: Ladestina Travel
+    url: https://ladestina.com/
+    type: package
+    scope: local
+    rank: 7
+    notes: "Orange Walk IATA travel agency offering worldwide flights and Mexican resort packages quoted in Belize dollars."
+    evidence:
+      - https://ladestina.com/
+      - https://ladestina.com/hotels-resorts/
+    status: verified
+    last_verified: 2027-01-01
