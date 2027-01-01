@@ -1,0 +1,139 @@
+country: Laos
+code: LA
+currency: LAK
+languages: [lo, en]
+airports:
+  - iata: VTE
+    name: Wattay International Airport
+    country: LA
+    serves: Vientiane and central Laos
+    evidence:
+      - https://en.wikipedia.org/wiki/Wattay_International_Airport
+  - iata: LPQ
+    name: Luang Prabang International Airport
+    country: LA
+    serves: Luang Prabang and northern Laos
+    evidence:
+      - https://en.wikipedia.org/wiki/Luang_Prabang_International_Airport
+      - https://www.luangprabangairport.com/
+  - iata: PKZ
+    name: Pakse International Airport
+    country: LA
+    serves: Pakse, Champasak and southern Laos
+    evidence:
+      - https://en.wikipedia.org/wiki/Pakse_International_Airport
+  - iata: UTH
+    name: Udon Thani International Airport
+    country: TH
+    serves: Vientiane and central Laos across the border in Thailand
+    evidence:
+      - https://en.wikipedia.org/wiki/Udon_Thani_International_Airport
+sites:
+  - name: Lao Airlines
+    url: https://www.laoairlines.com/
+    type: flights
+    scope: local
+    rank: 1
+    notes: "National carrier operating outbound flights from Vientiane, Luang Prabang, and Pakse with US dollar search without login."
+    evidence:
+      - https://www.laoairlines.com/
+      - https://www.laoairlines.com/flight-deals/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Bawanli
+    url: https://www.bawanli.com/lo/flights
+    type: flights
+    scope: local
+    rank: 2
+    notes: "Lao and English regional flight booking portal displaying Vientiane outbound fares in kip and US dollars without login."
+    evidence:
+      - https://www.bawanli.com/lo/flights
+      - https://www.bawanli.com/en/flights
+    status: verified
+    last_verified: 2027-01-01
+  - name: Baolau
+    url: https://www.baolau.com/en/transportation/laos
+    type: comparison
+    scope: local
+    rank: 3
+    notes: "Multi-modal platform comparing outbound flights, Laos-China trains, and buses from Laos in kip, baht, and US dollars."
+    evidence:
+      - https://www.baolau.com/en/transportation/laos
+      - https://www.baolau.com/en/s/vientiane/bangkok/
+    status: verified
+    last_verified: 2027-01-01
+  - name: 12Go
+    url: https://12go.asia/en/laos
+    type: comparison
+    scope: local
+    rank: 4
+    notes: "Regional transport comparison site listing outbound flights, trains, and buses from Laos in kip, baht, and US dollars."
+    evidence:
+      - https://12go.asia/en/laos
+      - https://12go.asia/en/travel/vientiane/bangkok
+    status: verified
+    last_verified: 2027-01-01
+  - name: AirAsia MOVE
+    url: https://www.airasia.com/flights/
+    type: flights
+    scope: local
+    rank: 5
+    notes: "Low-cost carrier portal serving Vientiane and Luang Prabang outbound routes and packages with US dollar fares without login."
+    evidence:
+      - https://www.airasia.com/flights/
+      - https://www.airasia.com/flights/from-vientiane-vte-to-bangkok-dmk/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Thai Airways Laos
+    url: https://www.thaiairways.com/en-la/
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Dedicated Laos airline portal pre-filling Vientiane departures for international connections via Bangkok without login."
+    evidence:
+      - https://www.thaiairways.com/en-la/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Bangkok Airways
+    url: https://www.bangkokair.com/
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Regional carrier operating Luang Prabang to Bangkok flights with calendar fares displayed in Thai baht without login."
+    evidence:
+      - https://www.bangkokair.com/
+      - https://www.bangkokair.com/eng/flightdeals/view/luang-prabang
+    status: verified
+    last_verified: 2027-01-01
+  - name: Scoot
+    url: https://www.flyscoot.com/flights/en/flights-from-laos
+    type: flights
+    scope: local
+    rank: 8
+    notes: "Singapore low-cost carrier operating direct Vientiane outbound flights with promotional fares in Singapore dollars without login."
+    evidence:
+      - https://www.flyscoot.com/flights/en/flights-from-laos
+    status: verified
+    last_verified: 2027-01-01
+  - name: Traveloka
+    url: https://www.traveloka.com/en-en/flight
+    type: flights
+    scope: local
+    rank: 9
+    notes: "Southeast Asian travel agency supporting US dollars and baht; live flight search triggers a puzzle bot check."
+    evidence:
+      - https://www.traveloka.com/en-en/flight
+    status: blocked
+    bot_check: true
+    last_verified: 2027-01-01
+  - name: VietJet Air
+    url: https://www.vietjetair.com/en
+    type: flights
+    scope: local
+    rank: 10
+    notes: "Vietnamese low-cost carrier serving Vientiane outbound routes; security check blocks automated browser access."
+    evidence:
+      - https://www.vietjetair.com/en
+    status: blocked
+    bot_check: true
+    last_verified: 2027-01-01
