@@ -1,0 +1,112 @@
+country: Ghana
+code: GH
+currency: GHS
+languages: [en]
+airports:
+  - iata: ACC
+    name: Accra International Airport
+    country: GH
+    serves: Accra and southern Ghana
+    evidence:
+      - https://en.wikipedia.org/wiki/Accra_International_Airport
+      - https://www.gacl.com.gh/
+  - iata: KMS
+    name: Prempeh I International Airport
+    country: GH
+    serves: Kumasi and the Ashanti Region (connects via ACC)
+    evidence:
+      - https://en.wikipedia.org/wiki/Prempeh_I_International_Airport
+      - https://www.gacl.com.gh/publications/operationalization-of-new-terminal-building-at-prempeh-1-international-airport-kumasi/
+  - iata: TML
+    name: Yakubu Tali International Airport
+    country: GH
+    serves: Tamale and northern Ghana (connects via ACC)
+    evidence:
+      - https://en.wikipedia.org/wiki/Tamale_Airport
+sites:
+  - name: Wakanow Ghana
+    url: https://www.wakanow.com.gh/
+    type: flights
+    scope: local
+    rank: 1
+    notes: "Ghanaian online travel agency showing outbound flight fares in Ghanaian cedis without login."
+    evidence:
+      - https://www.wakanow.com.gh/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Travelwings Ghana
+    url: https://www.travelwings.com/gh/en
+    type: package
+    scope: local
+    rank: 2
+    notes: "Ghanaian travel portal listing outbound holiday packages in US dollars without login."
+    evidence:
+      - https://www.travelwings.com/gh/en
+      - https://www.travelwings.com/gh/en/holidays/index.html
+    status: verified
+    last_verified: 2027-01-01
+  - name: Adansi Travels
+    url: https://adansitravels.com/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Accra-based tour operator displaying outbound group packages priced in Ghanaian cedis without login."
+    evidence:
+      - https://adansitravels.com/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Golden Height Travel
+    url: https://goldenheighttravel.com/
+    type: package
+    scope: local
+    rank: 4
+    notes: "IATA-accredited Accra travel agency listing outbound packages to Dubai, Zanzibar, and Singapore in US dollars without login."
+    evidence:
+      - https://goldenheighttravel.com/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Travel Zone Ghana
+    url: https://www.travelzonegh.org/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Accra agency listing outbound packages to Kenya, Dubai, Zanzibar, and South Africa in US dollars without login."
+    evidence:
+      - https://www.travelzonegh.org/tours
+    status: verified
+    last_verified: 2027-01-01
+  - name: Big Holiday Tours
+    url: https://www.bigholidaytours.com/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Accra tour operator listing outbound Southern Africa packages priced in US dollars without login."
+    evidence:
+      - https://www.bigholidaytours.com/tours/
+      - https://www.bigholidaytours.com/contact-us/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Africa World Airlines
+    url: https://www.flyafricaworld.com/
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Ghanaian regional airline serving West Africa in cedis and US dollars; search results trigger a bot check."
+    evidence:
+      - https://www.flyafricaworld.com/
+      - https://booking.flyafricaworld.com/booking/widget
+    status: verified
+    bot_check: true
+    last_verified: 2027-01-01
+  - name: Wego Ghana
+    url: https://gh.wego.com/
+    type: comparison
+    scope: local
+    rank: 8
+    notes: "Ghanaian flight comparison portal; homepage loads cleanly while route price pages trigger a bot check."
+    evidence:
+      - https://gh.wego.com/
+      - https://gh.wego.com/flights
+    status: verified
+    bot_check: true
+    last_verified: 2027-01-01
