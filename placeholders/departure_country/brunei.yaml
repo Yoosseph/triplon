@@ -1,0 +1,93 @@
+country: Brunei
+code: BN
+currency: BND
+languages: [ms, en]
+airports:
+  - iata: BWN
+    name: Brunei International Airport
+    country: BN
+    serves: Bandar Seri Begawan and Brunei
+    evidence:
+      - https://en.wikipedia.org/wiki/Brunei_International_Airport
+  - iata: MYY
+    name: Miri Airport
+    country: MY
+    serves: Western Brunei and Kuala Belait across the border in Sarawak, Malaysia
+    evidence:
+      - https://en.wikipedia.org/wiki/Miri_Airport
+sites:
+  - name: Royal Brunei Airlines
+    url: https://www.flyroyalbrunei.com/brunei/en/
+    type: flights
+    scope: local
+    rank: 1
+    notes: "National flag carrier portal defaulting to Brunei departures with outbound fares displayed in Brunei dollars without login."
+    evidence:
+      - https://www.flyroyalbrunei.com/brunei/en/
+      - https://www.flyroyalbrunei.com/brunei/en/book-your-way-on-royal-brunei-holidays/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Singapore Airlines Brunei
+    url: https://www.singaporeair.com/bn/en/plan-travel/destinations/
+    type: flights
+    scope: local
+    rank: 2
+    notes: "Dedicated Brunei airline portal defaulting to Brunei departures, listing global Singapore Airlines and Scoot fares in Brunei dollars."
+    evidence:
+      - https://www.singaporeair.com/bn/en/plan-travel/destinations/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Freme Travel Services
+    url: https://freme.com/group-tours
+    type: package
+    scope: local
+    rank: 3
+    notes: "Brunei travel agency publishing outbound group packages in Brunei dollars without login alongside a Royal Brunei flight portal."
+    evidence:
+      - https://freme.com/
+      - https://freme.com/group-tours
+    status: verified
+    last_verified: 2027-01-01
+  - name: Ghufran Travel & Tours
+    url: https://www.ghufrantnt.com/outboundtrips/
+    type: package
+    scope: local
+    rank: 4
+    notes: "Brunei travel agency offering outbound holiday and Umrah packages priced in Brunei dollars without login."
+    evidence:
+      - https://www.ghufrantnt.com/
+      - https://www.ghufrantnt.com/outboundtrips/
+    status: verified
+    last_verified: 2027-01-01
+  - name: AirAsia MOVE Brunei
+    url: https://www.airasia.com/flights/brunei-darussalam/
+    type: flights
+    scope: local
+    rank: 5
+    notes: "Regional low-cost airline and travel portal serving Brunei routes with fares displayed without login."
+    evidence:
+      - https://www.airasia.com/flights/brunei-darussalam/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Scoot
+    url: https://www.flyscoot.com/en
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Regional low-cost carrier connecting Brunei via Singapore, displaying fares in Singapore dollars pegged at parity with Brunei dollars."
+    evidence:
+      - https://www.flyscoot.com/en
+      - https://www.flyscoot.com/flights/en-sg/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Cebu Pacific
+    url: https://www.cebupacificair.com/
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Regional low-cost carrier serving Brunei; blocks automated browser access with a security check."
+    evidence:
+      - https://www.cebupacificair.com/
+    status: blocked
+    bot_check: true
+    last_verified: 2027-01-01
