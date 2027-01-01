@@ -163,6 +163,10 @@ body.is-still .gallery__table {
   text-align: center;
 }
 
+[data-view='builder'] .card:has(#so-far[open]) {
+  max-width: 680px;
+}
+
 [data-view='result'] .card {
   max-width: 780px;
 }
@@ -445,30 +449,80 @@ h2 {
 }
 
 .so-far {
-  margin-top: 22px;
+  margin-top: 26px;
+  border: 1.5px solid #dfd0b8;
+  border-radius: 14px;
+  background: var(--sand-deep);
+  overflow: hidden;
 }
 
 .so-far summary {
-  width: fit-content;
-  padding: 8px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 48px;
+  padding: 12px 18px;
+  color: var(--ink);
+  font-size: 1rem;
+  font-weight: 600;
+  list-style: none;
   cursor: pointer;
+}
+
+.so-far summary::-webkit-details-marker {
+  display: none;
+}
+
+.so-far summary::after {
+  content: '';
+  flex: none;
+  width: 9px;
+  height: 9px;
+  margin-top: -3px;
+  border-right: 2.5px solid var(--accent);
+  border-bottom: 2.5px solid var(--accent);
+  transform: rotate(45deg);
+}
+
+.so-far summary:hover {
+  background: var(--sand);
+}
+
+.so-far summary:focus-visible {
+  outline-offset: -3px;
+  border-radius: 12px;
+}
+
+.so-far[open] summary {
+  border-bottom: 1.5px solid #dfd0b8;
+}
+
+.so-far[open] summary::after {
+  margin-top: 3px;
+  transform: rotate(-135deg);
 }
 
 /* Prompt */
 
 .prompt__preview {
-  max-height: 42vh;
+  max-height: 44vh;
   margin: 0;
-  padding: 18px 20px;
+  padding: 20px 22px;
   overflow-y: auto;
-  border-radius: 12px;
-  background: var(--sand-deep);
-  font: 1rem/1.5 ui-monospace, Consolas, Menlo, monospace;
+  border: 1.5px solid #dfd0b8;
+  border-radius: 14px;
+  background: #fffdf8;
+  color: var(--ink);
+  font: 1rem / 1.6 ui-monospace, Consolas, Menlo, monospace;
+  scrollbar-color: var(--line) transparent;
+  scrollbar-width: thin;
 }
 
 .so-far .prompt__preview {
-  max-height: 30vh;
-  margin-top: 8px;
+  max-height: 38vh;
+  border: 0;
+  border-radius: 0;
 }
 
 .result__intro {
@@ -591,6 +645,10 @@ a {
 
   .prompt__actions .button {
     flex: 1 1 100%;
+  }
+
+  .prompt__preview {
+    padding: 16px;
   }
 
   .credits {
