@@ -1,0 +1,102 @@
+country: Nicaragua
+code: NI
+currency: NIO
+languages: [es]
+airports:
+  - iata: MGA
+    name: Augusto C. Sandino International Airport
+    country: NI
+    serves: Managua and Nicaragua
+    evidence:
+      - https://www.eaai.com.ni/
+      - https://en.wikipedia.org/wiki/Augusto_C._Sandino_International_Airport
+  - iata: LIR
+    name: Daniel Oduber Quirós International Airport
+    country: CR
+    serves: Southern Nicaragua, Rivas and San Juan del Sur across the border in Costa Rica
+    evidence:
+      - https://en.wikipedia.org/wiki/Daniel_Oduber_Quir%C3%B3s_International_Airport
+sites:
+  - name: Copa Airlines Nicaragua
+    url: https://www.copaair.com/es/vuelos-desde-managua
+    type: flights
+    scope: local
+    rank: 1
+    notes: "Regional carrier operating Managua international flights via Panama with round-trip US dollar fares displayed without login."
+    evidence:
+      - https://www.copaair.com/es/vuelos-desde-managua
+    status: verified
+    last_verified: 2027-01-01
+  - name: American Airlines Nicaragua
+    url: https://www.aa.com/es-ni/vuelos-de-managua
+    type: flights
+    scope: local
+    rank: 2
+    notes: "Nicaragua airline storefront selling nonstop Managua to Miami and onward flights in US dollars without login."
+    evidence:
+      - https://www.aa.com/es-ni/vuelos-de-managua
+    status: verified
+    last_verified: 2027-01-01
+  - name: Avianca
+    url: https://www.avianca.com/es
+    type: flights
+    scope: local
+    rank: 3
+    notes: "Regional carrier serving Managua to San Salvador and Miami with US dollar fares displayed without login."
+    evidence:
+      - https://www.avianca.com/es
+    status: verified
+    last_verified: 2027-01-01
+  - name: United Airlines Nicaragua
+    url: https://www.united.com/es/us/deals/vuelos-desde-managua
+    type: flights
+    scope: local
+    rank: 4
+    notes: "US carrier operating Managua to Houston flights with round-trip outbound US dollar fares displayed without login."
+    evidence:
+      - https://www.united.com/es/us/deals/vuelos-desde-managua
+    status: verified
+    last_verified: 2027-01-01
+  - name: Aeroméxico
+    url: https://www.aeromexico.com/
+    type: flights
+    scope: local
+    rank: 5
+    notes: "Mexican carrier operating nonstop Managua to Mexico City flights with fares displayed in US dollars or pesos without login."
+    evidence:
+      - https://www.aeromexico.com/
+      - https://www.aeromexico.com/new/es-mx
+    status: verified
+    last_verified: 2027-01-01
+  - name: SANSA Airlines
+    url: https://flysansa.com/
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Costa Rican regional carrier operating Managua to San José flights with online flight search without login."
+    evidence:
+      - https://flysansa.com/
+      - https://flysansa.com/destinations/destinations
+    status: verified
+    last_verified: 2027-01-01
+  - name: Élite Travel Nicaragua
+    url: https://elitetravelnic.com/
+    type: package
+    scope: local
+    rank: 7
+    notes: "Estelí-based Nicaraguan tour operator listing group travel packages with US dollar pricing and inquiry-based international tours."
+    evidence:
+      - https://elitetravelnic.com/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Despegar Nicaragua
+    url: https://www.despegar.com.ni/
+    type: package
+    scope: local
+    rank: 8
+    notes: "Nicaragua travel agency portal for flights, hotels, and packages; blocks automated browser access."
+    evidence:
+      - https://www.despegar.com.ni/
+    status: blocked
+    bot_check: true
+    last_verified: 2027-01-01
