@@ -1,0 +1,118 @@
+country: Guatemala
+code: GT
+currency: GTQ
+languages: [es]
+airports:
+  - iata: GUA
+    name: La Aurora International Airport
+    country: GT
+    serves: Guatemala City and central Guatemala
+    evidence:
+      - https://en.wikipedia.org/wiki/La_Aurora_International_Airport
+      - https://www.copaair.com/es/vuelos-desde-ciudad-de-guatemala
+  - iata: FRS
+    name: Mundo Maya International Airport
+    country: GT
+    serves: Flores, Santa Elena and Petén
+    evidence:
+      - https://en.wikipedia.org/wiki/Mundo_Maya_International_Airport
+      - https://tagairlines.com/es-gt/destinos/
+sites:
+  - name: Viajemos502
+    url: https://viajemos502.com/
+    type: package
+    scope: local
+    rank: 1
+    notes: "Guatemala City agency listing international holiday packages in quetzales for outbound departures without login."
+    evidence:
+      - https://viajemos502.com/
+      - https://viajemos502.com/paquetes/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Turismocity Guatemala
+    url: https://www.turismocity.com.gt/
+    type: comparison
+    scope: local
+    rank: 2
+    notes: "Guatemalan comparison site comparing outbound flights and packages from Guatemala City across regional agencies without login."
+    evidence:
+      - https://www.turismocity.com.gt/
+      - https://www.turismocity.com.gt/vuelos
+      - https://www.turismocity.com.gt/paquetes-turisticos
+    status: verified
+    last_verified: 2027-01-01
+  - name: Copa Airlines Guatemala
+    url: https://www.copaair.com/es/vuelos-desde-ciudad-de-guatemala
+    type: flights
+    scope: local
+    rank: 3
+    notes: "Regional airline portal offering outbound round-trip flights from Guatemala City with US dollar fares without login."
+    evidence:
+      - https://www.copaair.com/es/vuelos-desde-ciudad-de-guatemala
+    status: verified
+    last_verified: 2027-01-01
+  - name: Volaris Guatemala
+    url: https://www.volaris.com/es-gt/
+    type: flights
+    scope: local
+    rank: 4
+    notes: "Low-cost carrier Guatemala portal selling outbound flights from Guatemala City with US dollar fares without login."
+    evidence:
+      - https://www.volaris.com/es-gt/
+      - https://www.volaris.com/es-gt/vuelos-desde-guatemala
+    status: verified
+    last_verified: 2027-01-01
+  - name: Avianca Guatemala
+    url: https://www.avianca.com/gt/es/
+    type: flights
+    scope: local
+    rank: 5
+    notes: "Full-service airline hubbing in Guatemala City with outbound round-trip US dollar fares shown without login."
+    evidence:
+      - https://www.avianca.com/gt/es/
+      - https://www.avianca.com/gt/es/vuelos-desde-ciudad-de-guatemala-a-bogota
+    status: verified
+    last_verified: 2027-01-01
+  - name: Iberia Guatemala
+    url: https://www.iberia.com/gt/vuelos-baratos/Guatemala-Madrid/
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Airline Guatemala portal offering long-haul outbound flights from Guatemala City with round-trip quetzal fares without login."
+    evidence:
+      - https://www.iberia.com/gt/vuelos-baratos/Guatemala-Madrid/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Tviajes Guatemala
+    url: https://gt.tviajes.com/
+    type: package
+    scope: local
+    rank: 7
+    notes: "Guatemalan package site listing flight-plus-hotel outbound packages departing Guatemala with US dollar prices without login."
+    evidence:
+      - https://gt.tviajes.com/
+      - https://gt.tviajes.com/paquetes/monterrey
+    status: verified
+    last_verified: 2027-01-01
+  - name: Travel Viajes Guatemala
+    url: https://travelviajes.gt/
+    type: package
+    scope: local
+    rank: 8
+    notes: "Guatemalan travel agency listing all-inclusive outbound packages with US dollar starting prices without login."
+    evidence:
+      - https://travelviajes.gt/paquetes-de-viajes-todo-incluido
+      - https://travelviajes.gt/viajes-a-cancun
+    status: verified
+    last_verified: 2027-01-01
+  - name: Aeroméxico Guatemala
+    url: https://www.aeromexico.com/es_gt/
+    type: flights
+    scope: local
+    rank: 9
+    notes: "Mexican airline Guatemala portal listing outbound flights to Mexico and beyond with US dollar fares without login."
+    evidence:
+      - https://www.aeromexico.com/es_gt/
+      - https://www.aeromexico.com/es_gt/vuelos-a-ciudad-de-mexico
+    status: verified
+    last_verified: 2027-01-01
