@@ -1,0 +1,111 @@
+country: Myanmar
+code: MM
+currency: MMK
+languages: [my, en]
+airports:
+  - iata: RGN
+    name: Yangon International Airport
+    country: MM
+    serves: Yangon and Lower Myanmar
+    evidence:
+      - https://yangonairport.aero/
+      - https://en.wikipedia.org/wiki/Yangon_International_Airport
+  - iata: MDL
+    name: Mandalay International Airport
+    country: MM
+    serves: Mandalay and Upper Myanmar
+    evidence:
+      - https://www.mandalayintlairport.com/
+      - https://en.wikipedia.org/wiki/Mandalay_International_Airport
+  - iata: NYT
+    name: Nay Pyi Taw International Airport
+    country: MM
+    serves: Nay Pyi Taw and central Myanmar
+    evidence:
+      - https://en.wikipedia.org/wiki/Nay_Pyi_Taw_International_Airport
+sites:
+  - name: Myanmar National Airlines
+    url: https://www.flymna.com/
+    type: flights
+    scope: local
+    rank: 1
+    notes: "National flag carrier operating outbound flights from Myanmar with Myanmar kyat fares and citizen pricing without login."
+    evidence:
+      - https://www.flymna.com/
+      - https://secure.flymna.com/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Oway Tours
+    url: https://tour.oway.com.mm/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Myanmar tour portal listing outbound international holiday packages priced in US dollars without login."
+    evidence:
+      - https://tour.oway.com.mm/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Oway Travel
+    url: https://www.oway.com.mm/
+    type: flights
+    scope: local
+    rank: 3
+    notes: "Local Myanmar online travel agency offering international and domestic flights, hotels, and buses in kyat or US dollars."
+    evidence:
+      - https://www.oway.com.mm/
+      - https://www.oway.com.mm/flights
+    status: verified
+    last_verified: 2027-01-01
+  - name: AirAsia MOVE
+    url: https://www.airasia.com/flights/
+    type: flights
+    scope: local
+    rank: 4
+    notes: "Regional low-cost airline platform selling direct Yangon to Bangkok flights and partner fares in US dollars without login."
+    evidence:
+      - https://www.airasia.com/flights/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Thai Airways Myanmar
+    url: https://www.thaiairways.com/flights/en/flights-from-yangon
+    type: flights
+    scope: local
+    rank: 5
+    notes: "Regional carrier offering direct Yangon to Bangkok and onward international flights priced in US dollars without login."
+    evidence:
+      - https://www.thaiairways.com/flights/en/flights-from-yangon
+    status: verified
+    last_verified: 2027-01-01
+  - name: Singapore Airlines Myanmar
+    url: https://www.singaporeair.com/en_UK/mm/home
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Dedicated Myanmar airline edition selling international outbound flights from Yangon in US dollars without login."
+    evidence:
+      - https://www.singaporeair.com/en_UK/mm/home
+      - https://www.singaporeair.com/mm/en/plan-travel/destinations/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Myanmar Airways International
+    url: https://www.maiair.com/
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Major Myanmar international airline serving regional outbound routes; live booking subdomain triggers a security check."
+    evidence:
+      - https://www.maiair.com/
+      - https://www.maiair.com/mm
+    status: verified
+    bot_check: true
+    last_verified: 2027-01-01
+  - name: Flymya
+    url: https://flymya.com/
+    type: package
+    scope: local
+    rank: 8
+    notes: "Myanmar online travel agency for flights and tours; web app stalled on a loading screen during verification."
+    evidence:
+      - https://flymya.com/
+    status: unverified
+    last_verified: 2027-01-01
