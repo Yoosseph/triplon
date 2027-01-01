@@ -1,0 +1,112 @@
+country: Cambodia
+code: KH
+currency: KHR
+languages: [km, en]
+airports:
+  - iata: KTI
+    name: Techo International Airport
+    country: KH
+    serves: Phnom Penh and Kandal Province
+    evidence:
+      - https://www.techoairport.com.kh/
+      - https://en.wikipedia.org/wiki/Techo_International_Airport
+  - iata: SAI
+    name: Siem Reap–Angkor International Airport
+    country: KH
+    serves: Siem Reap and northern Cambodia
+    evidence:
+      - https://english.sai-airport.com/
+      - https://en.wikipedia.org/wiki/Siem_Reap%E2%80%93Angkor_International_Airport
+  - iata: KOS
+    name: Sihanouk International Airport
+    country: KH
+    serves: Sihanoukville and coastal Cambodia
+    evidence:
+      - https://kos.cambodia-airports.aero/
+      - https://en.wikipedia.org/wiki/Sihanouk_International_Airport
+sites:
+  - name: Air Cambodia
+    url: https://www.aircambodia.com/
+    type: flights
+    scope: local
+    rank: 1
+    notes: "National flag carrier operating international flights from Phnom Penh and Siem Reap with US dollar fares without login."
+    evidence:
+      - https://www.aircambodia.com/en/
+      - https://www.aircambodia.com/km/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Cambodia Airways
+    url: https://www.cambodia-airways.com/
+    type: flights
+    scope: local
+    rank: 2
+    notes: "Cambodian scheduled airline operating international ASEAN and East Asia routes from KTI, SAI, and KOS in US dollars."
+    evidence:
+      - https://www.cambodia-airways.com/en/
+    status: verified
+    last_verified: 2027-01-01
+  - name: AirAsia MOVE Cambodia
+    url: https://www.airasia.com/flights/cambodia/
+    type: flights
+    scope: local
+    rank: 3
+    notes: "Low-cost carrier portal serving AirAsia Cambodia international routes from KTI, SAI, and KOS in US dollars or riels."
+    evidence:
+      - https://www.airasia.com/flights/cambodia/
+      - https://www.airasia.com/km/kh/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Sky Angkor Airlines
+    url: https://www.skyangkorair.com/
+    type: flights
+    scope: local
+    rank: 4
+    notes: "Cambodian airline operating outbound flights from Phnom Penh to Bangkok, Seoul, and Changsha in US dollars without login."
+    evidence:
+      - https://www.skyangkorair.com/en/
+      - https://ibe.za.quickprs.com/pc/homePage
+    status: verified
+    last_verified: 2027-01-01
+  - name: Global Holiday Travel
+    url: https://globalholidaytravel.com/
+    type: package
+    scope: local
+    rank: 5
+    notes: "Khmer-language Cambodian travel agency listing outbound tour packages and international flight fares in US dollars without login."
+    evidence:
+      - https://globalholidaytravel.com/ghtraveltour/
+    status: verified
+    last_verified: 2027-01-01
+  - name: MPT Travels
+    url: https://mpttravels.com/
+    type: package
+    scope: local
+    rank: 6
+    notes: "Phnom Penh travel operator offering outbound tour packages priced in US dollars alongside worldwide air-ticket inquiries."
+    evidence:
+      - https://mpttravels.com/
+      - https://mpttravels.com/tour-category/outbound-tour/
+    status: verified
+    last_verified: 2027-01-01
+  - name: BookMeBus
+    url: https://bookmebus.com/
+    type: deals
+    scope: local
+    rank: 7
+    notes: "Cambodian transport booking platform selling cross-border bus and ferry tickets to Thailand, Vietnam, and Laos in US dollars."
+    evidence:
+      - https://bookmebus.com/en
+      - https://trip.bookmebus.com/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Vireak Buntham Express
+    url: https://vireakbuntham.com/
+    type: deals
+    scope: local
+    rank: 8
+    notes: "Cambodian express bus operator offering cross-border routes to Vietnam and Laos with US dollar fares without login."
+    evidence:
+      - https://vireakbuntham.com/
+    status: verified
+    last_verified: 2027-01-01
