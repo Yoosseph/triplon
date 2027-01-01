@@ -1,0 +1,108 @@
+country: Maldives
+code: MV
+currency: MVR
+languages: [dv, en]
+airports:
+  - iata: MLE
+    name: Velana International Airport
+    country: MV
+    serves: Malé and central Maldives
+    evidence:
+      - https://velana.macl.aero/flights
+      - https://en.wikipedia.org/wiki/Velana_International_Airport
+  - iata: GAN
+    name: Gan International Airport
+    country: MV
+    serves: Addu City and southern Maldives
+    evidence:
+      - https://en.wikipedia.org/wiki/Gan_International_Airport
+  - iata: HAQ
+    name: Hanimaadhoo International Airport
+    country: MV
+    serves: Haa Dhaalu Atoll and northern Maldives
+    evidence:
+      - https://en.wikipedia.org/wiki/Hanimaadhoo_International_Airport
+sites:
+  - name: SriLankan Airlines Maldives
+    url: https://www.srilankan.com/en-mv/flights-from-maldives
+    type: flights
+    scope: local
+    rank: 1
+    notes: "Regional carrier Maldives portal selling outbound flights from Malé and Gan in US dollars without login."
+    evidence:
+      - https://www.srilankan.com/en-mv/flights-from-maldives
+    status: verified
+    last_verified: 2027-01-01
+  - name: Emirates Maldives
+    url: https://www.emirates.com/mv/english/
+    type: flights
+    scope: local
+    rank: 2
+    notes: "Regional carrier Maldives portal displaying outbound round-trip fares from Malé in US dollars without login."
+    evidence:
+      - https://www.emirates.com/mv/english/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Qatar Airways Maldives
+    url: https://www.qatarairways.com/en-mv/homepage.html
+    type: flights
+    scope: local
+    rank: 3
+    notes: "Regional carrier Maldives portal offering outbound flights and stopover packages from Malé in US dollars without login."
+    evidence:
+      - https://www.qatarairways.com/en-mv/homepage.html
+    status: verified
+    last_verified: 2027-01-01
+  - name: flydubai Maldives
+    url: https://www.flydubai.com/en-mv/
+    type: flights
+    scope: local
+    rank: 4
+    notes: "Regional carrier Maldives portal offering outbound flights and flight-plus-hotel bookings in US dollars without login."
+    evidence:
+      - https://www.flydubai.com/en-mv/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Etihad Airways Maldives
+    url: https://www.etihad.com/en-mv/
+    type: flights
+    scope: local
+    rank: 5
+    notes: "Regional carrier Maldives portal providing outbound international flight booking and US dollar promotional fares without login."
+    evidence:
+      - https://www.etihad.com/en-mv/
+      - https://www.etihad.com/en-mv/offers
+    status: verified
+    last_verified: 2027-01-01
+  - name: Sunland Journeys
+    url: https://sunlandjourneys.com/
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Local Maldivian travel agency advertising outbound regional airfares from Malé in US dollars and travel packages."
+    evidence:
+      - https://sunlandjourneys.com/
+      - https://sunlandjourneys.com/airfares
+    status: verified
+    last_verified: 2027-01-01
+  - name: Singapore Airlines Maldives
+    url: https://www.singaporeair.com/en_UK/mv/home/
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Regional carrier Maldives portal defaulting departures to Malé for international outbound flight searches without login."
+    evidence:
+      - https://www.singaporeair.com/en_UK/mv/home/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Maldivian
+    url: https://www.maldivian.aero/
+    type: flights
+    scope: local
+    rank: 8
+    notes: "National airline of Maldives; booking interface blocks automated browser access with security verification."
+    evidence:
+      - https://www.maldivian.aero/
+    status: blocked
+    bot_check: true
+    last_verified: 2027-01-01
