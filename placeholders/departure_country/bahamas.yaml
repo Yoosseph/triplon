@@ -1,0 +1,136 @@
+country: Bahamas
+code: BS
+currency: BSD
+languages: [en]
+airports:
+  - iata: NAS
+    name: Lynden Pindling International Airport
+    country: BS
+    serves: Nassau and New Providence
+    evidence:
+      - https://en.wikipedia.org/wiki/Lynden_Pindling_International_Airport
+  - iata: FPO
+    name: Grand Bahama International Airport
+    country: BS
+    serves: Freeport and Grand Bahama
+    evidence:
+      - https://en.wikipedia.org/wiki/Grand_Bahama_International_Airport
+  - iata: GGT
+    name: Exuma International Airport
+    country: BS
+    serves: George Town and Great Exuma
+    evidence:
+      - https://en.wikipedia.org/wiki/Exuma_International_Airport
+  - iata: MHH
+    name: Leonard M. Thompson International Airport
+    country: BS
+    serves: Marsh Harbour and Abaco Islands
+    evidence:
+      - https://en.wikipedia.org/wiki/Marsh_Harbour_Airport
+  - iata: ELH
+    name: North Eleuthera Airport
+    country: BS
+    serves: North Eleuthera, Harbour Island and Spanish Wells
+    evidence:
+      - https://en.wikipedia.org/wiki/North_Eleuthera_Airport
+  - iata: BIM
+    name: South Bimini Airport
+    country: BS
+    serves: Bimini Islands
+    evidence:
+      - https://en.wikipedia.org/wiki/South_Bimini_Airport
+sites:
+  - name: Bahamasair
+    url: https://www.bahamasair.com/
+    type: flights
+    scope: local
+    rank: 1
+    notes: "National flag carrier operating outbound flights from Nassau, Freeport, and Marsh Harbour with US dollar fares without login."
+    evidence:
+      - https://www.bahamasair.com/
+    status: verified
+    last_verified: 2027-01-01
+  - name: BahamaGo
+    url: https://bahamago.com/
+    type: deals
+    scope: local
+    rank: 2
+    notes: "Bahamian travel portal aggregating multi-airline flights and resident hotel deals in US dollars without login."
+    evidence:
+      - https://bahamago.com/
+      - https://bahamago.com/deals
+    status: verified
+    last_verified: 2027-01-01
+  - name: Going Places Travel
+    url: https://www.goingplacestravel.com/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Regional Caribbean travel agency with Bahamas offices and online outbound flight booking in US dollars without login."
+    evidence:
+      - https://www.goingplacestravel.com/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Copa Airlines Bahamas
+    url: https://www.copaair.com/en/flights-from-nassau
+    type: flights
+    scope: local
+    rank: 4
+    notes: "Regional airline flying from Nassau to Panama City and onward Americas destinations with US dollar fares without login."
+    evidence:
+      - https://www.copaair.com/en/flights-from-nassau
+    status: verified
+    last_verified: 2027-01-01
+  - name: interCaribbean Airways
+    url: https://www.intercaribbean.com/
+    type: flights
+    scope: local
+    rank: 5
+    notes: "Regional Caribbean airline operating Nassau outbound flights to Providenciales and Caribbean islands in US dollars without login."
+    evidence:
+      - https://www.intercaribbean.com/
+      - https://reservations.intercaribbean.com/
+    status: verified
+    last_verified: 2027-01-01
+  - name: JetBlue
+    url: https://www.jetblue.com/
+    type: flights
+    scope: local
+    rank: 6
+    notes: "US airline operating nonstop outbound flights from Nassau to US hubs alongside holiday bundles."
+    evidence:
+      - https://www.jetblue.com/
+    status: verified
+    last_verified: 2027-01-01
+  - name: American Airlines
+    url: https://www.aa.com/
+    type: flights
+    scope: local
+    rank: 7
+    notes: "US carrier operating outbound flights from Nassau, Freeport, Exuma, Marsh Harbour, Eleuthera, and Bimini to US hubs."
+    evidence:
+      - https://www.aa.com/homePage.do
+      - https://en.wikipedia.org/wiki/Lynden_Pindling_International_Airport
+    status: verified
+    last_verified: 2027-01-01
+  - name: Aztec Airways
+    url: https://aztecairways.com/
+    type: flights
+    scope: local
+    rank: 8
+    notes: "Scheduled regional carrier connecting eleven Bahamian Out Island airports with Fort Lauderdale year-round."
+    evidence:
+      - https://aztecairways.com/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Western Air
+    url: https://www.westernairbahamas.com/
+    type: flights
+    scope: local
+    rank: 9
+    notes: "Private Bahamian airline serving Nassau, Freeport, Out Islands, and Fort Lauderdale; online booking engine was under maintenance."
+    evidence:
+      - https://www.westernairbahamas.com/
+      - https://www.westernairbahamas.com/book-online/
+    status: unverified
+    last_verified: 2027-01-01
