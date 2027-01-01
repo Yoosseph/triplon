@@ -9,7 +9,7 @@ Better trips, from travel sites AI agents often miss.
 ### [Explore the site →](https://yoosseph.github.io/triplon/) · [Watch 30s demo →](docs/triplon-ad-30s.mp4)
 
 [![Live Site](https://img.shields.io/badge/Live%20Site-yoosseph.github.io%2Ftriplon-b8431b?style=for-the-badge)](https://yoosseph.github.io/triplon/)
-[![Countries](https://img.shields.io/badge/Countries-58%20verified-2f6f4e?style=for-the-badge)](placeholders/departure_country)
+[![Countries](https://img.shields.io/badge/Countries-119%20verified-2f6f4e?style=for-the-badge)](placeholders/departure_country)
 [![Check](https://img.shields.io/github/actions/workflow/status/Yoosseph/triplon/check.yml?branch=main&label=Check&style=for-the-badge)](https://github.com/Yoosseph/triplon/actions/workflows/check.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-4a5568?style=for-the-badge)](LICENSE)
 
@@ -28,7 +28,7 @@ Better trips, from travel sites AI agents often miss.
 AI agents tend to search the same few global travel sites and miss the local tour operators, charter sites, and regional airports people actually use.
 
 1. **Answer a few questions** about your trip in the browser.
-2. **Get a self-contained Markdown prompt** combining your trip with verified local sites and airports for your departure country (**58 countries** across Europe and major global markets).
+2. **Get a self-contained Markdown prompt** combining your trip with verified local sites and airports for your departure country (**119 countries** across Europe, the Americas, Asia-Pacific, the Middle East, and Africa).
 3. **Paste it into your own AI agent** (Claude, ChatGPT, Gemini, etc.) to browse live prices and links — no accounts, no API keys, no tracking, and no affiliate links.
 
 <div align="center">
