@@ -1,0 +1,113 @@
+country: Honduras
+code: HN
+currency: HNL
+languages: [es]
+airports:
+  - iata: SAP
+    name: Ramón Villeda Morales International Airport
+    country: HN
+    serves: San Pedro Sula and northern Honduras
+    evidence:
+      - https://en.wikipedia.org/wiki/Ram%C3%B3n_Villeda_Morales_International_Airport
+  - iata: XPL
+    name: Palmerola International Airport
+    country: HN
+    serves: Tegucigalpa, Comayagua and central Honduras
+    evidence:
+      - https://palmerola.airport.hn/
+      - https://en.wikipedia.org/wiki/Palmerola_International_Airport
+  - iata: RTB
+    name: Juan Manuel Gálvez International Airport
+    country: HN
+    serves: Roatán and the Bay Islands
+    evidence:
+      - https://en.wikipedia.org/wiki/Juan_Manuel_G%C3%A1lvez_International_Airport
+  - iata: LCE
+    name: Golosón International Airport
+    country: HN
+    serves: La Ceiba and northern coast
+    evidence:
+      - https://en.wikipedia.org/wiki/Golos%C3%B3n_International_Airport
+sites:
+  - name: Travel Diunsa
+    url: https://www.traveldiunsa.com/
+    type: flights
+    scope: local
+    rank: 1
+    notes: "IATA-certified Honduran travel portal showing outbound flights from San Pedro Sula and Comayagua in US dollars without login."
+    evidence:
+      - https://www.traveldiunsa.com/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Trip Fly Honduras
+    url: https://tripfly.hn/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Honduran outbound package agency displaying international flight-and-hotel holiday packages in lempiras without login."
+    evidence:
+      - https://tripfly.hn/
+    status: verified
+    last_verified: 2027-01-01
+  - name: BCD Travel Honduras
+    url: https://bcdtravelhonduras.com/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Honduran travel agency in Tegucigalpa and San Pedro Sula listing regional outbound flight packages in US dollars."
+    evidence:
+      - https://bcdtravelhonduras.com/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Copa Airlines Honduras
+    url: https://www.copaair.com/es/vuelos-desde-honduras
+    type: flights
+    scope: local
+    rank: 4
+    notes: "Regional airline serving Honduras via Panama City with round-trip outbound fares in US dollars without login."
+    evidence:
+      - https://www.copaair.com/es/vuelos-desde-honduras
+    status: verified
+    last_verified: 2027-01-01
+  - name: Avianca
+    url: https://www.avianca.com/es
+    type: flights
+    scope: local
+    rank: 5
+    notes: "Major regional airline operating international routes from Honduras via San Salvador with US dollar fares without login."
+    evidence:
+      - https://www.avianca.com/es
+    status: verified
+    last_verified: 2027-01-01
+  - name: Air Europa Honduras
+    url: https://www.aireuropa.com/hn/es/home
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Honduras Spanish portal for Air Europa operating transatlantic flights to Madrid with live search pricing."
+    evidence:
+      - https://www.aireuropa.com/hn/es/home
+    status: verified
+    last_verified: 2027-01-01
+  - name: CM Airlines
+    url: https://www.cmairlines.com/
+    type: flights
+    scope: local
+    rank: 7
+    notes: "Honduran regional airline operating Central American outbound flights to Guatemala, El Salvador, and Belize."
+    evidence:
+      - https://www.cmairlines.com/
+      - https://www.cmairlines.com/guatemala
+    status: verified
+    last_verified: 2027-01-01
+  - name: Despegar Honduras
+    url: https://www.despegar.hn/
+    type: package
+    scope: local
+    rank: 8
+    notes: "Regional Latin American travel agency domain for Honduras; blocks automated browser access."
+    evidence:
+      - https://www.despegar.hn/
+    status: blocked
+    bot_check: true
+    last_verified: 2027-01-01
