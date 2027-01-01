@@ -1,0 +1,123 @@
+country: Trinidad and Tobago
+code: TT
+currency: TTD
+languages: [en]
+airports:
+  - iata: POS
+    name: Piarco International Airport
+    country: TT
+    serves: Port of Spain and Trinidad
+    evidence:
+      - https://www.tntairports.com/
+      - https://en.wikipedia.org/wiki/Piarco_International_Airport
+  - iata: TAB
+    name: A. N. R. Robinson International Airport
+    country: TT
+    serves: Scarborough and Tobago
+    evidence:
+      - https://www.tntairports.com/
+      - https://en.wikipedia.org/wiki/A._N._R._Robinson_International_Airport
+sites:
+  - name: Caribbean Airlines
+    url: https://www.caribbean-airlines.com/
+    type: flights
+    scope: local
+    rank: 1
+    notes: "National flag carrier offering outbound flights from Port of Spain with US dollar fares displayed without login."
+    evidence:
+      - https://www.caribbean-airlines.com/
+      - https://flights.caribbean-airlines.com/en/flights-from-port-of-spain
+    status: verified
+    last_verified: 2027-01-01
+  - name: Krystal Tours
+    url: https://krystaltours.com/
+    type: package
+    scope: local
+    rank: 2
+    notes: "Local operator selling outbound Caribbean and Latin America flight-and-hotel packages from Port of Spain in TTD."
+    evidence:
+      - https://krystaltours.com/
+      - https://krystaltours.com/packages/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Amral's Travel
+    url: https://amralstravel.com/
+    type: package
+    scope: local
+    rank: 3
+    notes: "Trinidad and Tobago agency listing outbound Caribbean and Panama holiday packages priced in US dollars without login."
+    evidence:
+      - https://amralstravel.com/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Global Travel Services
+    url: https://globaltraveltt.com/
+    type: flights
+    scope: local
+    rank: 4
+    notes: "Port of Spain IATA travel agency offering an online flight booking portal accepting local TTD payments."
+    evidence:
+      - https://globaltraveltt.com/
+      - https://booking.globaltraveltt.com/
+    status: verified
+    last_verified: 2027-01-01
+  - name: Copa Airlines Trinidad and Tobago
+    url: https://www.copaair.com/en/flights-from-port-of-spain-to-panama-city
+    type: flights
+    scope: local
+    rank: 5
+    notes: "Regional carrier connecting Port of Spain via Panama to the Americas with US dollar fares without login."
+    evidence:
+      - https://www.copaair.com/en/flights-from-port-of-spain-to-panama-city
+    status: verified
+    last_verified: 2027-01-01
+  - name: American Airlines Trinidad and Tobago
+    url: https://www.aa.com/en-tt/flights-from-port-of-spain
+    type: flights
+    scope: local
+    rank: 6
+    notes: "Trinidad and Tobago airline portal for outbound flights from Port of Spain priced in US dollars without login."
+    evidence:
+      - https://www.aa.com/en-tt/flights-from-port-of-spain
+    status: verified
+    last_verified: 2027-01-01
+  - name: JetBlue Trinidad and Tobago
+    url: https://www.jetblue.com/en/flights-from-port-spain
+    type: flights
+    scope: local
+    rank: 7
+    notes: "US carrier serving Port of Spain with outbound fares to US destinations displayed in US dollars without login."
+    evidence:
+      - https://www.jetblue.com/en/flights-from-port-spain
+    status: verified
+    last_verified: 2027-01-01
+  - name: United Airlines Trinidad and Tobago
+    url: https://www.united.com/en/us/deals/flights-from-port-of-spain
+    type: flights
+    scope: local
+    rank: 8
+    notes: "US carrier operating outbound flights from Port of Spain to US hubs with US dollar fares without login."
+    evidence:
+      - https://www.united.com/en/us/deals/flights-from-port-of-spain
+    status: verified
+    last_verified: 2027-01-01
+  - name: British Airways Trinidad and Tobago
+    url: https://www.britishairways.com/travel/home/public/en_tt/
+    type: flights
+    scope: local
+    rank: 9
+    notes: "Dedicated Trinidad and Tobago airline portal for outbound flights and holiday packages searchable without login."
+    evidence:
+      - https://www.britishairways.com/travel/home/public/en_tt/
+    status: verified
+    last_verified: 2027-01-01
+  - name: interCaribbean Airways
+    url: https://www.intercaribbean.com/
+    type: flights
+    scope: local
+    rank: 10
+    notes: "Regional Caribbean airline serving Port of Spain with multi-island outbound flights priced in US dollars without login."
+    evidence:
+      - https://www.intercaribbean.com/
+    status: verified
+    last_verified: 2027-01-01
